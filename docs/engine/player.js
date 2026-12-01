@@ -261,7 +261,9 @@ export async function createFilm({ root, script, createWorld }) {
   });
   for (const [l, btn] of Object.entries(ui.langBtns)) btn.addEventListener('click', () => setLang(l));
   window.addEventListener('keydown', (e) => {
-    if (e.target.tagName === 'INPUT' && e.target !== ui.range) return;
+    // Leave keys to focused controls (buttons, links, text fields); only the scrubber shares them.
+    const interactive = e.target.closest?.('input, textarea, select, button, a, [contenteditable]');
+    if (interactive && e.target !== ui.range) return;
     if (e.code === 'Space') {
       e.preventDefault();
       setPlaying(!playing);
