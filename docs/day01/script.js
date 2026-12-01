@@ -7,10 +7,10 @@ export const meta = {
   puzzleUrl: 'https://adventofcode.com/2026/day/1',
 };
 
-/** Own example: 15 crate IDs. Counts: 42×5, 17×4, 88×3, 5×2, 63×1. */
+/** Own example: 22 crate IDs. Counts: 42×6, 17×5, 88×4, 29×3, 5×2, 63×1, 71×1. */
 export const data = {
-  ids: [42, 17, 42, 88, 17, 42, 5, 88, 17, 42, 63, 88, 17, 42, 5],
-  tieCrate: 5, // drops in during the "tie" scene: 5 then ties with 88 for third place
+  ids: [42, 17, 42, 88, 29, 17, 42, 5, 88, 63, 17, 42, 29, 88, 71, 17, 42, 5, 29, 88, 17, 42],
+  tieCrate: 29, // drops in during the "tie" scene: 29 then ties with 88 for third place
 };
 
 const learned = { de: 'Was ich gelernt habe', en: 'What I learned' };
@@ -34,8 +34,8 @@ export const segments = [
     id: 'list',
     scene: 'list',
     text: {
-      de: 'Es gibt eine lange Liste aller Kisten-Nummern. Meine Aufgabe: die drei Nummern finden, die am häufigsten vorkommen, und sie multiplizieren. Hier ein eigenes kleines Beispiel mit fünfzehn Kisten.',
-      en: 'There is a long list of all crate numbers. My task: find the three numbers that occur most often, and multiply them. Here is my own small example with fifteen crates.',
+      de: 'Es gibt eine lange Liste aller Kisten-Nummern. Meine Aufgabe: die drei Nummern finden, die am häufigsten vorkommen, und sie multiplizieren. Hier ein eigenes kleines Beispiel mit zweiundzwanzig Kisten.',
+      en: 'There is a long list of all crate numbers. My task: find the three numbers that occur most often, and multiply them. Here is my own small example with twenty-two crates.',
     },
   },
   {
@@ -60,6 +60,19 @@ export const segments = [
     },
   },
   {
+    id: 'rare3',
+    scene: 'rare3',
+    overlay: {
+      de: '<div class="kicker">Teil 2</div><h2>Die drei niedrigsten Stapel</h2><div class="eq">63 × 71 × 5 = 22 365</div>',
+      en: '<div class="kicker">Part 2</div><h2>The three shortest stacks</h2><div class="eq">63 × 71 × 5 = 22,365</div>',
+    },
+    overlayAt: 0.4,
+    text: {
+      de: 'Teil zwei dreht die Frage um: Gesucht sind die drei seltensten Nummern. Die Stapel stehen schon, ich lese sie nur vom anderen Ende: dreiundsechzig, einundsiebzig und fünf. Ihr Produkt: zweiundzwanzigtausenddreihundertfünfundsechzig.',
+      en: 'Part two flips the question: now I need the three rarest numbers. The stacks are already there, I just read them from the other end: sixty-three, seventy-one, and five. Their product: twenty-two thousand three hundred sixty-five.',
+    },
+  },
+  {
     id: 'map',
     scene: 'map',
     overlay: {
@@ -75,37 +88,37 @@ export const segments = [
     id: 'topk',
     scene: 'topk',
     overlay: {
-      de: `<div class="kicker">${learned.de} · 2</div><h2>Einfach schlägt clever</h2><p>Sortieren: O(m log m) · Heap: O(m log k)</p><p>m = verschiedene Nummern, k = 3</p>`,
-      en: `<div class="kicker">${learned.en} · 2</div><h2>Simple beats clever</h2><p>Sorting: O(m log m) · Heap: O(m log k)</p><p>m = distinct numbers, k = 3</p>`,
+      de: `<div class="kicker">${learned.de} · 2</div><h2>Einfach schlägt clever</h2><code>rank(counts, -1)  ·  rank(counts, +1)</code><p>Eine Rangliste, zwei Enden. Sortieren: O(m log m), m = verschiedene Nummern</p>`,
+      en: `<div class="kicker">${learned.en} · 2</div><h2>Simple beats clever</h2><code>rank(counts, -1)  ·  rank(counts, +1)</code><p>One ranking, two ends. Sorting: O(m log m), m = distinct numbers</p>`,
     },
     text: {
-      de: 'Zweitens: Für die drei Größten reicht es, die wenigen verschiedenen Nummern zu sortieren. Ein Heap wäre theoretisch schneller, lohnt sich aber erst bei sehr vielen verschiedenen Nummern. Einfach schlägt clever.',
-      en: 'Second: to find the top three, it is enough to sort the few distinct numbers. A heap would be faster in theory, but it only pays off with a huge number of distinct values. Simple beats clever.',
+      de: 'Zweitens: Es reicht, die wenigen verschiedenen Nummern zu sortieren. Für Teil zwei habe ich nur die Sortierrichtung umgedreht: eine Funktion, zwei Enden. Ein Heap wäre theoretisch schneller, lohnt sich aber erst bei sehr vielen verschiedenen Nummern. Einfach schlägt clever.',
+      en: 'Second: it is enough to sort the few distinct numbers. For part two, I only flipped the sort direction: one function, two ends. A heap would be faster in theory, but it only pays off with a huge number of distinct values. Simple beats clever.',
     },
   },
   {
     id: 'tie',
     scene: 'tie',
     overlay: {
-      de: `<div class="kicker">${learned.de} · 3</div><h2>Die Falle: Gleichstand auf Platz drei</h2><p>Das Rätsel legt nicht fest, wer gewinnt. Also prüfen statt raten.</p>`,
-      en: `<div class="kicker">${learned.en} · 3</div><h2>The trap: a tie for third place</h2><p>The puzzle does not say who wins. So check instead of guessing.</p>`,
+      de: `<div class="kicker">${learned.de} · 3</div><h2>Die Falle: Gleichstand auf Platz drei</h2><p>Das Rätsel legt nicht fest, wer gewinnt. Also prüfen statt raten – an beiden Enden.</p>`,
+      en: `<div class="kicker">${learned.en} · 3</div><h2>The trap: a tie for third place</h2><p>The puzzle does not say who wins. So check instead of guessing – at both ends.</p>`,
     },
     text: {
-      de: 'Drittens, die Falle: Was, wenn zwei Stapel gleich hoch sind und um Platz drei streiten? Das Rätsel sagt dazu nichts. Also habe ich geprüft, ob das bei meinen Daten passiert. Zum Glück nicht: Der dritte Stapel ist klar höher als der vierte.',
-      en: 'Third, the trap: what if two stacks are equally tall and compete for third place? The puzzle does not say. So I checked whether that happens in my data. Luckily it does not: the third stack is clearly taller than the fourth.',
+      de: 'Drittens, die Falle: Was, wenn zwei Stapel gleich hoch sind und um Platz drei streiten? Das Rätsel sagt dazu nichts. Also habe ich an beiden Enden geprüft, ob das bei meinen Daten passiert. Zum Glück nicht: Oben wie unten trennt eine klare Lücke Platz drei von Platz vier.',
+      en: 'Third, the trap: what if two stacks are equally tall and compete for third place? The puzzle does not say. So I checked both ends of my data. Luckily it does not happen: at the top and at the bottom, a clear gap separates third from fourth place.',
     },
   },
   {
     id: 'outro',
     scene: 'outro',
     overlay: {
-      de: '<h1>Teil 1 ✓</h1><p>Teil 2 folgt, sobald er freigeschaltet ist.</p>',
-      en: '<h1>Part 1 ✓</h1><p>Part 2 follows as soon as it unlocks.</p>',
+      de: '<h1>Tag 1 ⭐⭐</h1><p>Beide Teile gelöst.</p>',
+      en: '<h1>Day 1 ⭐⭐</h1><p>Both parts solved.</p>',
     },
     overlayAt: 0.15,
     text: {
-      de: 'Das war Teil eins. Teil zwei folgt, sobald er freigeschaltet ist.',
-      en: 'That was part one. Part two follows as soon as it unlocks.',
+      de: 'Zwei Sterne für Tag eins. Bis morgen!',
+      en: 'Two stars for day one. See you tomorrow!',
     },
   },
 ];

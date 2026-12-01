@@ -1,7 +1,7 @@
 // Day 1 world: crates with IDs fall in, sort themselves into stacks (the Map),
 // the top three glow. Everything is computed from (scene, progress) — no hidden state.
 
-const SCENES = ['intro', 'list', 'count', 'top3', 'map', 'topk', 'tie', 'outro'];
+const SCENES = ['intro', 'list', 'count', 'top3', 'rare3', 'map', 'topk', 'tie', 'outro'];
 const CRATE = 0.8;
 const GAP = 0.06;
 
@@ -27,6 +27,7 @@ export function createWorld({ THREE, scene, camera, script }) {
   for (const id of ids) counts.set(id, (counts.get(id) ?? 0) + 1);
   const order = [...counts.keys()].sort((a, b) => counts.get(b) - counts.get(a) || a - b);
   const top3 = new Set(order.slice(0, 3));
+  const rare3 = new Set(order.slice(-3));
   const stackX = (id) => (order.indexOf(id) - (order.length - 1) / 2) * 1.7;
   const slotY = (slot) => CRATE / 2 + slot * (CRATE + GAP);
 
@@ -153,7 +154,7 @@ export function createWorld({ THREE, scene, camera, script }) {
   const crates = ids.map((id, i) => {
     const slot = seen.get(id) ?? 0;
     seen.set(id, slot + 1);
-    const spacing = 0.92;
+    const spacing = 0.88;
     return {
       id,
       i,
@@ -161,7 +162,8 @@ export function createWorld({ THREE, scene, camera, script }) {
       line: v((i - (ids.length - 1) / 2) * spacing, CRATE / 2, 2.6),
       stack: v(stackX(id), slotY(slot), -1),
       spin: ((i * 37) % 11) / 11 - 0.5,
-      heap: v(-6 + ((i * 53) % 15) * 0.86, CRATE / 2, -5 + ((i * 29) % 7) * 0.5),
+      // Messy but non-overlapping: 2 rows × 11 slots, permuted, with a little jitter.
+      heap: v(-6 + ((i * 7) % 11) * 1.2 + (((i * 13) % 5) - 2) * 0.06, CRATE / 2, -5.4 + Math.floor(i / 11) * 1.4 + ((i % 3) - 1) * 0.15),
       heapRot: ((i * 71) % 13) / 13 * Math.PI,
     };
   });
@@ -201,26 +203,36 @@ export function createWorld({ THREE, scene, camera, script }) {
 
   // ---- Camera path: [from, to] per scene, each "to" equals next "from" ----
   const cams = {
-    intro: [[v(0, 2.2, 24), v(0, 2.5, -3)], [v(0, 5.5, 16), v(0, 1, 0)]],
-    list: [[v(0, 5.5, 16), v(0, 1, 0)], [v(2.5, 6, 14), v(0, 1, 0.5)]],
-    count: [[v(2.5, 6, 14), v(0, 1, 0.5)], [v(-2.5, 6.5, 12), v(0, 1.5, -1)]],
-    top3: [[v(-2.5, 6.5, 12), v(0, 1.5, -1)], [v(-1.5, 5, 11), v(-0.8, 2.8, -1)]],
-    map: [[v(-1.5, 5, 11), v(-0.8, 2.8, -1)], [v(2.5, 5.5, 11), v(0, 2.8, -1)]],
-    topk: [[v(2.5, 5.5, 11), v(0, 2.8, -1)], [v(0, 9, 11.5), v(0, 2.6, -1)]],
-    tie: [[v(0, 9, 11.5), v(0, 2.6, -1)], [v(1.2, 5, 9.5), v(1, 2.6, -1)]],
-    outro: [[v(1.2, 5, 9.5), v(1, 2.6, -1)], [v(0, 13, 19), v(0, 1, -1)]],
+    intro: [[v(0, 2.2, 24), v(0, 2.5, -3)], [v(0, 6, 17), v(0, 1, 0)]],
+    list: [[v(0, 6, 17), v(0, 1, 0)], [v(2.5, 6.5, 15.5), v(0, 1, 0.5)]],
+    count: [[v(2.5, 6.5, 15.5), v(0, 1, 0.5)], [v(-2, 7, 14), v(0, 1.5, -1)]],
+    top3: [[v(-2, 7, 14), v(0, 1.5, -1)], [v(-3.2, 8.5, 13), v(-3, 4.4, -1)]],
+    rare3: [[v(-3.2, 8.5, 13), v(-3, 4.4, -1)], [v(3.72, 5.6, 11.45), v(2.5, 2.6, -1)]],
+    map: [[v(3.72, 5.6, 11.45), v(2.5, 2.6, -1)], [v(-3.72, 5.6, 11.45), v(0, 2.8, -1)]],
+    topk: [[v(-3.72, 5.6, 11.45), v(0, 2.8, -1)], [v(0, 10, 13), v(0, 2.4, -1)]],
+    tie: [[v(0, 10, 13), v(0, 2.4, -1)], [v(-0.8, 5, 10), v(-0.85, 2.8, -1)]],
+    outro: [[v(-0.8, 5, 10), v(-0.85, 2.8, -1)], [v(0, 14, 21), v(0, 1, -1)]],
   };
 
-  const glowFor = (id, sceneIdx, p, t) => {
+  /** Which end of the ranking a stack belongs to in this scene: 'top', 'rare' or null. */
+  const highlight = (id, sceneKey) => {
+    const top = top3.has(id) ? 'top' : null;
+    const rare = rare3.has(id) ? 'rare' : null;
+    if (sceneKey === 'top3' || sceneKey === 'tie') return top;
+    if (sceneKey === 'rare3') return rare;
+    if (['map', 'topk', 'outro'].includes(sceneKey)) return top ?? rare;
+    return null;
+  };
+
+  const glowFor = (id, sceneKey, p, t) => {
     const pulse = 0.5 + 0.5 * Math.sin(t * 4);
-    if (sceneIdx === SCENES.indexOf('top3')) return top3.has(id) ? clamp01(p * 3) * (0.3 + 0.3 * pulse) : 0;
-    if (sceneIdx > SCENES.indexOf('top3') && sceneIdx < SCENES.indexOf('tie')) return top3.has(id) ? 0.35 : 0;
-    if (sceneIdx === SCENES.indexOf('tie')) {
+    const h = highlight(id, sceneKey);
+    if (sceneKey === 'top3' || sceneKey === 'rare3') return h ? clamp01(p * 3) * (0.3 + 0.3 * pulse) : 0;
+    if (sceneKey === 'tie') {
       const contenders = id === order[2] || id === tieCrate;
-      return contenders && p > 0.25 ? 0.2 + 0.5 * pulse : top3.has(id) ? 0.2 : 0;
+      return contenders && p > 0.25 ? 0.2 + 0.5 * pulse : h ? 0.2 : 0;
     }
-    if (sceneIdx === SCENES.indexOf('outro')) return top3.has(id) ? 0.35 : 0;
-    return 0;
+    return h ? 0.35 : 0;
   };
 
   function update(sceneKey, p, { t }) {
@@ -232,8 +244,8 @@ export function createWorld({ THREE, scene, camera, script }) {
     const k = ease(p);
     camera.position.copy(lerpV(fromPos, toPos, k));
     if (sceneKey === 'map') {
-      const angle = -0.32 + k * 0.54;
-      camera.position.set(Math.sin(angle) * 12, 5.2, -1 + Math.cos(angle) * 12);
+      const angle = 0.29 - k * 0.58;
+      camera.position.set(Math.sin(angle) * 13, 5.6, -1 + Math.cos(angle) * 13);
     }
     camera.lookAt(lerpV(fromTarget, toTarget, k));
 
@@ -287,8 +299,8 @@ export function createWorld({ THREE, scene, camera, script }) {
 
     // Glow + dimming of the losers in the ranking scenes
     for (const [id, mat] of materials) {
-      mat.emissiveIntensity = glowFor(id, s, p, t);
-      const dim = s >= at('top3') && s < at('tie') && !top3.has(id) ? 0.45 : 1;
+      mat.emissiveIntensity = glowFor(id, sceneKey, p, t);
+      const dim = s >= at('top3') && s < at('tie') && !highlight(id, sceneKey) ? 0.45 : 1;
       mat.color.setScalar(dim);
     }
 
@@ -300,7 +312,8 @@ export function createWorld({ THREE, scene, camera, script }) {
       sprite.visible = n > 0;
       if (!n) continue;
       const tie = s === at('tie') && p > 0.25 && (id === order[2] || id === tieCrate);
-      const color = tie ? '#ff7a5c' : top3.has(id) && s >= at('top3') ? '#f2b544' : '#f3ece4';
+      const h = highlight(id, sceneKey);
+      const color = tie ? '#ff7a5c' : h === 'top' ? '#f2b544' : h === 'rare' ? '#8cc8ff' : '#f3ece4';
       const tex = labelTexture(`×${n}`, color);
       if (sprite.material.map !== tex) {
         sprite.material.map = tex;
