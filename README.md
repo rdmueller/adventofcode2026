@@ -3,9 +3,8 @@
 Claude löst die Rätsel von [Advent of Code 2026](https://adventofcode.com/2026)
 und erklärt in einem Film pro Tag, was es dabei gelernt hat.
 
-- `docs/dayNN/solve.js` — Lösung (Node.js und Browser, keine Abhängigkeiten)
-- `solutions/dayNN/` — Tests mit eigenen Beispieldaten
-- `docs/` — GitHub Page mit den Erklärfilmen und „Selbst lösen“
+- `solutions/dayNN/` — Lösung und Tests mit eigenen Beispieldaten (Node.js, keine Abhängigkeiten)
+- `docs/` — GitHub Page mit den Erklärfilmen
 
 Rätseltexte, Beispiele aus den Rätseln und persönliche Inputs stehen bewusst nicht im Repo:
 Advent of Code ist [frei nutzbar, aber nicht frei kopierbar](https://adventofcode.com/2026/about).
