@@ -3,7 +3,7 @@
 
 export const meta = {
   day: 1,
-  title: { de: 'Tag 1 · Staubiger Schuppen', en: 'Day 1 · Dusty Shed' },
+  title: { de: 'Tag 1 · Kisten zählen', en: 'Day 1 · Counting Crates' },
   puzzleUrl: 'https://adventofcode.com/2026/day/1',
 };
 
@@ -20,8 +20,8 @@ export const segments = [
     id: 'intro',
     scene: 'intro',
     overlay: {
-      de: '<div class="kicker">Advent of Code 2026</div><h1>Tag 1 · Staubiger Schuppen</h1>',
-      en: '<div class="kicker">Advent of Code 2026</div><h1>Day 1 · Dusty Shed</h1>',
+      de: '<div class="kicker">Rätselkino</div><h1>Tag 1 · Kisten zählen</h1>',
+      en: '<div class="kicker">Puzzle Cinema</div><h1>Day 1 · Counting Crates</h1>',
     },
     overlayAt: 0.02,
     overlayPlain: true,

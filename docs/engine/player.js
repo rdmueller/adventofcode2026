@@ -140,7 +140,9 @@ export async function createFilm({ root, script, createWorld }) {
       if (!audio.src.endsWith(seg.audio)) audio.src = seg.audio;
       audio.currentTime = Math.max(0, t - seg.start);
     }
-    if (playing && audio.paused && t - seg.start < audio.duration - 0.05) {
+    // Compare against the manifest duration: right after a src change audio.duration
+    // is NaN until metadata arrives, and that silently skipped play().
+    if (playing && audio.paused && t - seg.start < seg.duration - 0.05) {
       audio.play().catch(() => {});
     }
     if (!playing && !audio.paused) audio.pause();
@@ -259,7 +261,9 @@ export async function createFilm({ root, script, createWorld }) {
   });
   for (const [l, btn] of Object.entries(ui.langBtns)) btn.addEventListener('click', () => setLang(l));
   window.addEventListener('keydown', (e) => {
-    if (e.target.tagName === 'INPUT' && e.target !== ui.range) return;
+    // Leave keys to focused controls (buttons, links, text fields); only the scrubber shares them.
+    const interactive = e.target.closest?.('input, textarea, select, button, a, [contenteditable]');
+    if (interactive && e.target !== ui.range) return;
     if (e.code === 'Space') {
       e.preventDefault();
       setPlaying(!playing);

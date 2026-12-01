@@ -204,3 +204,4 @@ a { color: var(--accent); }
 .notes ul { margin: 0; padding-left: 1.1em; }
 .notes code { font-family: 'JetBrains Mono', monospace; color: var(--text); font-size: 0.9em; }
 .crumbs { font-size: 14px; margin-bottom: 10px; }
+

@@ -1,5 +1,5 @@
 // Usage: npm run solve -- <day> [part]
-// Reads inputs/dayNN.txt (gitignored) and prints the answers.
+// Reads inputs/dayNN.txt (gitignored), runs solutions/dayNN/solve.js and prints the answers.
 import { readFile } from 'node:fs/promises';
 
 const [day, part] = process.argv.slice(2);
