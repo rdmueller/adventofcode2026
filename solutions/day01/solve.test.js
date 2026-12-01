@@ -9,6 +9,10 @@ test('parse reads one ID per line and ignores blank lines', () => {
   assert.deepEqual(parse('1\n22\n\n333\n'), [1, 22, 333]);
 });
 
+test('parse rejects lines that are not whole numbers, naming the line', () => {
+  assert.throws(() => parse('12\nabc\n7'), /line 2: "abc"/);
+});
+
 test('countIds counts how often each ID occurs', () => {
   const counts = countIds(parse(example));
   assert.equal(counts.get(42), 5);
