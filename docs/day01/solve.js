@@ -1,4 +1,5 @@
-// Day 1: Dusty Shed — find the most common container IDs.
+// Day 1 — find the most common crate IDs.
+// Runs in Node (tests, solutions/run.js) and in the browser ("Solve it yourself" on the day page).
 
 /** One ID per line; blank lines are ignored. */
 export const parse = (input) =>

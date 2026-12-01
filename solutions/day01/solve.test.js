@@ -1,29 +1,9 @@
+// Own example data (same as in the film). The puzzle's example stays local: see solutions/examples.test.js.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { parse, countIds, mostCommon, part1 } from './solve.js';
+import { parse, countIds, mostCommon, part1 } from '../../docs/day01/solve.js';
 
-const example = `57
-57
-55
-57
-76
-78
-57
-45
-43
-78
-43
-76
-43
-78
-57
-45
-57
-76
-43
-43
-76
-`;
+const example = [42, 17, 42, 88, 17, 42, 5, 88, 17, 42, 63, 88, 17, 42, 5].join('\n');
 
 test('parse reads one ID per line and ignores blank lines', () => {
   assert.deepEqual(parse('1\n22\n\n333\n'), [1, 22, 333]);
@@ -31,17 +11,21 @@ test('parse reads one ID per line and ignores blank lines', () => {
 
 test('countIds counts how often each ID occurs', () => {
   const counts = countIds(parse(example));
-  assert.equal(counts.get(57), 6);
-  assert.equal(counts.get(43), 5);
-  assert.equal(counts.get(76), 4);
-  assert.equal(counts.get(78), 3);
-  assert.equal(counts.get(55), 1);
+  assert.equal(counts.get(42), 5);
+  assert.equal(counts.get(17), 4);
+  assert.equal(counts.get(88), 3);
+  assert.equal(counts.get(5), 2);
+  assert.equal(counts.get(63), 1);
 });
 
 test('mostCommon returns the three most frequent IDs', () => {
-  assert.deepEqual(mostCommon(countIds(parse(example)), 3), [57, 43, 76]);
+  assert.deepEqual(mostCommon(countIds(parse(example)), 3), [42, 17, 88]);
 });
 
-test('part 1: example product is 186276', () => {
-  assert.equal(part1(example), 186276);
+test('mostCommon breaks ties by the smaller ID (puzzle leaves this open)', () => {
+  assert.deepEqual(mostCommon(countIds(parse(`${example}\n5`)), 3), [42, 17, 5]);
+});
+
+test('part 1: own example product is 42 × 17 × 88', () => {
+  assert.equal(part1(example), 62832);
 });
