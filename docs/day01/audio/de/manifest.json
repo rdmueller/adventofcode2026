@@ -1,0 +1,1190 @@
+{
+ "voice": "Bln19NIJw0MUD9YPzbVE",
+ "model": "eleven_multilingual_v2",
+ "segments": [
+  {
+   "id": "intro",
+   "file": "intro.mp3",
+   "hash": "e6c9156c49a019f3",
+   "duration": 10.435,
+   "words": [
+    {
+     "w": "Tag",
+     "start": 0,
+     "end": 0.325
+    },
+    {
+     "w": "eins.",
+     "start": 0.406,
+     "end": 0.731
+    },
+    {
+     "w": "Die",
+     "start": 0.906,
+     "end": 1.022
+    },
+    {
+     "w": "Elfen",
+     "start": 1.057,
+     "end": 1.312
+    },
+    {
+     "w": "räumen",
+     "start": 1.393,
+     "end": 1.66
+    },
+    {
+     "w": "einen",
+     "start": 1.718,
+     "end": 1.904
+    },
+    {
+     "w": "alten",
+     "start": 1.974,
+     "end": 2.194
+    },
+    {
+     "w": "Schuppen",
+     "start": 2.229,
+     "end": 2.519
+    },
+    {
+     "w": "voller",
+     "start": 2.589,
+     "end": 2.868
+    },
+    {
+     "w": "Kisten",
+     "start": 2.914,
+     "end": 3.286
+    },
+    {
+     "w": "aus.",
+     "start": 3.355,
+     "end": 3.669
+    },
+    {
+     "w": "Jede",
+     "start": 3.913,
+     "end": 4.133
+    },
+    {
+     "w": "Kiste",
+     "start": 4.18,
+     "end": 4.389
+    },
+    {
+     "w": "trägt",
+     "start": 4.423,
+     "end": 4.632
+    },
+    {
+     "w": "eine",
+     "start": 4.667,
+     "end": 4.795
+    },
+    {
+     "w": "Nummer,",
+     "start": 4.841,
+     "end": 5.248
+    },
+    {
+     "w": "die",
+     "start": 5.399,
+     "end": 5.538
+    },
+    {
+     "w": "verrät,",
+     "start": 5.596,
+     "end": 6.072
+    },
+    {
+     "w": "was",
+     "start": 6.153,
+     "end": 6.339
+    },
+    {
+     "w": "drin",
+     "start": 6.374,
+     "end": 6.594
+    },
+    {
+     "w": "ist.",
+     "start": 6.711,
+     "end": 6.954
+    },
+    {
+     "w": "Nur",
+     "start": 7.129,
+     "end": 7.291
+    },
+    {
+     "w": "weiß",
+     "start": 7.314,
+     "end": 7.512
+    },
+    {
+     "w": "niemand",
+     "start": 7.57,
+     "end": 7.814
+    },
+    {
+     "w": "mehr,",
+     "start": 7.86,
+     "end": 8.15
+    },
+    {
+     "w": "welche",
+     "start": 8.324,
+     "end": 8.591
+    },
+    {
+     "w": "Nummer",
+     "start": 8.638,
+     "end": 8.928
+    },
+    {
+     "w": "was",
+     "start": 9.044,
+     "end": 9.253
+    },
+    {
+     "w": "bedeutet.",
+     "start": 9.323,
+     "end": 9.985
+    }
+   ]
+  },
+  {
+   "id": "list",
+   "file": "list.mp3",
+   "hash": "877162b513b485ec",
+   "duration": 10.62,
+   "words": [
+    {
+     "w": "Es",
+     "start": 0,
+     "end": 0.151
+    },
+    {
+     "w": "gibt",
+     "start": 0.174,
+     "end": 0.313
+    },
+    {
+     "w": "eine",
+     "start": 0.337,
+     "end": 0.464
+    },
+    {
+     "w": "lange",
+     "start": 0.522,
+     "end": 0.743
+    },
+    {
+     "w": "Liste",
+     "start": 0.789,
+     "end": 1.08
+    },
+    {
+     "w": "aller",
+     "start": 1.173,
+     "end": 1.44
+    },
+    {
+     "w": "Kisten-Nummern.",
+     "start": 1.498,
+     "end": 2.136
+    },
+    {
+     "w": "Meine",
+     "start": 2.183,
+     "end": 2.45
+    },
+    {
+     "w": "Aufgabe:",
+     "start": 2.496,
+     "end": 3.065
+    },
+    {
+     "w": "die",
+     "start": 3.216,
+     "end": 3.332
+    },
+    {
+     "w": "drei",
+     "start": 3.367,
+     "end": 3.541
+    },
+    {
+     "w": "Nummern",
+     "start": 3.587,
+     "end": 3.843
+    },
+    {
+     "w": "finden,",
+     "start": 3.901,
+     "end": 4.214
+    },
+    {
+     "w": "die",
+     "start": 4.238,
+     "end": 4.319
+    },
+    {
+     "w": "am",
+     "start": 4.354,
+     "end": 4.423
+    },
+    {
+     "w": "häufigsten",
+     "start": 4.493,
+     "end": 4.876
+    },
+    {
+     "w": "vorkommen,",
+     "start": 4.934,
+     "end": 5.468
+    },
+    {
+     "w": "und",
+     "start": 5.642,
+     "end": 5.921
+    },
+    {
+     "w": "sie",
+     "start": 6.13,
+     "end": 6.246
+    },
+    {
+     "w": "multiplizieren.",
+     "start": 6.281,
+     "end": 7.094
+    },
+    {
+     "w": "Hier",
+     "start": 7.245,
+     "end": 7.43
+    },
+    {
+     "w": "ein",
+     "start": 7.465,
+     "end": 7.546
+    },
+    {
+     "w": "eigenes",
+     "start": 7.605,
+     "end": 7.848
+    },
+    {
+     "w": "kleines",
+     "start": 7.883,
+     "end": 8.127
+    },
+    {
+     "w": "Beispiel",
+     "start": 8.185,
+     "end": 8.673
+    },
+    {
+     "w": "mit",
+     "start": 8.847,
+     "end": 9.009
+    },
+    {
+     "w": "fünfzehn",
+     "start": 9.067,
+     "end": 9.485
+    },
+    {
+     "w": "Kisten.",
+     "start": 9.555,
+     "end": 10.17
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "file": "count.mp3",
+   "hash": "461450f6383acd77",
+   "duration": 12.06,
+   "words": [
+    {
+     "w": "Mein",
+     "start": 0,
+     "end": 0.29
+    },
+    {
+     "w": "Ansatz:",
+     "start": 0.36,
+     "end": 0.836
+    },
+    {
+     "w": "Ich",
+     "start": 0.987,
+     "end": 1.126
+    },
+    {
+     "w": "gehe",
+     "start": 1.161,
+     "end": 1.312
+    },
+    {
+     "w": "die",
+     "start": 1.358,
+     "end": 1.44
+    },
+    {
+     "w": "Liste",
+     "start": 1.486,
+     "end": 1.765
+    },
+    {
+     "w": "genau",
+     "start": 1.811,
+     "end": 2.125
+    },
+    {
+     "w": "einmal",
+     "start": 2.218,
+     "end": 2.577
+    },
+    {
+     "w": "durch",
+     "start": 2.624,
+     "end": 2.891
+    },
+    {
+     "w": "und",
+     "start": 2.984,
+     "end": 3.135
+    },
+    {
+     "w": "lege",
+     "start": 3.251,
+     "end": 3.495
+    },
+    {
+     "w": "jede",
+     "start": 3.553,
+     "end": 3.82
+    },
+    {
+     "w": "Kiste",
+     "start": 3.866,
+     "end": 4.18
+    },
+    {
+     "w": "auf",
+     "start": 4.238,
+     "end": 4.342
+    },
+    {
+     "w": "den",
+     "start": 4.389,
+     "end": 4.505
+    },
+    {
+     "w": "Stapel",
+     "start": 4.563,
+     "end": 4.981
+    },
+    {
+     "w": "ihrer",
+     "start": 5.05,
+     "end": 5.248
+    },
+    {
+     "w": "Nummer.",
+     "start": 5.294,
+     "end": 5.712
+    },
+    {
+     "w": "Die",
+     "start": 5.828,
+     "end": 5.956
+    },
+    {
+     "w": "Höhe",
+     "start": 6.002,
+     "end": 6.223
+    },
+    {
+     "w": "eines",
+     "start": 6.281,
+     "end": 6.49
+    },
+    {
+     "w": "Stapels",
+     "start": 6.513,
+     "end": 7.094
+    },
+    {
+     "w": "ist",
+     "start": 7.268,
+     "end": 7.442
+    },
+    {
+     "w": "die",
+     "start": 7.465,
+     "end": 7.558
+    },
+    {
+     "w": "Häufigkeit.",
+     "start": 7.616,
+     "end": 8.382
+    },
+    {
+     "w": "In",
+     "start": 8.44,
+     "end": 8.568
+    },
+    {
+     "w": "JavaScript",
+     "start": 8.615,
+     "end": 9.114
+    },
+    {
+     "w": "ist",
+     "start": 9.137,
+     "end": 9.218
+    },
+    {
+     "w": "das",
+     "start": 9.242,
+     "end": 9.346
+    },
+    {
+     "w": "eine",
+     "start": 9.392,
+     "end": 9.532
+    },
+    {
+     "w": "Map",
+     "start": 9.601,
+     "end": 9.834
+    },
+    {
+     "w": "von",
+     "start": 10.008,
+     "end": 10.228
+    },
+    {
+     "w": "Nummer",
+     "start": 10.275,
+     "end": 10.565
+    },
+    {
+     "w": "auf",
+     "start": 10.658,
+     "end": 10.82
+    },
+    {
+     "w": "Anzahl.",
+     "start": 10.937,
+     "end": 11.61
+    }
+   ]
+  },
+  {
+   "id": "top3",
+   "file": "top3.mp3",
+   "hash": "35265dba402549f5",
+   "duration": 12.385,
+   "words": [
+    {
+     "w": "Dann",
+     "start": 0,
+     "end": 0.267
+    },
+    {
+     "w": "sortiere",
+     "start": 0.325,
+     "end": 0.731
+    },
+    {
+     "w": "ich",
+     "start": 0.755,
+     "end": 0.824
+    },
+    {
+     "w": "die",
+     "start": 0.859,
+     "end": 0.94
+    },
+    {
+     "w": "Stapel",
+     "start": 0.987,
+     "end": 1.37
+    },
+    {
+     "w": "nach",
+     "start": 1.405,
+     "end": 1.567
+    },
+    {
+     "w": "Höhe",
+     "start": 1.591,
+     "end": 1.881
+    },
+    {
+     "w": "und",
+     "start": 2.032,
+     "end": 2.229
+    },
+    {
+     "w": "nehme",
+     "start": 2.322,
+     "end": 2.531
+    },
+    {
+     "w": "die",
+     "start": 2.554,
+     "end": 2.635
+    },
+    {
+     "w": "drei",
+     "start": 2.67,
+     "end": 2.902
+    },
+    {
+     "w": "höchsten:",
+     "start": 2.972,
+     "end": 3.553
+    },
+    {
+     "w": "zweiundvierzig,",
+     "start": 3.669,
+     "end": 4.493
+    },
+    {
+     "w": "siebzehn",
+     "start": 4.609,
+     "end": 5.132
+    },
+    {
+     "w": "und",
+     "start": 5.283,
+     "end": 5.596
+    },
+    {
+     "w": "achtundachtzig.",
+     "start": 5.724,
+     "end": 6.757
+    },
+    {
+     "w": "Ihr",
+     "start": 6.931,
+     "end": 7.059
+    },
+    {
+     "w": "Produkt",
+     "start": 7.082,
+     "end": 7.372
+    },
+    {
+     "w": "ist",
+     "start": 7.419,
+     "end": 7.5
+    },
+    {
+     "w": "die",
+     "start": 7.523,
+     "end": 7.593
+    },
+    {
+     "w": "Antwort,",
+     "start": 7.651,
+     "end": 8.092
+    },
+    {
+     "w": "hier",
+     "start": 8.301,
+     "end": 8.499
+    },
+    {
+     "w": "zweiundsechzigtausendachthundertzweiunddreißig.",
+     "start": 8.557,
+     "end": 11.935
+    }
+   ]
+  },
+  {
+   "id": "map",
+   "file": "map.mp3",
+   "hash": "147b6ad7b359f6ac",
+   "duration": 10.62,
+   "words": [
+    {
+     "w": "Was",
+     "start": 0,
+     "end": 0.174
+    },
+    {
+     "w": "ich",
+     "start": 0.232,
+     "end": 0.313
+    },
+    {
+     "w": "gelernt",
+     "start": 0.372,
+     "end": 0.673
+    },
+    {
+     "w": "habe,",
+     "start": 0.72,
+     "end": 1.08
+    },
+    {
+     "w": "erstens:",
+     "start": 1.149,
+     "end": 1.695
+    },
+    {
+     "w": "Zählen",
+     "start": 1.869,
+     "end": 2.194
+    },
+    {
+     "w": "mit",
+     "start": 2.241,
+     "end": 2.357
+    },
+    {
+     "w": "einer",
+     "start": 2.403,
+     "end": 2.543
+    },
+    {
+     "w": "Map",
+     "start": 2.589,
+     "end": 2.798
+    },
+    {
+     "w": "braucht",
+     "start": 2.972,
+     "end": 3.239
+    },
+    {
+     "w": "nur",
+     "start": 3.274,
+     "end": 3.39
+    },
+    {
+     "w": "einen",
+     "start": 3.46,
+     "end": 3.762
+    },
+    {
+     "w": "Durchlauf.",
+     "start": 3.808,
+     "end": 4.4
+    },
+    {
+     "w": "Jede",
+     "start": 4.574,
+     "end": 4.807
+    },
+    {
+     "w": "Kiste",
+     "start": 4.853,
+     "end": 5.236
+    },
+    {
+     "w": "wird",
+     "start": 5.41,
+     "end": 5.584
+    },
+    {
+     "w": "einmal",
+     "start": 5.654,
+     "end": 5.886
+    },
+    {
+     "w": "angefasst.",
+     "start": 5.968,
+     "end": 6.687
+    },
+    {
+     "w": "Bei",
+     "start": 6.861,
+     "end": 6.989
+    },
+    {
+     "w": "zweitausend",
+     "start": 7.036,
+     "end": 7.581
+    },
+    {
+     "w": "Zeilen",
+     "start": 7.616,
+     "end": 7.906
+    },
+    {
+     "w": "ist",
+     "start": 8.115,
+     "end": 8.313
+    },
+    {
+     "w": "das",
+     "start": 8.336,
+     "end": 8.452
+    },
+    {
+     "w": "in",
+     "start": 8.533,
+     "end": 8.591
+    },
+    {
+     "w": "Millisekunden",
+     "start": 8.638,
+     "end": 9.253
+    },
+    {
+     "w": "erledigt.",
+     "start": 9.346,
+     "end": 10.17
+    }
+   ]
+  },
+  {
+   "id": "topk",
+   "file": "topk.mp3",
+   "hash": "57897a0893bf2587",
+   "duration": 11.781,
+   "words": [
+    {
+     "w": "Zweitens:",
+     "start": 0,
+     "end": 0.697
+    },
+    {
+     "w": "Für",
+     "start": 0.848,
+     "end": 0.964
+    },
+    {
+     "w": "die",
+     "start": 0.987,
+     "end": 1.057
+    },
+    {
+     "w": "drei",
+     "start": 1.08,
+     "end": 1.265
+    },
+    {
+     "w": "Größten",
+     "start": 1.324,
+     "end": 1.707
+    },
+    {
+     "w": "reicht",
+     "start": 1.8,
+     "end": 2.09
+    },
+    {
+     "w": "es,",
+     "start": 2.136,
+     "end": 2.252
+    },
+    {
+     "w": "die",
+     "start": 2.287,
+     "end": 2.392
+    },
+    {
+     "w": "wenigen",
+     "start": 2.461,
+     "end": 2.81
+    },
+    {
+     "w": "verschiedenen",
+     "start": 2.856,
+     "end": 3.286
+    },
+    {
+     "w": "Nummern",
+     "start": 3.32,
+     "end": 3.587
+    },
+    {
+     "w": "zu",
+     "start": 3.646,
+     "end": 3.727
+    },
+    {
+     "w": "sortieren.",
+     "start": 3.762,
+     "end": 4.238
+    },
+    {
+     "w": "Ein",
+     "start": 4.447,
+     "end": 4.679
+    },
+    {
+     "w": "Heap",
+     "start": 4.76,
+     "end": 4.992
+    },
+    {
+     "w": "wäre",
+     "start": 5.236,
+     "end": 5.48
+    },
+    {
+     "w": "theoretisch",
+     "start": 5.515,
+     "end": 6.049
+    },
+    {
+     "w": "schneller,",
+     "start": 6.13,
+     "end": 6.745
+    },
+    {
+     "w": "lohnt",
+     "start": 6.92,
+     "end": 7.21
+    },
+    {
+     "w": "sich",
+     "start": 7.233,
+     "end": 7.361
+    },
+    {
+     "w": "aber",
+     "start": 7.384,
+     "end": 7.535
+    },
+    {
+     "w": "erst",
+     "start": 7.581,
+     "end": 7.814
+    },
+    {
+     "w": "bei",
+     "start": 7.848,
+     "end": 7.988
+    },
+    {
+     "w": "sehr",
+     "start": 8.057,
+     "end": 8.313
+    },
+    {
+     "w": "vielen",
+     "start": 8.371,
+     "end": 8.626
+    },
+    {
+     "w": "verschiedenen",
+     "start": 8.673,
+     "end": 9.125
+    },
+    {
+     "w": "Nummern.",
+     "start": 9.172,
+     "end": 9.648
+    },
+    {
+     "w": "Einfach",
+     "start": 9.776,
+     "end": 10.205
+    },
+    {
+     "w": "schlägt",
+     "start": 10.321,
+     "end": 10.704
+    },
+    {
+     "w": "clever.",
+     "start": 10.786,
+     "end": 11.331
+    }
+   ]
+  },
+  {
+   "id": "tie",
+   "file": "tie.mp3",
+   "hash": "006c4b0362052d99",
+   "duration": 14.336,
+   "words": [
+    {
+     "w": "Drittens,",
+     "start": 0,
+     "end": 0.546
+    },
+    {
+     "w": "die",
+     "start": 0.639,
+     "end": 0.755
+    },
+    {
+     "w": "Falle:",
+     "start": 0.801,
+     "end": 1.207
+    },
+    {
+     "w": "Was,",
+     "start": 1.324,
+     "end": 1.834
+    },
+    {
+     "w": "wenn",
+     "start": 2.009,
+     "end": 2.183
+    },
+    {
+     "w": "zwei",
+     "start": 2.229,
+     "end": 2.519
+    },
+    {
+     "w": "Stapel",
+     "start": 2.566,
+     "end": 2.914
+    },
+    {
+     "w": "gleich",
+     "start": 2.961,
+     "end": 3.204
+    },
+    {
+     "w": "hoch",
+     "start": 3.228,
+     "end": 3.402
+    },
+    {
+     "w": "sind",
+     "start": 3.448,
+     "end": 3.611
+    },
+    {
+     "w": "und",
+     "start": 3.692,
+     "end": 3.843
+    },
+    {
+     "w": "um",
+     "start": 3.924,
+     "end": 4.017
+    },
+    {
+     "w": "Platz",
+     "start": 4.052,
+     "end": 4.319
+    },
+    {
+     "w": "drei",
+     "start": 4.365,
+     "end": 4.632
+    },
+    {
+     "w": "streiten?",
+     "start": 4.679,
+     "end": 5.271
+    },
+    {
+     "w": "Das",
+     "start": 5.445,
+     "end": 5.596
+    },
+    {
+     "w": "Rätsel",
+     "start": 5.642,
+     "end": 5.991
+    },
+    {
+     "w": "sagt",
+     "start": 6.049,
+     "end": 6.339
+    },
+    {
+     "w": "dazu",
+     "start": 6.362,
+     "end": 6.606
+    },
+    {
+     "w": "nichts.",
+     "start": 6.687,
+     "end": 7.129
+    },
+    {
+     "w": "Also",
+     "start": 7.245,
+     "end": 7.454
+    },
+    {
+     "w": "habe",
+     "start": 7.5,
+     "end": 7.628
+    },
+    {
+     "w": "ich",
+     "start": 7.651,
+     "end": 7.744
+    },
+    {
+     "w": "geprüft,",
+     "start": 7.79,
+     "end": 8.324
+    },
+    {
+     "w": "ob",
+     "start": 8.498,
+     "end": 8.626
+    },
+    {
+     "w": "das",
+     "start": 8.673,
+     "end": 8.766
+    },
+    {
+     "w": "bei",
+     "start": 8.812,
+     "end": 8.893
+    },
+    {
+     "w": "meinen",
+     "start": 8.94,
+     "end": 9.125
+    },
+    {
+     "w": "Daten",
+     "start": 9.242,
+     "end": 9.578
+    },
+    {
+     "w": "passiert.",
+     "start": 9.636,
+     "end": 10.124
+    },
+    {
+     "w": "Zum",
+     "start": 10.298,
+     "end": 10.426
+    },
+    {
+     "w": "Glück",
+     "start": 10.449,
+     "end": 10.635
+    },
+    {
+     "w": "nicht:",
+     "start": 10.693,
+     "end": 10.983
+    },
+    {
+     "w": "Der",
+     "start": 11.227,
+     "end": 11.343
+    },
+    {
+     "w": "dritte",
+     "start": 11.366,
+     "end": 11.587
+    },
+    {
+     "w": "Stapel",
+     "start": 11.622,
+     "end": 11.958
+    },
+    {
+     "w": "ist",
+     "start": 12.04,
+     "end": 12.179
+    },
+    {
+     "w": "klar",
+     "start": 12.26,
+     "end": 12.539
+    },
+    {
+     "w": "höher",
+     "start": 12.574,
+     "end": 12.841
+    },
+    {
+     "w": "als",
+     "start": 12.934,
+     "end": 13.096
+    },
+    {
+     "w": "der",
+     "start": 13.154,
+     "end": 13.259
+    },
+    {
+     "w": "vierte.",
+     "start": 13.317,
+     "end": 13.886
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "file": "outro.mp3",
+   "hash": "355c91a9bea7cc26",
+   "duration": 4.119,
+   "words": [
+    {
+     "w": "Das",
+     "start": 0,
+     "end": 0.197
+    },
+    {
+     "w": "war",
+     "start": 0.244,
+     "end": 0.337
+    },
+    {
+     "w": "Teil",
+     "start": 0.383,
+     "end": 0.58
+    },
+    {
+     "w": "eins.",
+     "start": 0.662,
+     "end": 0.998
+    },
+    {
+     "w": "Teil",
+     "start": 1.115,
+     "end": 1.3
+    },
+    {
+     "w": "zwei",
+     "start": 1.347,
+     "end": 1.544
+    },
+    {
+     "w": "folgt,",
+     "start": 1.614,
+     "end": 1.927
+    },
+    {
+     "w": "sobald",
+     "start": 2.078,
+     "end": 2.334
+    },
+    {
+     "w": "er",
+     "start": 2.38,
+     "end": 2.426
+    },
+    {
+     "w": "freigeschaltet",
+     "start": 2.473,
+     "end": 3.158
+    },
+    {
+     "w": "ist.",
+     "start": 3.228,
+     "end": 3.669
+    }
+   ]
+  }
+ ]
+}
