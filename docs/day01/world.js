@@ -163,7 +163,8 @@ export function createWorld({ THREE, scene, camera, script }) {
       stack: v(stackX(id), slotY(slot), -1),
       spin: ((i * 37) % 11) / 11 - 0.5,
       // Messy but non-overlapping: 2 rows × 11 slots, permuted, with a little jitter.
-      heap: v(-6 + ((i * 7) % 11) * 1.2 + (((i * 13) % 5) - 2) * 0.06, CRATE / 2, -5.4 + Math.floor(i / 11) * 1.4 + ((i % 3) - 1) * 0.15),
+      // A rotated crate needs up to 0.8·√2 ≈ 1.13; slots are ≥ 1.17 apart.
+      heap: v(-6.25 + ((i * 7) % 11) * 1.25 + (((i * 13) % 5) - 2) * 0.02, CRATE / 2, -5.4 + Math.floor(i / 11) * 1.4 + ((i % 3) - 1) * 0.15),
       heapRot: ((i * 71) % 13) / 13 * Math.PI,
     };
   });
@@ -300,6 +301,7 @@ export function createWorld({ THREE, scene, camera, script }) {
     // Glow + dimming of the losers in the ranking scenes
     for (const [id, mat] of materials) {
       mat.emissiveIntensity = glowFor(id, sceneKey, p, t);
+      mat.emissive.set(highlight(id, sceneKey) === 'rare' ? 0x8cc8ff : 0xffffff);
       const dim = s >= at('top3') && s < at('tie') && !highlight(id, sceneKey) ? 0.45 : 1;
       mat.color.setScalar(dim);
     }
