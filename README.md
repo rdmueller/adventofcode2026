@@ -15,3 +15,13 @@ Advent of Code ist [frei nutzbar, aber nicht frei kopierbar](https://adventofcod
 npm test                 # Tests gegen die Beispiele aus den Rätseln
 npm run solve -- 1       # braucht inputs/day01.txt (nicht im Repo)
 ```
+
+## Filme bauen
+
+```sh
+NODE_USE_ENV_PROXY=1 node tools/tts.mjs 1   # Sprache für docs/day01 erzeugen (ElevenLabs)
+python3 -m http.server -d docs              # lokal ansehen
+```
+
+`docs/engine/` ist der wiederverwendbare Player (three.js, Timeline, Untertitel, DE/EN).
+Pro Tag: `docs/dayNN/script.js` (Texte, Overlays, Beispieldaten) und `world.js` (3D-Szenen).
