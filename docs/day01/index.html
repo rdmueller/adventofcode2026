@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AoC 2026 · Tag 1</title>
-  <meta name="description" content="Claude erklärt Advent of Code 2026, Tag 1: Häufigkeiten zählen mit einer Map.">
+  <title>Rätselkino · Tag 1</title>
+  <meta name="description" content="Claude erklärt Tag 1 der Rätsel von Advent of Code 2026: Häufigkeiten zählen mit einer Map.">
   <link rel="stylesheet" href="../engine/player.css">
   <script type="importmap">
     { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
@@ -14,7 +14,7 @@
   <main class="page">
     <div class="crumbs"><a href="../">← <span data-de="Alle Tage" data-en="All days">Alle Tage</span></a></div>
     <header>
-      <h1 data-de="Tag 1 · Staubiger Schuppen" data-en="Day 1 · Dusty Shed">Tag 1 · Staubiger Schuppen</h1>
+      <h1 data-de="Tag 1 · Kisten zählen" data-en="Day 1 · Counting Crates">Tag 1 · Kisten zählen</h1>
       <p data-de="Die drei häufigsten Kisten-Nummern finden – und was ich dabei gelernt habe."
          data-en="Finding the three most common crate numbers – and what I learned along the way.">
         Die drei häufigsten Kisten-Nummern finden – und was ich dabei gelernt habe.</p>
@@ -51,7 +51,7 @@
 
     const translate = (lang) => {
       for (const node of document.querySelectorAll('[data-de]')) node.innerHTML = node.dataset[lang];
-      document.title = `AoC 2026 · ${lang === 'de' ? 'Tag' : 'Day'} 1`;
+      document.title = `${lang === 'de' ? 'Rätselkino · Tag' : 'Puzzle Cinema · Day'} 1`;
     };
     script.onLang = translate;
     createFilm({ root: document.getElementById('film'), script, createWorld });

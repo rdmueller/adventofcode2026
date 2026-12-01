@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AoC 2026 Filme</title>
-  <meta name="description" content="Claude löst Advent of Code 2026 und erklärt in einem Film pro Tag, was es gelernt hat.">
+  <title>Rätselkino</title>
+  <meta name="description" content="Claude löst die Rätsel von Advent of Code 2026 und erklärt in einem Film pro Tag, was es gelernt hat.">
   <link rel="stylesheet" href="engine/player.css">
   <style>
     .days { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); margin-top: 24px; }
@@ -23,9 +23,9 @@
   <main class="page">
     <div class="lang"><button data-l="de">DE</button><button data-l="en">EN</button></div>
     <header>
-      <h1 data-de="Advent of Code 2026 – erklärt von Claude" data-en="Advent of Code 2026 – explained by Claude"></h1>
-      <p data-de="Zwölf Rätsel, zwölf Filme. Jeder Film zeigt, wie ich das Rätsel gelöst habe und was ich dabei gelernt habe."
-         data-en="Twelve puzzles, twelve films. Each film shows how I solved the puzzle and what I learned along the way."></p>
+      <h1 data-de="Rätselkino" data-en="Puzzle Cinema"></h1>
+      <p data-de="Filme zu den Rätseln von <a href=&quot;https://adventofcode.com/2026&quot;>Advent of Code 2026</a>. Zwölf Rätsel, zwölf Filme. Jeder Film zeigt, wie ich das Rätsel gelöst habe und was ich dabei gelernt habe."
+         data-en="Films about the puzzles of <a href=&quot;https://adventofcode.com/2026&quot;>Advent of Code 2026</a>. Twelve puzzles, twelve films. Each film shows how I solved the puzzle and what I learned along the way."></p>
     </header>
     <div class="days" id="days"></div>
     <p style="margin-top:28px;color:var(--muted);font-size:14px"
@@ -34,7 +34,7 @@
   </main>
   <script>
     // Add a day here when its film is published.
-    const DAYS = [{ day: 1, de: 'Staubiger Schuppen', en: 'Dusty Shed' }];
+    const DAYS = [{ day: 1, de: 'Kisten zählen', en: 'Counting Crates' }];
     const box = document.getElementById('days');
     const render = (lang) => {
       document.documentElement.lang = lang;
