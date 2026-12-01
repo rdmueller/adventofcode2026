@@ -42,7 +42,8 @@ Claude löst jeden Tag das AoC-Rätsel und produziert einen Erklärfilm
 7. PR nach `main` öffnen (REST: `gh api repos/rdmueller/adventofcode2026/pulls ...`), die Copilot-Review
    abwarten, berechtigte Hinweise umsetzen. Dann **selbst mergen** (Ralf hat das so gewollt):
    `gh api -X PUT repos/rdmueller/adventofcode2026/pulls/<n>/merge -f merge_method=merge`.
-   Danach den gemergten Branch löschen.
+   Den gemergten Branch nicht selbst löschen: Der Proxy blockiert das (HTTP 403).
+   GitHub löscht ihn automatisch („Automatically delete head branches“ in den Repo-Einstellungen).
    Nicht mergen bei roten Tests, offenen Review-Hinweisen oder wenn ein Stern fehlt – dann Ralf fragen.
 8. Ralf zum Schluss kurz melden: Sterne, Link zum Film
    (`https://rdmueller.github.io/adventofcode2026/dayNN/`), was der Tag Besonderes hatte.
