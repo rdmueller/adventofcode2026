@@ -1,0 +1,9 @@
+{
+  "name": "adventofcode2026",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "solve": "node solutions/run.js"
+  }
+}
