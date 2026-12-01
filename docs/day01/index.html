@@ -22,6 +22,8 @@
 
     <div class="film" id="film"></div>
 
+    <section id="solver"></section>
+
     <div class="notes">
       <section>
         <h2 data-de="Teil 1 in Kürze" data-en="Part 1 in short">Teil 1 in Kürze</h2>
@@ -48,6 +50,9 @@
     import { createFilm } from '../engine/player.js';
     import script from './script.js';
     import { createWorld } from './world.js';
+    import { mountSolver } from '../engine/solver.js';
+
+    mountSolver({ root: document.getElementById('solver'), module: './solve.js' });
 
     const translate = (lang) => {
       for (const node of document.querySelectorAll('[data-de]')) node.innerHTML = node.dataset[lang];

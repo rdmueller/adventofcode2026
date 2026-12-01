@@ -204,3 +204,39 @@ a { color: var(--accent); }
 .notes ul { margin: 0; padding-left: 1.1em; }
 .notes code { font-family: 'JetBrains Mono', monospace; color: var(--text); font-size: 0.9em; }
 .crumbs { font-size: 14px; margin-bottom: 10px; }
+
+/* ---- Solve it yourself ---- */
+.solver { margin-top: 28px; background: var(--surface); border-radius: var(--radius); padding: 16px 18px; }
+.solver h2 { font-family: Fraunces, Georgia, serif; font-size: 1.15rem; margin: 0 0 6px; }
+.solver p { color: var(--muted); margin: 0 0 12px; }
+.solver code { font-family: 'JetBrains Mono', monospace; color: var(--text); }
+.solver textarea {
+  width: 100%;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid #3a322b;
+  border-radius: 8px;
+  padding: 10px;
+  font: 500 13px/1.4 'JetBrains Mono', monospace;
+  resize: vertical;
+}
+.solver textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.solver-actions { display: flex; gap: 14px; align-items: center; margin-top: 10px; flex-wrap: wrap; }
+.solver-run {
+  background: var(--accent);
+  color: #1a1209;
+  border: 0;
+  border-radius: 8px;
+  padding: 9px 20px;
+  font: 600 15px Inter, sans-serif;
+  cursor: pointer;
+}
+.solver-run:disabled { opacity: 0.5; cursor: wait; }
+.solver-file { color: var(--accent); cursor: pointer; font-size: 15px; text-decoration: underline; }
+.solver-results { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; margin: 14px 0 0; align-items: baseline; }
+.solver-results:empty { display: none; }
+.solver-results dt { color: var(--muted); }
+.solver-results dd { margin: 0; }
+.solver-results dd code { font-size: 1.25rem; color: var(--accent); }
+.solver-results small { color: var(--muted); margin-left: 6px; }
+.solver-results .error { color: #ff7a5c; grid-column: 1 / -1; }
