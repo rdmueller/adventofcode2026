@@ -1,0 +1,4 @@
+# Puzzle inputs are personal and must not be published (AoC FAQ)
+inputs/
+node_modules/
+.DS_Store
