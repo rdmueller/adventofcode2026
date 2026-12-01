@@ -45,7 +45,9 @@ Claude löst jeden Tag das AoC-Rätsel und produziert einen Erklärfilm
    Den gemergten Branch nicht selbst löschen: Der Proxy blockiert das (HTTP 403).
    GitHub löscht ihn automatisch („Automatically delete head branches“ in den Repo-Einstellungen).
    Nicht mergen bei roten Tests, offenen Review-Hinweisen oder wenn ein Stern fehlt – dann Ralf fragen.
-8. Ralf zum Schluss kurz melden: Sterne, Link zum Film
+8. Nach dem Merge das Deployment prüfen: GitHub Pages braucht 1–2 Minuten. Danach müssen
+   `https://rdmueller.github.io/adventofcode2026/dayNN/` und eine Audiodatei des Tages HTTP 200 liefern.
+9. Ralf zum Schluss kurz melden: Sterne, Link zum Film
    (`https://rdmueller.github.io/adventofcode2026/dayNN/`), was der Tag Besonderes hatte.
 
 ## Regeln
