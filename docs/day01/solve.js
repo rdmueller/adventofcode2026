@@ -1,9 +1,14 @@
 // Day 1 — find the most common crate IDs.
 // Runs in Node (tests, solutions/run.js) and in the browser ("Solve it yourself" on the day page).
 
-/** One ID per line; blank lines are ignored. */
+/** One ID per line; blank lines are ignored, anything else but a whole number is an error. */
 export const parse = (input) =>
-  input.split('\n').map((l) => l.trim()).filter(Boolean).map(Number);
+  input.split('\n').flatMap((raw, i) => {
+    const line = raw.trim();
+    if (!line) return [];
+    if (!/^\d+$/.test(line)) throw new Error(`line ${i + 1}: "${line}" is not an ID`);
+    return [Number(line)];
+  });
 
 /** Frequency table: ID -> number of occurrences. */
 export const countIds = (ids) => {
