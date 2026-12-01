@@ -24,7 +24,28 @@ Claude löst jeden Tag das AoC-Rätsel und produziert einen Erklärfilm
      „You gave an answer too recently“ → die genannte Wartezeit abwarten.
      „You don't seem to be solving the right level“ → Stand auf der Rätselseite prüfen.
    - Ralf nach jedem Einreichen das Ergebnis melden.
-5. Film bauen in `docs/dayNN/`, Branch `feat/dayNN`, PR nach `main`.
+5. Film bauen auf Branch `feat/dayNN` (von aktuellem `main`):
+   - `docs/dayNN/` mit `index.html`, `script.js` (Segmente, Texte DE/EN, eigene Beispieldaten),
+     `world.js` (three.js-Szenen). Vorlage ist `docs/day01/`; den Player in `docs/engine/` wiederverwenden,
+     nur generisch erweitern.
+   - Inhalt: Aufgabe in eigenen Worten, Ansatz, Teil 2, und vor allem „Was ich gelernt habe“
+     (Algorithmus, Komplexität, Fallen, falsche Fährten des Tages).
+   - Ton: `node tools/tts.mjs N` erzeugt nur geänderte Segmente.
+   - Tag in `docs/index.html` (`DAYS`) eintragen.
+6. Vor dem PR prüfen (Lehren aus Tag 1):
+   - `npm test` grün.
+   - Playwright: Film einmal komplett abspielen und belegen, dass in **jedem** Segment der Ton startet
+     ('playing'-Event pro Datei), auch nach Seek und Sprachwechsel DE/EN.
+   - Screenshots in Desktop- und Handy-Größe (z. B. iPhone 13): Einblendungen und Untertitel lesbar,
+     nichts überlappt oder ragt aus dem Bild.
+   - `git grep` auf Rätseltitel und Zahlen aus dem Original-Beispiel: kein Treffer.
+7. PR nach `main` öffnen (REST: `gh api repos/rdmueller/adventofcode2026/pulls ...`), die Copilot-Review
+   abwarten, berechtigte Hinweise umsetzen. Dann **selbst mergen** (Ralf hat das so gewollt):
+   `gh api -X PUT repos/rdmueller/adventofcode2026/pulls/<n>/merge -f merge_method=merge`.
+   Danach den gemergten Branch löschen.
+   Nicht mergen bei roten Tests, offenen Review-Hinweisen oder wenn ein Stern fehlt – dann Ralf fragen.
+8. Ralf zum Schluss kurz melden: Sterne, Link zum Film
+   (`https://rdmueller.github.io/adventofcode2026/dayNN/`), was der Tag Besonderes hatte.
 
 ## Regeln
 - Rätseltexte und Inputs nie ins Repo (AoC FAQ: „free to use, not free to copy“).
