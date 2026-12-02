@@ -1393,263 +1393,293 @@
   {
    "id": "backwards",
    "file": "backwards.mp3",
-   "hash": "08860a2136ea9e88",
-   "duration": 14.336,
+   "hash": "e8b3b69a7eb8bd18",
+   "duration": 16.797,
    "words": [
     {
      "w": "Second:",
      "start": 0,
-     "end": 0.406
+     "end": 0.476
     },
     {
      "w": "the",
-     "start": 0.43,
-     "end": 0.511
+     "start": 0.557,
+     "end": 0.662
     },
     {
      "w": "rule",
-     "start": 0.569,
-     "end": 0.766
+     "start": 0.708,
+     "end": 0.906
     },
     {
      "w": "sounds",
-     "start": 0.801,
-     "end": 1.057
+     "start": 0.94,
+     "end": 1.196
     },
     {
      "w": "like",
-     "start": 1.091,
-     "end": 1.231
+     "start": 1.231,
+     "end": 1.37
     },
     {
      "w": "a",
-     "start": 1.254,
-     "end": 1.277
+     "start": 1.393,
+     "end": 1.416
     },
     {
      "w": "search,",
-     "start": 1.347,
-     "end": 1.741
+     "start": 1.486,
+     "end": 1.892
     },
     {
      "w": "but",
-     "start": 1.858,
-     "end": 1.997
+     "start": 2.043,
+     "end": 2.194
     },
     {
      "w": "it",
-     "start": 2.043,
-     "end": 2.113
+     "start": 2.241,
+     "end": 2.31
     },
     {
      "w": "is",
-     "start": 2.159,
-     "end": 2.241
+     "start": 2.357,
+     "end": 2.438
     },
     {
      "w": "a",
-     "start": 2.287,
-     "end": 2.322
+     "start": 2.485,
+     "end": 2.508
     },
     {
      "w": "fixed",
-     "start": 2.438,
-     "end": 2.74
+     "start": 2.624,
+     "end": 2.949
     },
     {
      "w": "order.",
-     "start": 2.786,
-     "end": 3.1
+     "start": 3.007,
+     "end": 3.379
     },
     {
      "w": "The",
-     "start": 3.146,
-     "end": 3.262
+     "start": 3.448,
+     "end": 3.564
     },
     {
      "w": "own",
-     "start": 3.32,
-     "end": 3.425
+     "start": 3.622,
+     "end": 3.75
     },
     {
      "w": "colour",
-     "start": 3.471,
-     "end": 3.68
+     "start": 3.808,
+     "end": 4.052
     },
     {
      "w": "always",
-     "start": 3.715,
-     "end": 3.901
+     "start": 4.122,
+     "end": 4.458
     },
     {
      "w": "carries",
-     "start": 3.936,
-     "end": 4.168
+     "start": 4.505,
+     "end": 4.76
     },
     {
      "w": "furthest,",
-     "start": 4.226,
-     "end": 4.737
+     "start": 4.83,
+     "end": 5.317
     },
     {
      "w": "six.",
-     "start": 4.911,
-     "end": 5.329
+     "start": 5.387,
+     "end": 5.84
     },
     {
      "w": "Next",
-     "start": 5.503,
-     "end": 5.712
+     "start": 6.049,
+     "end": 6.269
     },
     {
      "w": "comes",
-     "start": 5.735,
-     "end": 5.886
+     "start": 6.304,
+     "end": 6.467
     },
     {
      "w": "the",
-     "start": 5.909,
-     "end": 5.979
+     "start": 6.49,
+     "end": 6.56
     },
     {
      "w": "colour",
-     "start": 6.002,
-     "end": 6.177
+     "start": 6.594,
+     "end": 6.803
     },
     {
      "w": "just",
-     "start": 6.2,
-     "end": 6.316
+     "start": 6.85,
+     "end": 6.989
     },
     {
      "w": "before",
-     "start": 6.339,
-     "end": 6.629
+     "start": 7.036,
+     "end": 7.349
     },
     {
      "w": "it,",
-     "start": 6.676,
-     "end": 6.885
+     "start": 7.396,
+     "end": 7.593
     },
     {
      "w": "five,",
-     "start": 7.059,
-     "end": 7.546
+     "start": 7.767,
+     "end": 8.266
     },
     {
      "w": "and",
-     "start": 7.697,
-     "end": 7.848
+     "start": 8.417,
+     "end": 8.58
     },
     {
      "w": "so",
-     "start": 7.883,
-     "end": 7.964
+     "start": 8.649,
+     "end": 8.824
     },
     {
      "w": "on",
-     "start": 8.022,
-     "end": 8.081
+     "start": 8.94,
+     "end": 9.056
     },
     {
      "w": "backwards",
-     "start": 8.15,
-     "end": 8.603
-    },
-    {
-     "w": "around",
-     "start": 8.719,
-     "end": 9.033
-    },
-    {
-     "w": "the",
-     "start": 9.067,
-     "end": 9.137
-    },
-    {
-     "w": "circle.",
-     "start": 9.172,
+     "start": 9.125,
      "end": 9.59
     },
     {
-     "w": "So",
-     "start": 9.706,
-     "end": 9.81
+     "w": "around",
+     "start": 9.636,
+     "end": 9.903
     },
     {
      "w": "the",
-     "start": 9.857,
-     "end": 9.927
+     "start": 9.938,
+     "end": 10.008
     },
     {
-     "w": "robot",
-     "start": 9.961,
-     "end": 10.17
+     "w": "circle.",
+     "start": 10.054,
+     "end": 10.507
     },
     {
-     "w": "stays",
-     "start": 10.194,
-     "end": 10.391
+     "w": "So",
+     "start": 10.716,
+     "end": 10.82
     },
     {
-     "w": "on",
-     "start": 10.426,
-     "end": 10.484
-    },
-    {
-     "w": "its",
-     "start": 10.519,
-     "end": 10.612
-    },
-    {
-     "w": "colour",
-     "start": 10.646,
+     "w": "the",
+     "start": 10.879,
      "end": 10.948
     },
     {
-     "w": "until",
-     "start": 11.192,
-     "end": 11.424
+     "w": "robot",
+     "start": 10.983,
+     "end": 11.238
     },
     {
-     "w": "it",
-     "start": 11.459,
+     "w": "stays",
+     "start": 11.273,
      "end": 11.517
     },
     {
-     "w": "runs",
-     "start": 11.564,
+     "w": "on",
+     "start": 11.575,
+     "end": 11.656
+    },
+    {
+     "w": "its",
+     "start": 11.703,
      "end": 11.807
     },
     {
+     "w": "colour",
+     "start": 11.854,
+     "end": 12.167
+    },
+    {
+     "w": "until",
+     "start": 12.376,
+     "end": 12.643
+    },
+    {
+     "w": "it",
+     "start": 12.689,
+     "end": 12.759
+    },
+    {
+     "w": "runs",
+     "start": 12.817,
+     "end": 13.073
+    },
+    {
      "w": "out,",
-     "start": 11.865,
-     "end": 12.121
+     "start": 13.119,
+     "end": 13.386
     },
     {
      "w": "then",
-     "start": 12.272,
-     "end": 12.411
+     "start": 13.56,
+     "end": 13.723
     },
     {
      "w": "slides",
-     "start": 12.446,
-     "end": 12.69
+     "start": 13.769,
+     "end": 14.048
     },
     {
-     "w": "back",
-     "start": 12.748,
-     "end": 12.957
+     "w": "backwards",
+     "start": 14.106,
+     "end": 14.535
     },
     {
-     "w": "one",
-     "start": 13.108,
-     "end": 13.34
+     "w": "to",
+     "start": 14.57,
+     "end": 14.64
     },
     {
-     "w": "colour.",
-     "start": 13.386,
-     "end": 13.886
+     "w": "the",
+     "start": 14.71,
+     "end": 14.779
+    },
+    {
+     "w": "next",
+     "start": 14.826,
+     "end": 15.046
+    },
+    {
+     "w": "colour",
+     "start": 15.093,
+     "end": 15.337
+    },
+    {
+     "w": "that",
+     "start": 15.383,
+     "end": 15.499
+    },
+    {
+     "w": "is",
+     "start": 15.546,
+     "end": 15.604
+    },
+    {
+     "w": "still",
+     "start": 15.638,
+     "end": 15.836
+    },
+    {
+     "w": "left.",
+     "start": 15.905,
+     "end": 16.347
     }
    ]
   },

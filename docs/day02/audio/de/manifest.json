@@ -1313,253 +1313,278 @@
   {
    "id": "backwards",
    "file": "backwards.mp3",
-   "hash": "cfe4703462b2697e",
-   "duration": 18.608,
+   "hash": "a1313ba12ad0aa3f",
+   "duration": 19.677,
    "words": [
     {
      "w": "Zweitens:",
      "start": 0,
-     "end": 0.731
+     "end": 0.65
     },
     {
      "w": "Die",
-     "start": 0.848,
-     "end": 0.975
+     "start": 0.697,
+     "end": 0.836
     },
     {
      "w": "Regel",
-     "start": 1.01,
-     "end": 1.231
+     "start": 0.882,
+     "end": 1.103
     },
     {
      "w": "klingt",
-     "start": 1.289,
-     "end": 1.509
+     "start": 1.161,
+     "end": 1.405
     },
     {
      "w": "nach",
-     "start": 1.544,
-     "end": 1.695
+     "start": 1.44,
+     "end": 1.591
     },
     {
      "w": "Suchen,",
-     "start": 1.73,
-     "end": 2.276
+     "start": 1.637,
+     "end": 2.194
     },
     {
      "w": "ist",
-     "start": 2.45,
-     "end": 2.647
+     "start": 2.368,
+     "end": 2.531
     },
     {
      "w": "aber",
-     "start": 2.705,
-     "end": 2.868
+     "start": 2.589,
+     "end": 2.74
     },
     {
      "w": "eine",
-     "start": 2.914,
-     "end": 3.065
+     "start": 2.775,
+     "end": 2.926
     },
     {
      "w": "feste",
-     "start": 3.146,
-     "end": 3.541
+     "start": 2.995,
+     "end": 3.367
     },
     {
      "w": "Reihenfolge.",
-     "start": 3.599,
-     "end": 4.284
+     "start": 3.437,
+     "end": 4.133
     },
     {
      "w": "Am",
-     "start": 4.493,
-     "end": 4.598
+     "start": 4.18,
+     "end": 4.296
     },
     {
      "w": "weitesten",
-     "start": 4.644,
-     "end": 5.108
+     "start": 4.342,
+     "end": 4.737
     },
     {
      "w": "trägt",
-     "start": 5.259,
-     "end": 5.503
+     "start": 4.783,
+     "end": 4.992
     },
     {
      "w": "immer",
-     "start": 5.538,
-     "end": 5.735
+     "start": 5.027,
+     "end": 5.201
     },
     {
      "w": "die",
-     "start": 5.77,
-     "end": 5.875
+     "start": 5.236,
+     "end": 5.341
     },
     {
      "w": "eigene",
-     "start": 5.944,
-     "end": 6.258
+     "start": 5.41,
+     "end": 5.747
     },
     {
      "w": "Farbe,",
-     "start": 6.304,
-     "end": 6.861
+     "start": 5.793,
+     "end": 6.304
     },
     {
      "w": "sechs.",
-     "start": 7.012,
-     "end": 7.465
+     "start": 6.432,
+     "end": 6.896
     },
     {
      "w": "Danach",
-     "start": 7.616,
-     "end": 7.999
+     "start": 6.92,
+     "end": 7.256
     },
     {
      "w": "die",
-     "start": 8.069,
-     "end": 8.15
+     "start": 7.291,
+     "end": 7.372
     },
     {
      "w": "Farbe",
-     "start": 8.185,
-     "end": 8.417
+     "start": 7.407,
+     "end": 7.686
     },
     {
      "w": "direkt",
-     "start": 8.452,
-     "end": 8.731
+     "start": 7.732,
+     "end": 8.046
     },
     {
      "w": "davor,",
-     "start": 8.754,
-     "end": 9.323
+     "start": 8.069,
+     "end": 8.638
     },
     {
      "w": "fünf,",
-     "start": 9.474,
-     "end": 9.985
+     "start": 8.812,
+     "end": 9.323
     },
     {
      "w": "und",
-     "start": 10.159,
-     "end": 10.344
+     "start": 9.497,
+     "end": 9.659
     },
     {
      "w": "so",
-     "start": 10.391,
-     "end": 10.472
+     "start": 9.706,
+     "end": 9.81
     },
     {
      "w": "weiter",
-     "start": 10.53,
-     "end": 10.832
+     "start": 9.857,
+     "end": 10.124
     },
     {
      "w": "rückwärts",
-     "start": 10.948,
-     "end": 11.389
+     "start": 10.194,
+     "end": 10.646
     },
     {
      "w": "um",
-     "start": 11.447,
-     "end": 11.517
+     "start": 10.774,
+     "end": 10.937
     },
     {
      "w": "den",
-     "start": 11.552,
-     "end": 11.668
+     "start": 10.995,
+     "end": 11.111
     },
     {
      "w": "Kreis.",
-     "start": 11.738,
-     "end": 12.26
+     "start": 11.169,
+     "end": 11.68
     },
     {
      "w": "Der",
-     "start": 12.434,
-     "end": 12.574
+     "start": 11.889,
+     "end": 12.016
     },
     {
      "w": "Roboter",
-     "start": 12.597,
-     "end": 13.003
+     "start": 12.04,
+     "end": 12.388
     },
     {
      "w": "bleibt",
-     "start": 13.177,
-     "end": 13.421
+     "start": 12.434,
+     "end": 12.736
     },
     {
      "w": "also",
-     "start": 13.468,
-     "end": 13.63
+     "start": 12.794,
+     "end": 13.061
     },
     {
      "w": "auf",
-     "start": 13.7,
-     "end": 13.781
+     "start": 13.131,
+     "end": 13.247
     },
     {
      "w": "seiner",
-     "start": 13.816,
-     "end": 14.013
+     "start": 13.294,
+     "end": 13.514
     },
     {
      "w": "Farbe,",
-     "start": 14.071,
-     "end": 14.617
+     "start": 13.573,
+     "end": 14.083
     },
     {
      "w": "bis",
-     "start": 14.71,
-     "end": 14.861
+     "start": 14.199,
+     "end": 14.374
     },
     {
      "w": "sie",
-     "start": 14.884,
-     "end": 15
+     "start": 14.408,
+     "end": 14.536
     },
     {
      "w": "aufgebraucht",
-     "start": 15.07,
-     "end": 15.638
+     "start": 14.594,
+     "end": 15.163
     },
     {
      "w": "ist,",
-     "start": 15.72,
-     "end": 15.929
+     "start": 15.244,
+     "end": 15.442
     },
     {
      "w": "und",
-     "start": 16.103,
-     "end": 16.254
+     "start": 15.616,
+     "end": 15.744
     },
     {
      "w": "rutscht",
-     "start": 16.323,
-     "end": 16.602
+     "start": 15.79,
+     "end": 16.057
     },
     {
      "w": "dann",
-     "start": 16.637,
-     "end": 16.834
+     "start": 16.08,
+     "end": 16.254
     },
     {
-     "w": "eine",
-     "start": 16.95,
-     "end": 17.125
+     "w": "rückwärts",
+     "start": 16.324,
+     "end": 16.73
     },
     {
-     "w": "Farbe",
-     "start": 17.171,
-     "end": 17.473
+     "w": "zur",
+     "start": 16.765,
+     "end": 16.881
     },
     {
-     "w": "zurück.",
-     "start": 17.519,
-     "end": 18.158
+     "w": "nächsten",
+     "start": 16.928,
+     "end": 17.264
+    },
+    {
+     "w": "Farbe,",
+     "start": 17.323,
+     "end": 17.764
+    },
+    {
+     "w": "die",
+     "start": 17.915,
+     "end": 18.031
+    },
+    {
+     "w": "noch",
+     "start": 18.077,
+     "end": 18.217
+    },
+    {
+     "w": "übrig",
+     "start": 18.309,
+     "end": 18.751
+    },
+    {
+     "w": "ist.",
+     "start": 18.774,
+     "end": 19.227
     }
    ]
   },

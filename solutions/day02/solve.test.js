@@ -24,7 +24,7 @@ test('step wraps around the end of the cycle', () => {
   assert.equal(step(4, 2), 4); // blue -> yellow
 });
 
-test('part 1: own example "gyrrv" travels 3 + 4 + 4 + 6 + 5 = 22', () => {
+test('part 1: own example "gyrrv" travels 3 + 5 + 4 + 6 + 5 = 23', () => {
   assert.equal(part1('gyrrv'), 23);
 });
 

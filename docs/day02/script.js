@@ -109,8 +109,8 @@ export const segments = [
     },
     overlayAt: 0.1,
     text: {
-      de: 'Zweitens: Die Regel klingt nach Suchen, ist aber eine feste Reihenfolge. Am weitesten trägt immer die eigene Farbe, sechs. Danach die Farbe direkt davor, fünf, und so weiter rückwärts um den Kreis. Der Roboter bleibt also auf seiner Farbe, bis sie aufgebraucht ist, und rutscht dann eine Farbe zurück.',
-      en: 'Second: the rule sounds like a search, but it is a fixed order. The own colour always carries furthest, six. Next comes the colour just before it, five, and so on backwards around the circle. So the robot stays on its colour until it runs out, then slides back one colour.',
+      de: 'Zweitens: Die Regel klingt nach Suchen, ist aber eine feste Reihenfolge. Am weitesten trägt immer die eigene Farbe, sechs. Danach die Farbe direkt davor, fünf, und so weiter rückwärts um den Kreis. Der Roboter bleibt also auf seiner Farbe, bis sie aufgebraucht ist, und rutscht dann rückwärts zur nächsten Farbe, die noch übrig ist.',
+      en: 'Second: the rule sounds like a search, but it is a fixed order. The own colour always carries furthest, six. Next comes the colour just before it, five, and so on backwards around the circle. So the robot stays on its colour until it runs out, then slides backwards to the next colour that is still left.',
     },
   },
   {
