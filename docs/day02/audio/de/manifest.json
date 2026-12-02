@@ -1,0 +1,2086 @@
+{
+ "voice": "Bln19NIJw0MUD9YPzbVE",
+ "model": "eleven_multilingual_v2",
+ "segments": [
+  {
+   "id": "intro",
+   "file": "intro.mp3",
+   "hash": "3f5b88f40431c378",
+   "duration": 12.664,
+   "words": [
+    {
+     "w": "Tag",
+     "start": 0,
+     "end": 0.348
+    },
+    {
+     "w": "zwei.",
+     "start": 0.43,
+     "end": 0.824
+    },
+    {
+     "w": "Ein",
+     "start": 0.94,
+     "end": 1.057
+    },
+    {
+     "w": "kleiner",
+     "start": 1.08,
+     "end": 1.358
+    },
+    {
+     "w": "Roboter",
+     "start": 1.382,
+     "end": 1.741
+    },
+    {
+     "w": "steht",
+     "start": 1.8,
+     "end": 1.974
+    },
+    {
+     "w": "am",
+     "start": 2.02,
+     "end": 2.101
+    },
+    {
+     "w": "Anfang",
+     "start": 2.171,
+     "end": 2.496
+    },
+    {
+     "w": "eines",
+     "start": 2.554,
+     "end": 2.775
+    },
+    {
+     "w": "endlosen",
+     "start": 2.844,
+     "end": 3.286
+    },
+    {
+     "w": "Weges",
+     "start": 3.332,
+     "end": 3.599
+    },
+    {
+     "w": "aus",
+     "start": 3.657,
+     "end": 3.773
+    },
+    {
+     "w": "Trittsteinen.",
+     "start": 3.831,
+     "end": 4.493
+    },
+    {
+     "w": "Die",
+     "start": 4.516,
+     "end": 4.621
+    },
+    {
+     "w": "Steine",
+     "start": 4.644,
+     "end": 4.923
+    },
+    {
+     "w": "wiederholen",
+     "start": 4.957,
+     "end": 5.352
+    },
+    {
+     "w": "immer",
+     "start": 5.387,
+     "end": 5.596
+    },
+    {
+     "w": "dieselben",
+     "start": 5.642,
+     "end": 6.06
+    },
+    {
+     "w": "sechs",
+     "start": 6.095,
+     "end": 6.316
+    },
+    {
+     "w": "Farben:",
+     "start": 6.374,
+     "end": 6.827
+    },
+    {
+     "w": "Rot,",
+     "start": 6.978,
+     "end": 7.326
+    },
+    {
+     "w": "Orange,",
+     "start": 7.442,
+     "end": 7.999
+    },
+    {
+     "w": "Gelb,",
+     "start": 8.15,
+     "end": 8.603
+    },
+    {
+     "w": "Grün,",
+     "start": 8.777,
+     "end": 9.265
+    },
+    {
+     "w": "Blau,",
+     "start": 9.381,
+     "end": 9.903
+    },
+    {
+     "w": "Violett,",
+     "start": 10.054,
+     "end": 10.6
+    },
+    {
+     "w": "und",
+     "start": 10.925,
+     "end": 11.041
+    },
+    {
+     "w": "dann",
+     "start": 11.076,
+     "end": 11.215
+    },
+    {
+     "w": "wieder",
+     "start": 11.25,
+     "end": 11.436
+    },
+    {
+     "w": "von",
+     "start": 11.471,
+     "end": 11.61
+    },
+    {
+     "w": "vorn.",
+     "start": 11.691,
+     "end": 12.214
+    }
+   ]
+  },
+  {
+   "id": "task",
+   "file": "task.mp3",
+   "hash": "b044b9df31d4e4a0",
+   "duration": 16.147,
+   "words": [
+    {
+     "w": "Der",
+     "start": 0,
+     "end": 0.197
+    },
+    {
+     "w": "Roboter",
+     "start": 0.244,
+     "end": 0.592
+    },
+    {
+     "w": "bekommt",
+     "start": 0.639,
+     "end": 0.917
+    },
+    {
+     "w": "ein",
+     "start": 0.964,
+     "end": 1.045
+    },
+    {
+     "w": "Programm,",
+     "start": 1.103,
+     "end": 1.683
+    },
+    {
+     "w": "eine",
+     "start": 1.8,
+     "end": 1.974
+    },
+    {
+     "w": "Folge",
+     "start": 2.02,
+     "end": 2.299
+    },
+    {
+     "w": "von",
+     "start": 2.345,
+     "end": 2.519
+    },
+    {
+     "w": "Farb-Buchstaben.",
+     "start": 2.647,
+     "end": 3.692
+    },
+    {
+     "w": "Bei",
+     "start": 3.866,
+     "end": 4.029
+    },
+    {
+     "w": "jedem",
+     "start": 4.063,
+     "end": 4.319
+    },
+    {
+     "w": "Buchstaben",
+     "start": 4.365,
+     "end": 4.899
+    },
+    {
+     "w": "hüpft",
+     "start": 5.074,
+     "end": 5.375
+    },
+    {
+     "w": "er",
+     "start": 5.422,
+     "end": 5.492
+    },
+    {
+     "w": "zum",
+     "start": 5.538,
+     "end": 5.666
+    },
+    {
+     "w": "nächsten",
+     "start": 5.712,
+     "end": 6.037
+    },
+    {
+     "w": "Stein",
+     "start": 6.084,
+     "end": 6.444
+    },
+    {
+     "w": "dieser",
+     "start": 6.618,
+     "end": 6.92
+    },
+    {
+     "w": "Farbe.",
+     "start": 6.989,
+     "end": 7.477
+    },
+    {
+     "w": "Er",
+     "start": 7.558,
+     "end": 7.663
+    },
+    {
+     "w": "startet",
+     "start": 7.686,
+     "end": 8.046
+    },
+    {
+     "w": "auf",
+     "start": 8.092,
+     "end": 8.197
+    },
+    {
+     "w": "Rot.",
+     "start": 8.278,
+     "end": 8.731
+    },
+    {
+     "w": "Die",
+     "start": 8.882,
+     "end": 9.021
+    },
+    {
+     "w": "Frage:",
+     "start": 9.067,
+     "end": 9.555
+    },
+    {
+     "w": "Wie",
+     "start": 9.764,
+     "end": 9.938
+    },
+    {
+     "w": "weit",
+     "start": 9.985,
+     "end": 10.194
+    },
+    {
+     "w": "kommt",
+     "start": 10.24,
+     "end": 10.449
+    },
+    {
+     "w": "er",
+     "start": 10.495,
+     "end": 10.542
+    },
+    {
+     "w": "insgesamt?",
+     "start": 10.612,
+     "end": 11.331
+    },
+    {
+     "w": "Mein",
+     "start": 11.714,
+     "end": 11.842
+    },
+    {
+     "w": "eigenes",
+     "start": 11.889,
+     "end": 12.132
+    },
+    {
+     "w": "Beispiel",
+     "start": 12.19,
+     "end": 12.62
+    },
+    {
+     "w": "heißt",
+     "start": 12.69,
+     "end": 12.992
+    },
+    {
+     "w": "g,",
+     "start": 13.201,
+     "end": 13.56
+    },
+    {
+     "w": "y,",
+     "start": 13.642,
+     "end": 13.769
+    },
+    {
+     "w": "r,",
+     "start": 14.013,
+     "end": 14.571
+    },
+    {
+     "w": "r,",
+     "start": 14.721,
+     "end": 15
+    },
+    {
+     "w": "v.",
+     "start": 15.116,
+     "end": 15.697
+    }
+   ]
+  },
+  {
+   "id": "run1",
+   "file": "run1.mp3",
+   "hash": "1bd168955ae85d68",
+   "duration": 20.001,
+   "words": [
+    {
+     "w": "Von",
+     "start": 0,
+     "end": 0.221
+    },
+    {
+     "w": "Rot",
+     "start": 0.267,
+     "end": 0.569
+    },
+    {
+     "w": "nach",
+     "start": 0.65,
+     "end": 0.859
+    },
+    {
+     "w": "Grün",
+     "start": 0.894,
+     "end": 1.254
+    },
+    {
+     "w": "sind",
+     "start": 1.428,
+     "end": 1.637
+    },
+    {
+     "w": "es",
+     "start": 1.683,
+     "end": 1.765
+    },
+    {
+     "w": "drei",
+     "start": 1.823,
+     "end": 2.148
+    },
+    {
+     "w": "Steine.",
+     "start": 2.194,
+     "end": 2.728
+    },
+    {
+     "w": "Von",
+     "start": 2.81,
+     "end": 2.984
+    },
+    {
+     "w": "Grün",
+     "start": 3.03,
+     "end": 3.344
+    },
+    {
+     "w": "zum",
+     "start": 3.518,
+     "end": 3.704
+    },
+    {
+     "w": "nächsten",
+     "start": 3.75,
+     "end": 4.052
+    },
+    {
+     "w": "Gelb",
+     "start": 4.11,
+     "end": 4.4
+    },
+    {
+     "w": "fünf,",
+     "start": 4.574,
+     "end": 5.143
+    },
+    {
+     "w": "denn",
+     "start": 5.317,
+     "end": 5.468
+    },
+    {
+     "w": "Gelb",
+     "start": 5.538,
+     "end": 5.863
+    },
+    {
+     "w": "liegt",
+     "start": 6.072,
+     "end": 6.269
+    },
+    {
+     "w": "schon",
+     "start": 6.293,
+     "end": 6.444
+    },
+    {
+     "w": "hinter",
+     "start": 6.49,
+     "end": 6.722
+    },
+    {
+     "w": "ihm.",
+     "start": 6.769,
+     "end": 7.059
+    },
+    {
+     "w": "Dann",
+     "start": 7.233,
+     "end": 7.57
+    },
+    {
+     "w": "vier",
+     "start": 7.895,
+     "end": 8.278
+    },
+    {
+     "w": "bis",
+     "start": 8.394,
+     "end": 8.591
+    },
+    {
+     "w": "Rot.",
+     "start": 8.661,
+     "end": 9.033
+    },
+    {
+     "w": "Und",
+     "start": 9.149,
+     "end": 9.276
+    },
+    {
+     "w": "jetzt",
+     "start": 9.334,
+     "end": 9.613
+    },
+    {
+     "w": "Rot",
+     "start": 9.822,
+     "end": 10.205
+    },
+    {
+     "w": "auf",
+     "start": 10.484,
+     "end": 10.67
+    },
+    {
+     "w": "Rot:",
+     "start": 10.751,
+     "end": 11.18
+    },
+    {
+     "w": "Der",
+     "start": 11.355,
+     "end": 11.482
+    },
+    {
+     "w": "Stein",
+     "start": 11.517,
+     "end": 11.807
+    },
+    {
+     "w": "unter",
+     "start": 11.889,
+     "end": 12.132
+    },
+    {
+     "w": "ihm",
+     "start": 12.19,
+     "end": 12.341
+    },
+    {
+     "w": "zählt",
+     "start": 12.423,
+     "end": 12.725
+    },
+    {
+     "w": "nicht,",
+     "start": 12.794,
+     "end": 13.084
+    },
+    {
+     "w": "also",
+     "start": 13.177,
+     "end": 13.41
+    },
+    {
+     "w": "eine",
+     "start": 13.479,
+     "end": 13.607
+    },
+    {
+     "w": "ganze",
+     "start": 13.642,
+     "end": 13.967
+    },
+    {
+     "w": "Runde,",
+     "start": 14.025,
+     "end": 14.547
+    },
+    {
+     "w": "sechs.",
+     "start": 14.675,
+     "end": 15.197
+    },
+    {
+     "w": "Zum",
+     "start": 15.279,
+     "end": 15.418
+    },
+    {
+     "w": "Schluss",
+     "start": 15.453,
+     "end": 15.813
+    },
+    {
+     "w": "fünf",
+     "start": 16.091,
+     "end": 16.486
+    },
+    {
+     "w": "bis",
+     "start": 16.811,
+     "end": 17.02
+    },
+    {
+     "w": "Violett.",
+     "start": 17.09,
+     "end": 17.67
+    },
+    {
+     "w": "Zusammen",
+     "start": 17.821,
+     "end": 18.193
+    },
+    {
+     "w": "dreiundzwanzig.",
+     "start": 18.402,
+     "end": 19.551
+    }
+   ]
+  },
+  {
+   "id": "ring",
+   "file": "ring.mp3",
+   "hash": "f50906ff138f3668",
+   "duration": 21.162,
+   "words": [
+    {
+     "w": "Was",
+     "start": 0,
+     "end": 0.186
+    },
+    {
+     "w": "ich",
+     "start": 0.232,
+     "end": 0.313
+    },
+    {
+     "w": "gelernt",
+     "start": 0.36,
+     "end": 0.697
+    },
+    {
+     "w": "habe,",
+     "start": 0.743,
+     "end": 1.161
+    },
+    {
+     "w": "erstens:",
+     "start": 1.277,
+     "end": 1.892
+    },
+    {
+     "w": "Der",
+     "start": 2.043,
+     "end": 2.171
+    },
+    {
+     "w": "endlose",
+     "start": 2.218,
+     "end": 2.601
+    },
+    {
+     "w": "Weg",
+     "start": 2.647,
+     "end": 2.844
+    },
+    {
+     "w": "ist",
+     "start": 2.914,
+     "end": 3.03
+    },
+    {
+     "w": "in",
+     "start": 3.065,
+     "end": 3.123
+    },
+    {
+     "w": "Wahrheit",
+     "start": 3.181,
+     "end": 3.611
+    },
+    {
+     "w": "ein",
+     "start": 3.68,
+     "end": 3.773
+    },
+    {
+     "w": "Kreis",
+     "start": 3.831,
+     "end": 4.122
+    },
+    {
+     "w": "mit",
+     "start": 4.18,
+     "end": 4.319
+    },
+    {
+     "w": "sechs",
+     "start": 4.365,
+     "end": 4.621
+    },
+    {
+     "w": "Feldern.",
+     "start": 4.679,
+     "end": 5.201
+    },
+    {
+     "w": "Einen",
+     "start": 5.352,
+     "end": 5.631
+    },
+    {
+     "w": "Hüpfer",
+     "start": 5.677,
+     "end": 6.06
+    },
+    {
+     "w": "rechnet",
+     "start": 6.269,
+     "end": 6.583
+    },
+    {
+     "w": "man",
+     "start": 6.641,
+     "end": 6.815
+    },
+    {
+     "w": "modulo",
+     "start": 6.966,
+     "end": 7.419
+    },
+    {
+     "w": "sechs.",
+     "start": 7.477,
+     "end": 7.918
+    },
+    {
+     "w": "Die",
+     "start": 8.127,
+     "end": 8.255
+    },
+    {
+     "w": "Falle",
+     "start": 8.29,
+     "end": 8.499
+    },
+    {
+     "w": "steckt",
+     "start": 8.533,
+     "end": 8.766
+    },
+    {
+     "w": "in",
+     "start": 8.8,
+     "end": 8.847
+    },
+    {
+     "w": "der",
+     "start": 8.882,
+     "end": 8.963
+    },
+    {
+     "w": "gleichen",
+     "start": 8.998,
+     "end": 9.346
+    },
+    {
+     "w": "Farbe:",
+     "start": 9.416,
+     "end": 9.845
+    },
+    {
+     "w": "Modulo",
+     "start": 10.019,
+     "end": 10.414
+    },
+    {
+     "w": "ergäbe",
+     "start": 10.472,
+     "end": 10.844
+    },
+    {
+     "w": "null,",
+     "start": 10.89,
+     "end": 11.273
+    },
+    {
+     "w": "richtig",
+     "start": 11.447,
+     "end": 11.819
+    },
+    {
+     "w": "ist",
+     "start": 11.865,
+     "end": 11.981
+    },
+    {
+     "w": "sechs.",
+     "start": 12.016,
+     "end": 12.457
+    },
+    {
+     "w": "Darum",
+     "start": 12.632,
+     "end": 12.968
+    },
+    {
+     "w": "erst",
+     "start": 13.061,
+     "end": 13.212
+    },
+    {
+     "w": "minus",
+     "start": 13.27,
+     "end": 13.514
+    },
+    {
+     "w": "eins,",
+     "start": 13.584,
+     "end": 14.071
+    },
+    {
+     "w": "dann",
+     "start": 14.245,
+     "end": 14.489
+    },
+    {
+     "w": "modulo,",
+     "start": 14.571,
+     "end": 15.197
+    },
+    {
+     "w": "dann",
+     "start": 15.372,
+     "end": 15.639
+    },
+    {
+     "w": "plus",
+     "start": 15.732,
+     "end": 15.999
+    },
+    {
+     "w": "eins.",
+     "start": 16.08,
+     "end": 16.428
+    },
+    {
+     "w": "Und",
+     "start": 16.498,
+     "end": 16.637
+    },
+    {
+     "w": "weil",
+     "start": 16.66,
+     "end": 16.776
+    },
+    {
+     "w": "der",
+     "start": 16.811,
+     "end": 16.904
+    },
+    {
+     "w": "Rest",
+     "start": 16.951,
+     "end": 17.148
+    },
+    {
+     "w": "in",
+     "start": 17.206,
+     "end": 17.264
+    },
+    {
+     "w": "JavaScript",
+     "start": 17.31,
+     "end": 17.74
+    },
+    {
+     "w": "negativ",
+     "start": 17.775,
+     "end": 18.146
+    },
+    {
+     "w": "werden",
+     "start": 18.204,
+     "end": 18.413
+    },
+    {
+     "w": "kann,",
+     "start": 18.46,
+     "end": 18.762
+    },
+    {
+     "w": "addiere",
+     "start": 18.971,
+     "end": 19.307
+    },
+    {
+     "w": "ich",
+     "start": 19.331,
+     "end": 19.4
+    },
+    {
+     "w": "vorher",
+     "start": 19.447,
+     "end": 19.737
+    },
+    {
+     "w": "noch",
+     "start": 19.783,
+     "end": 19.958
+    },
+    {
+     "w": "sechs.",
+     "start": 20.016,
+     "end": 20.712
+    }
+   ]
+  },
+  {
+   "id": "rule2",
+   "file": "rule2.mp3",
+   "hash": "fa0473accdf21662",
+   "duration": 15.589,
+   "words": [
+    {
+     "w": "Teil",
+     "start": 0,
+     "end": 0.279
+    },
+    {
+     "w": "zwei:",
+     "start": 0.337,
+     "end": 0.731
+    },
+    {
+     "w": "Der",
+     "start": 0.789,
+     "end": 0.929
+    },
+    {
+     "w": "Weg",
+     "start": 0.975,
+     "end": 1.184
+    },
+    {
+     "w": "ist",
+     "start": 1.265,
+     "end": 1.405
+    },
+    {
+     "w": "zu",
+     "start": 1.44,
+     "end": 1.556
+    },
+    {
+     "w": "kurz.",
+     "start": 1.625,
+     "end": 2.09
+    },
+    {
+     "w": "Neue",
+     "start": 2.264,
+     "end": 2.496
+    },
+    {
+     "w": "Buchstaben",
+     "start": 2.543,
+     "end": 2.949
+    },
+    {
+     "w": "gibt",
+     "start": 2.984,
+     "end": 3.216
+    },
+    {
+     "w": "es",
+     "start": 3.274,
+     "end": 3.332
+    },
+    {
+     "w": "nicht,",
+     "start": 3.413,
+     "end": 3.634
+    },
+    {
+     "w": "aber",
+     "start": 3.657,
+     "end": 3.808
+    },
+    {
+     "w": "man",
+     "start": 3.843,
+     "end": 3.947
+    },
+    {
+     "w": "darf",
+     "start": 3.982,
+     "end": 4.145
+    },
+    {
+     "w": "die",
+     "start": 4.203,
+     "end": 4.284
+    },
+    {
+     "w": "vorhandenen",
+     "start": 4.331,
+     "end": 4.853
+    },
+    {
+     "w": "umsortieren.",
+     "start": 4.946,
+     "end": 5.759
+    },
+    {
+     "w": "Die",
+     "start": 5.909,
+     "end": 6.049
+    },
+    {
+     "w": "Regel:",
+     "start": 6.095,
+     "end": 6.49
+    },
+    {
+     "w": "Vor",
+     "start": 6.618,
+     "end": 6.769
+    },
+    {
+     "w": "jedem",
+     "start": 6.827,
+     "end": 7.059
+    },
+    {
+     "w": "Hüpfer",
+     "start": 7.105,
+     "end": 7.372
+    },
+    {
+     "w": "nimmt",
+     "start": 7.442,
+     "end": 7.605
+    },
+    {
+     "w": "der",
+     "start": 7.628,
+     "end": 7.721
+    },
+    {
+     "w": "Roboter",
+     "start": 7.767,
+     "end": 8.127
+    },
+    {
+     "w": "den",
+     "start": 8.185,
+     "end": 8.324
+    },
+    {
+     "w": "Buchstaben,",
+     "start": 8.382,
+     "end": 9.067
+    },
+    {
+     "w": "der",
+     "start": 9.242,
+     "end": 9.392
+    },
+    {
+     "w": "ihn",
+     "start": 9.462,
+     "end": 9.567
+    },
+    {
+     "w": "am",
+     "start": 9.625,
+     "end": 9.706
+    },
+    {
+     "w": "weitesten",
+     "start": 9.764,
+     "end": 10.217
+    },
+    {
+     "w": "trägt.",
+     "start": 10.263,
+     "end": 10.623
+    },
+    {
+     "w": "Aus",
+     "start": 10.739,
+     "end": 10.948
+    },
+    {
+     "w": "g,",
+     "start": 11.029,
+     "end": 11.204
+    },
+    {
+     "w": "y,",
+     "start": 11.25,
+     "end": 11.494
+    },
+    {
+     "w": "r,",
+     "start": 11.552,
+     "end": 11.958
+    },
+    {
+     "w": "r,",
+     "start": 11.993,
+     "end": 12.167
+    },
+    {
+     "w": "v",
+     "start": 12.341,
+     "end": 12.666
+    },
+    {
+     "w": "wird",
+     "start": 12.69,
+     "end": 12.852
+    },
+    {
+     "w": "so",
+     "start": 12.887,
+     "end": 13.108
+    },
+    {
+     "w": "r,",
+     "start": 13.224,
+     "end": 13.56
+    },
+    {
+     "w": "r,",
+     "start": 13.595,
+     "end": 13.804
+    },
+    {
+     "w": "v,",
+     "start": 13.862,
+     "end": 14.013
+    },
+    {
+     "w": "g,",
+     "start": 14.129,
+     "end": 14.373
+    },
+    {
+     "w": "y.",
+     "start": 14.408,
+     "end": 15.139
+    }
+   ]
+  },
+  {
+   "id": "run2",
+   "file": "run2.mp3",
+   "hash": "2ff1b4dcecaf78e9",
+   "duration": 15.357,
+   "words": [
+    {
+     "w": "Auf",
+     "start": 0,
+     "end": 0.139
+    },
+    {
+     "w": "der",
+     "start": 0.174,
+     "end": 0.244
+    },
+    {
+     "w": "zweiten",
+     "start": 0.279,
+     "end": 0.615
+    },
+    {
+     "w": "Bahn",
+     "start": 0.662,
+     "end": 0.964
+    },
+    {
+     "w": "hüpft",
+     "start": 1.115,
+     "end": 1.405
+    },
+    {
+     "w": "er",
+     "start": 1.463,
+     "end": 1.521
+    },
+    {
+     "w": "neu",
+     "start": 1.579,
+     "end": 1.788
+    },
+    {
+     "w": "los.",
+     "start": 1.834,
+     "end": 2.287
+    },
+    {
+     "w": "Zweimal",
+     "start": 2.461,
+     "end": 2.902
+    },
+    {
+     "w": "Rot,",
+     "start": 2.961,
+     "end": 3.379
+    },
+    {
+     "w": "je",
+     "start": 3.587,
+     "end": 3.738
+    },
+    {
+     "w": "sechs.",
+     "start": 3.808,
+     "end": 4.319
+    },
+    {
+     "w": "Kein",
+     "start": 4.435,
+     "end": 4.667
+    },
+    {
+     "w": "Rot",
+     "start": 4.725,
+     "end": 4.934
+    },
+    {
+     "w": "mehr,",
+     "start": 4.992,
+     "end": 5.19
+    },
+    {
+     "w": "also",
+     "start": 5.224,
+     "end": 5.666
+    },
+    {
+     "w": "Violett,",
+     "start": 5.782,
+     "end": 6.362
+    },
+    {
+     "w": "fünf.",
+     "start": 6.455,
+     "end": 6.954
+    },
+    {
+     "w": "Dann",
+     "start": 7.105,
+     "end": 7.384
+    },
+    {
+     "w": "Grün,",
+     "start": 7.465,
+     "end": 8.011
+    },
+    {
+     "w": "vier,",
+     "start": 8.127,
+     "end": 8.615
+    },
+    {
+     "w": "und",
+     "start": 8.766,
+     "end": 9.067
+    },
+    {
+     "w": "Gelb,",
+     "start": 9.276,
+     "end": 9.799
+    },
+    {
+     "w": "fünf.",
+     "start": 9.915,
+     "end": 10.426
+    },
+    {
+     "w": "Sechsundzwanzig",
+     "start": 10.635,
+     "end": 11.552
+    },
+    {
+     "w": "statt",
+     "start": 11.645,
+     "end": 11.9
+    },
+    {
+     "w": "dreiundzwanzig,",
+     "start": 11.923,
+     "end": 12.864
+    },
+    {
+     "w": "mit",
+     "start": 12.98,
+     "end": 13.131
+    },
+    {
+     "w": "genau",
+     "start": 13.189,
+     "end": 13.468
+    },
+    {
+     "w": "denselben",
+     "start": 13.514,
+     "end": 13.978
+    },
+    {
+     "w": "Buchstaben.",
+     "start": 14.036,
+     "end": 14.907
+    }
+   ]
+  },
+  {
+   "id": "backwards",
+   "file": "backwards.mp3",
+   "hash": "a1313ba12ad0aa3f",
+   "duration": 19.677,
+   "words": [
+    {
+     "w": "Zweitens:",
+     "start": 0,
+     "end": 0.65
+    },
+    {
+     "w": "Die",
+     "start": 0.697,
+     "end": 0.836
+    },
+    {
+     "w": "Regel",
+     "start": 0.882,
+     "end": 1.103
+    },
+    {
+     "w": "klingt",
+     "start": 1.161,
+     "end": 1.405
+    },
+    {
+     "w": "nach",
+     "start": 1.44,
+     "end": 1.591
+    },
+    {
+     "w": "Suchen,",
+     "start": 1.637,
+     "end": 2.194
+    },
+    {
+     "w": "ist",
+     "start": 2.368,
+     "end": 2.531
+    },
+    {
+     "w": "aber",
+     "start": 2.589,
+     "end": 2.74
+    },
+    {
+     "w": "eine",
+     "start": 2.775,
+     "end": 2.926
+    },
+    {
+     "w": "feste",
+     "start": 2.995,
+     "end": 3.367
+    },
+    {
+     "w": "Reihenfolge.",
+     "start": 3.437,
+     "end": 4.133
+    },
+    {
+     "w": "Am",
+     "start": 4.18,
+     "end": 4.296
+    },
+    {
+     "w": "weitesten",
+     "start": 4.342,
+     "end": 4.737
+    },
+    {
+     "w": "trägt",
+     "start": 4.783,
+     "end": 4.992
+    },
+    {
+     "w": "immer",
+     "start": 5.027,
+     "end": 5.201
+    },
+    {
+     "w": "die",
+     "start": 5.236,
+     "end": 5.341
+    },
+    {
+     "w": "eigene",
+     "start": 5.41,
+     "end": 5.747
+    },
+    {
+     "w": "Farbe,",
+     "start": 5.793,
+     "end": 6.304
+    },
+    {
+     "w": "sechs.",
+     "start": 6.432,
+     "end": 6.896
+    },
+    {
+     "w": "Danach",
+     "start": 6.92,
+     "end": 7.256
+    },
+    {
+     "w": "die",
+     "start": 7.291,
+     "end": 7.372
+    },
+    {
+     "w": "Farbe",
+     "start": 7.407,
+     "end": 7.686
+    },
+    {
+     "w": "direkt",
+     "start": 7.732,
+     "end": 8.046
+    },
+    {
+     "w": "davor,",
+     "start": 8.069,
+     "end": 8.638
+    },
+    {
+     "w": "fünf,",
+     "start": 8.812,
+     "end": 9.323
+    },
+    {
+     "w": "und",
+     "start": 9.497,
+     "end": 9.659
+    },
+    {
+     "w": "so",
+     "start": 9.706,
+     "end": 9.81
+    },
+    {
+     "w": "weiter",
+     "start": 9.857,
+     "end": 10.124
+    },
+    {
+     "w": "rückwärts",
+     "start": 10.194,
+     "end": 10.646
+    },
+    {
+     "w": "um",
+     "start": 10.774,
+     "end": 10.937
+    },
+    {
+     "w": "den",
+     "start": 10.995,
+     "end": 11.111
+    },
+    {
+     "w": "Kreis.",
+     "start": 11.169,
+     "end": 11.68
+    },
+    {
+     "w": "Der",
+     "start": 11.889,
+     "end": 12.016
+    },
+    {
+     "w": "Roboter",
+     "start": 12.04,
+     "end": 12.388
+    },
+    {
+     "w": "bleibt",
+     "start": 12.434,
+     "end": 12.736
+    },
+    {
+     "w": "also",
+     "start": 12.794,
+     "end": 13.061
+    },
+    {
+     "w": "auf",
+     "start": 13.131,
+     "end": 13.247
+    },
+    {
+     "w": "seiner",
+     "start": 13.294,
+     "end": 13.514
+    },
+    {
+     "w": "Farbe,",
+     "start": 13.573,
+     "end": 14.083
+    },
+    {
+     "w": "bis",
+     "start": 14.199,
+     "end": 14.374
+    },
+    {
+     "w": "sie",
+     "start": 14.408,
+     "end": 14.536
+    },
+    {
+     "w": "aufgebraucht",
+     "start": 14.594,
+     "end": 15.163
+    },
+    {
+     "w": "ist,",
+     "start": 15.244,
+     "end": 15.442
+    },
+    {
+     "w": "und",
+     "start": 15.616,
+     "end": 15.744
+    },
+    {
+     "w": "rutscht",
+     "start": 15.79,
+     "end": 16.057
+    },
+    {
+     "w": "dann",
+     "start": 16.08,
+     "end": 16.254
+    },
+    {
+     "w": "rückwärts",
+     "start": 16.324,
+     "end": 16.73
+    },
+    {
+     "w": "zur",
+     "start": 16.765,
+     "end": 16.881
+    },
+    {
+     "w": "nächsten",
+     "start": 16.928,
+     "end": 17.264
+    },
+    {
+     "w": "Farbe,",
+     "start": 17.323,
+     "end": 17.764
+    },
+    {
+     "w": "die",
+     "start": 17.915,
+     "end": 18.031
+    },
+    {
+     "w": "noch",
+     "start": 18.077,
+     "end": 18.217
+    },
+    {
+     "w": "übrig",
+     "start": 18.309,
+     "end": 18.751
+    },
+    {
+     "w": "ist.",
+     "start": 18.774,
+     "end": 19.227
+    }
+   ]
+  },
+  {
+   "id": "buckets",
+   "file": "buckets.mp3",
+   "hash": "9a682687336850a3",
+   "duration": 16.565,
+   "words": [
+    {
+     "w": "Drittens:",
+     "start": 0,
+     "end": 0.592
+    },
+    {
+     "w": "Die",
+     "start": 0.743,
+     "end": 0.859
+    },
+    {
+     "w": "Reihenfolge",
+     "start": 0.894,
+     "end": 1.312
+    },
+    {
+     "w": "der",
+     "start": 1.347,
+     "end": 1.416
+    },
+    {
+     "w": "Buchstaben",
+     "start": 1.451,
+     "end": 1.916
+    },
+    {
+     "w": "ist",
+     "start": 1.939,
+     "end": 2.067
+    },
+    {
+     "w": "egal,",
+     "start": 2.125,
+     "end": 2.659
+    },
+    {
+     "w": "nur",
+     "start": 2.833,
+     "end": 3.03
+    },
+    {
+     "w": "ihre",
+     "start": 3.077,
+     "end": 3.274
+    },
+    {
+     "w": "Anzahl",
+     "start": 3.39,
+     "end": 3.924
+    },
+    {
+     "w": "zählt.",
+     "start": 4.005,
+     "end": 4.447
+    },
+    {
+     "w": "Also",
+     "start": 4.574,
+     "end": 4.807
+    },
+    {
+     "w": "brauche",
+     "start": 4.865,
+     "end": 5.085
+    },
+    {
+     "w": "ich",
+     "start": 5.108,
+     "end": 5.19
+    },
+    {
+     "w": "keine",
+     "start": 5.248,
+     "end": 5.492
+    },
+    {
+     "w": "Liste,",
+     "start": 5.526,
+     "end": 5.77
+    },
+    {
+     "w": "die",
+     "start": 5.793,
+     "end": 5.886
+    },
+    {
+     "w": "ich",
+     "start": 5.933,
+     "end": 6.049
+    },
+    {
+     "w": "ständig",
+     "start": 6.095,
+     "end": 6.455
+    },
+    {
+     "w": "durchsuche,",
+     "start": 6.478,
+     "end": 7.21
+    },
+    {
+     "w": "sondern",
+     "start": 7.384,
+     "end": 7.686
+    },
+    {
+     "w": "sechs",
+     "start": 7.755,
+     "end": 8.046
+    },
+    {
+     "w": "Zähler.",
+     "start": 8.092,
+     "end": 8.568
+    },
+    {
+     "w": "Für",
+     "start": 8.777,
+     "end": 8.882
+    },
+    {
+     "w": "jeden",
+     "start": 8.928,
+     "end": 9.114
+    },
+    {
+     "w": "Hüpfer",
+     "start": 9.149,
+     "end": 9.497
+    },
+    {
+     "w": "prüfe",
+     "start": 9.671,
+     "end": 9.927
+    },
+    {
+     "w": "ich",
+     "start": 9.95,
+     "end": 10.019
+    },
+    {
+     "w": "höchstens",
+     "start": 10.089,
+     "end": 10.472
+    },
+    {
+     "w": "sechs",
+     "start": 10.495,
+     "end": 10.728
+    },
+    {
+     "w": "Zähler",
+     "start": 10.751,
+     "end": 11.169
+    },
+    {
+     "w": "und",
+     "start": 11.413,
+     "end": 11.564
+    },
+    {
+     "w": "ziehe",
+     "start": 11.598,
+     "end": 11.784
+    },
+    {
+     "w": "eins",
+     "start": 11.9,
+     "end": 12.167
+    },
+    {
+     "w": "ab.",
+     "start": 12.225,
+     "end": 12.504
+    },
+    {
+     "w": "Das",
+     "start": 12.678,
+     "end": 12.829
+    },
+    {
+     "w": "ist",
+     "start": 12.887,
+     "end": 12.968
+    },
+    {
+     "w": "linear,",
+     "start": 13.026,
+     "end": 13.468
+    },
+    {
+     "w": "auch",
+     "start": 13.502,
+     "end": 13.665
+    },
+    {
+     "w": "für",
+     "start": 13.688,
+     "end": 13.804
+    },
+    {
+     "w": "ein",
+     "start": 13.839,
+     "end": 13.932
+    },
+    {
+     "w": "Programm",
+     "start": 13.99,
+     "end": 14.408
+    },
+    {
+     "w": "mit",
+     "start": 14.559,
+     "end": 14.733
+    },
+    {
+     "w": "tausend",
+     "start": 14.779,
+     "end": 15.139
+    },
+    {
+     "w": "Buchstaben.",
+     "start": 15.197,
+     "end": 16.115
+    }
+   ]
+  },
+  {
+   "id": "trap",
+   "file": "trap.mp3",
+   "hash": "00cf6a92033ec244",
+   "duration": 17.447,
+   "words": [
+    {
+     "w": "Viertens,",
+     "start": 0,
+     "end": 0.569
+    },
+    {
+     "w": "die",
+     "start": 0.627,
+     "end": 0.731
+    },
+    {
+     "w": "falsche",
+     "start": 0.766,
+     "end": 1.033
+    },
+    {
+     "w": "Fährte:",
+     "start": 1.091,
+     "end": 1.486
+    },
+    {
+     "w": "Das",
+     "start": 1.533,
+     "end": 1.683
+    },
+    {
+     "w": "Wort",
+     "start": 1.741,
+     "end": 2.009
+    },
+    {
+     "w": "umsortieren",
+     "start": 2.252,
+     "end": 2.879
+    },
+    {
+     "w": "lockt",
+     "start": 2.937,
+     "end": 3.123
+    },
+    {
+     "w": "dazu,",
+     "start": 3.146,
+     "end": 3.506
+    },
+    {
+     "w": "alle",
+     "start": 3.529,
+     "end": 3.738
+    },
+    {
+     "w": "möglichen",
+     "start": 3.796,
+     "end": 4.203
+    },
+    {
+     "w": "Reihenfolgen",
+     "start": 4.261,
+     "end": 4.865
+    },
+    {
+     "w": "durchzuprobieren",
+     "start": 4.899,
+     "end": 5.631
+    },
+    {
+     "w": "und",
+     "start": 5.805,
+     "end": 6.026
+    },
+    {
+     "w": "die",
+     "start": 6.072,
+     "end": 6.153
+    },
+    {
+     "w": "längste",
+     "start": 6.2,
+     "end": 6.478
+    },
+    {
+     "w": "zu",
+     "start": 6.536,
+     "end": 6.618
+    },
+    {
+     "w": "suchen.",
+     "start": 6.664,
+     "end": 7.07
+    },
+    {
+     "w": "Bei",
+     "start": 7.163,
+     "end": 7.279
+    },
+    {
+     "w": "tausend",
+     "start": 7.303,
+     "end": 7.558
+    },
+    {
+     "w": "Buchstaben",
+     "start": 7.593,
+     "end": 8.115
+    },
+    {
+     "w": "wären",
+     "start": 8.359,
+     "end": 8.557
+    },
+    {
+     "w": "das",
+     "start": 8.58,
+     "end": 8.684
+    },
+    {
+     "w": "unvorstellbar",
+     "start": 8.777,
+     "end": 9.404
+    },
+    {
+     "w": "viele.",
+     "start": 9.462,
+     "end": 9.868
+    },
+    {
+     "w": "Verlangt",
+     "start": 9.903,
+     "end": 10.321
+    },
+    {
+     "w": "war",
+     "start": 10.495,
+     "end": 10.704
+    },
+    {
+     "w": "aber",
+     "start": 10.762,
+     "end": 10.937
+    },
+    {
+     "w": "etwas",
+     "start": 10.983,
+     "end": 11.238
+    },
+    {
+     "w": "anderes:",
+     "start": 11.32,
+     "end": 11.889
+    },
+    {
+     "w": "genau",
+     "start": 11.958,
+     "end": 12.307
+    },
+    {
+     "w": "diese",
+     "start": 12.365,
+     "end": 12.609
+    },
+    {
+     "w": "gierige",
+     "start": 12.679,
+     "end": 13.073
+    },
+    {
+     "w": "Regel,",
+     "start": 13.131,
+     "end": 13.538
+    },
+    {
+     "w": "Schritt",
+     "start": 13.654,
+     "end": 14.048
+    },
+    {
+     "w": "für",
+     "start": 14.165,
+     "end": 14.35
+    },
+    {
+     "w": "Schritt.",
+     "start": 14.385,
+     "end": 14.78
+    },
+    {
+     "w": "Erst",
+     "start": 14.931,
+     "end": 15.117
+    },
+    {
+     "w": "genau",
+     "start": 15.151,
+     "end": 15.384
+    },
+    {
+     "w": "lesen,",
+     "start": 15.442,
+     "end": 15.871
+    },
+    {
+     "w": "dann",
+     "start": 15.987,
+     "end": 16.243
+    },
+    {
+     "w": "rechnen.",
+     "start": 16.336,
+     "end": 16.997
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "file": "outro.mp3",
+   "hash": "96b3d05d1d8cc807",
+   "duration": 2.911,
+   "words": [
+    {
+     "w": "Zwei",
+     "start": 0,
+     "end": 0.348
+    },
+    {
+     "w": "Sterne",
+     "start": 0.395,
+     "end": 0.72
+    },
+    {
+     "w": "für",
+     "start": 0.766,
+     "end": 0.871
+    },
+    {
+     "w": "Tag",
+     "start": 0.917,
+     "end": 1.138
+    },
+    {
+     "w": "zwei.",
+     "start": 1.196,
+     "end": 1.567
+    },
+    {
+     "w": "Bis",
+     "start": 1.625,
+     "end": 1.765
+    },
+    {
+     "w": "morgen!",
+     "start": 1.834,
+     "end": 2.461
+    }
+   ]
+  }
+ ]
+}
