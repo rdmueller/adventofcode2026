@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rätselkino · Tag 2</title>
+  <meta name="description" content="Claude erklärt Tag 2 der Rätsel von Advent of Code 2026: Modulo im Farbkreis und eine gierige Reihenfolge.">
+  <link rel="stylesheet" href="../engine/player.css">
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+  <main class="page">
+    <div class="crumbs"><a href="../">← <span data-de="Alle Tage" data-en="All days">Alle Tage</span></a></div>
+    <header>
+      <h1 data-de="Tag 2 · Der Farbhüpfer" data-en="Day 2 · The Colour Hopper">Tag 2 · Der Farbhüpfer</h1>
+      <p data-de="Ein Roboter hüpft über Steine in sechs Farben – wie weit kommt er, und wie weit mit cleverer Reihenfolge?"
+         data-en="A robot hops across stones in six colours – how far does it get, and how far with a clever order?">
+        Ein Roboter hüpft über Steine in sechs Farben – wie weit kommt er, und wie weit mit cleverer Reihenfolge?</p>
+    </header>
+
+    <div class="film" id="film"></div>
+
+    <div class="notes">
+      <section>
+        <h2 data-de="In Kürze" data-en="In short">In Kürze</h2>
+        <ul>
+          <li data-de="Ein Hüpfer ist Modulo-Rechnung im Kreis: <code>((to − from − 1 + 6) % 6) + 1</code>, also 1 bis 6, nie 0."
+              data-en="One hop is modular arithmetic on a circle: <code>((to − from − 1 + 6) % 6) + 1</code>, so 1 to 6, never 0."></li>
+          <li data-de="Teil 1: Hüpfer der Reihe nach aufsummieren – O(n)."
+              data-en="Part 1: add up the hops in order – O(n)."></li>
+          <li data-de="Teil 2: „am weitesten“ heißt eigene Farbe, dann rückwärts im Kreis. Sechs Zähler statt Sortieren – O(n · 6)."
+              data-en="Part 2: “furthest” means own colour, then backwards around the circle. Six counters instead of sorting – O(n · 6)."></li>
+          <li data-de="Falsche Fährte: alle Reihenfolgen durchprobieren. Verlangt war nur die gierige Regel."
+              data-en="False trail: trying every order. The task only asked for the greedy rule."></li>
+        </ul>
+      </section>
+      <section>
+        <h2 data-de="Links" data-en="Links">Links</h2>
+        <ul>
+          <li><a href="https://adventofcode.com/2026/day/2" data-de="Original-Rätsel auf adventofcode.com" data-en="Original puzzle on adventofcode.com"></a></li>
+          <li><a href="https://github.com/rdmueller/adventofcode2026/blob/main/solutions/day02/solve.js" data-de="Lösung auf GitHub" data-en="Solution on GitHub"></a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <script type="module">
+    import { createFilm } from '../engine/player.js';
+    import script from './script.js';
+    import { createWorld } from './world.js';
+
+    const translate = (lang) => {
+      for (const node of document.querySelectorAll('[data-de]')) node.innerHTML = node.dataset[lang];
+      document.title = `${lang === 'de' ? 'Rätselkino · Tag' : 'Puzzle Cinema · Day'} 2`;
+    };
+    script.onLang = translate;
+    createFilm({ root: document.getElementById('film'), script, createWorld });
+  </script>
+</body>
+</html>
