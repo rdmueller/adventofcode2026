@@ -188,6 +188,12 @@ export function createWorld({ THREE, scene, camera, renderer, script }) {
       const tex = new THREE.CanvasTexture(c);
       tex.colorSpace = THREE.SRGBColorSpace;
       texCache.set(key, tex);
+      // Bounded cache: the naive scene's counter changes every few frames.
+      if (texCache.size > 48) {
+        const [oldKey, old] = texCache.entries().next().value;
+        texCache.delete(oldKey);
+        old.dispose();
+      }
     }
     return texCache.get(key);
   };
@@ -233,6 +239,8 @@ export function createWorld({ THREE, scene, camera, renderer, script }) {
 
   // Naive trail: a fixed pseudo-random sequence of groups of four lit lanterns.
   const litSpots = lanterns.filter((L) => lit(L.x, L.y));
+  const k4 = litSpots.length;
+  const GROUPS = (k4 * (k4 - 1) * (k4 - 2) * (k4 - 3)) / 24; // C(n, 4)
   const group = (n) => [0, 1, 2, 3].map((i) => litSpots[(n * 7 + i * (5 + (n % 4)) + i * i) % litSpots.length]);
 
   // ---- Camera ----
@@ -278,7 +286,7 @@ export function createWorld({ THREE, scene, camera, renderer, script }) {
         const B = gr[(i + 1) % 4];
         beam(at(A.x, A.y), at(B.x, B.y), 0x9aa3b5, 1, 0.5, 0.03);
       }
-      label(`#${(n % 1365) + 1} / 1365`, COUNTER, '#ff8a7a');
+      label(`#${(n % GROUPS) + 1} / ${GROUPS}`, COUNTER, '#ff8a7a');
     }
 
     if (sceneKey === 'edge') {

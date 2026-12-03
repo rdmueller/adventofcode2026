@@ -168,276 +168,276 @@
   {
    "id": "task",
    "file": "task.mp3",
-   "hash": "2aae8006895bdece",
-   "duration": 14.986,
+   "hash": "9731909ebea27636",
+   "duration": 17.354,
    "words": [
     {
      "w": "The",
      "start": 0,
-     "end": 0.139
+     "end": 0.151
     },
     {
      "w": "task",
-     "start": 0.186,
-     "end": 0.395
+     "start": 0.197,
+     "end": 0.453
     },
     {
      "w": "in",
-     "start": 0.441,
-     "end": 0.488
+     "start": 0.522,
+     "end": 0.592
     },
     {
      "w": "my",
-     "start": 0.534,
-     "end": 0.615
+     "start": 0.639,
+     "end": 0.72
     },
     {
      "w": "own",
-     "start": 0.685,
-     "end": 0.813
+     "start": 0.801,
+     "end": 0.975
     },
     {
      "w": "words:",
-     "start": 0.859,
-     "end": 1.219
+     "start": 1.033,
+     "end": 1.393
     },
     {
      "w": "count",
-     "start": 1.37,
-     "end": 1.614
+     "start": 1.567,
+     "end": 1.823
     },
     {
      "w": "every",
-     "start": 1.683,
-     "end": 1.962
+     "start": 1.892,
+     "end": 2.159
     },
     {
      "w": "square",
-     "start": 1.997,
-     "end": 2.287
+     "start": 2.194,
+     "end": 2.635
     },
     {
      "w": "whose",
-     "start": 2.322,
-     "end": 2.508
+     "start": 2.694,
+     "end": 2.949
     },
     {
      "w": "four",
-     "start": 2.554,
-     "end": 2.74
+     "start": 2.984,
+     "end": 3.17
     },
     {
      "w": "corners",
-     "start": 2.798,
-     "end": 3.077
+     "start": 3.216,
+     "end": 3.599
     },
     {
      "w": "sit",
-     "start": 3.111,
-     "end": 3.309
+     "start": 3.808,
+     "end": 4.029
     },
     {
      "w": "on",
-     "start": 3.379,
-     "end": 3.471
+     "start": 4.098,
+     "end": 4.18
     },
     {
      "w": "lit",
-     "start": 3.553,
-     "end": 3.727
+     "start": 4.249,
+     "end": 4.423
     },
     {
      "w": "lanterns.",
-     "start": 3.785,
-     "end": 4.319
+     "start": 4.493,
+     "end": 5.05
     },
     {
      "w": "In",
-     "start": 4.493,
-     "end": 4.598
+     "start": 5.224,
+     "end": 5.329
     },
     {
      "w": "the",
-     "start": 4.632,
-     "end": 4.702
+     "start": 5.364,
+     "end": 5.433
     },
     {
      "w": "first",
-     "start": 4.737,
-     "end": 4.923
+     "start": 5.48,
+     "end": 5.677
     },
     {
      "w": "part,",
-     "start": 4.969,
-     "end": 5.248
+     "start": 5.724,
+     "end": 6.049
     },
     {
      "w": "the",
-     "start": 5.422,
-     "end": 5.515
+     "start": 6.2,
+     "end": 6.304
     },
     {
      "w": "sides",
-     "start": 5.561,
-     "end": 5.793
+     "start": 6.362,
+     "end": 6.629
     },
     {
      "w": "run",
-     "start": 5.84,
-     "end": 5.991
+     "start": 6.676,
+     "end": 6.827
     },
     {
      "w": "parallel",
-     "start": 6.049,
-     "end": 6.42
+     "start": 6.885,
+     "end": 7.256
     },
     {
      "w": "to",
-     "start": 6.478,
-     "end": 6.536
+     "start": 7.407,
+     "end": 7.535
     },
     {
      "w": "the",
-     "start": 6.594,
-     "end": 6.664
+     "start": 7.605,
+     "end": 7.674
     },
     {
      "w": "rows",
-     "start": 6.722,
-     "end": 7.001
+     "start": 7.732,
+     "end": 8.022
     },
     {
      "w": "and",
-     "start": 7.059,
-     "end": 7.163
+     "start": 8.081,
+     "end": 8.173
     },
     {
      "w": "columns.",
-     "start": 7.233,
-     "end": 7.744
+     "start": 8.243,
+     "end": 8.766
     },
     {
      "w": "My",
-     "start": 7.918,
-     "end": 8.034
+     "start": 8.975,
+     "end": 9.114
     },
     {
      "w": "own",
-     "start": 8.104,
-     "end": 8.22
+     "start": 9.195,
+     "end": 9.369
     },
     {
      "w": "field",
-     "start": 8.266,
-     "end": 8.464
+     "start": 9.439,
+     "end": 9.752
     },
     {
      "w": "has",
-     "start": 8.51,
-     "end": 8.615
+     "start": 9.927,
+     "end": 10.112
     },
     {
      "w": "six",
-     "start": 8.673,
-     "end": 8.858
+     "start": 10.17,
+     "end": 10.368
     },
     {
      "w": "by",
-     "start": 8.916,
-     "end": 9.009
+     "start": 10.426,
+     "end": 10.53
     },
     {
      "w": "six",
-     "start": 9.067,
-     "end": 9.253
+     "start": 10.588,
+     "end": 10.786
     },
     {
      "w": "spots",
-     "start": 9.276,
-     "end": 9.636
+     "start": 10.809,
+     "end": 11.192
     },
     {
      "w": "and",
-     "start": 9.787,
-     "end": 9.985
+     "start": 11.366,
+     "end": 11.54
     },
     {
-     "w": "fifteen",
-     "start": 10.066,
-     "end": 10.426
+     "w": "sixteen",
+     "start": 11.622,
+     "end": 12.109
     },
     {
      "w": "lit",
-     "start": 10.484,
-     "end": 10.635
+     "start": 12.388,
+     "end": 12.597
     },
     {
      "w": "lanterns.",
-     "start": 10.704,
-     "end": 11.18
-    },
-    {
-     "w": "Here",
-     "start": 11.355,
-     "end": 11.517
-    },
-    {
-     "w": "is",
-     "start": 11.552,
-     "end": 11.61
-    },
-    {
-     "w": "one",
-     "start": 11.668,
-     "end": 11.796
-    },
-    {
-     "w": "already:",
-     "start": 11.831,
-     "end": 12.33
-    },
-    {
-     "w": "a",
-     "start": 12.481,
-     "end": 12.539
-    },
-    {
-     "w": "big",
-     "start": 12.608,
-     "end": 12.771
-    },
-    {
-     "w": "square",
-     "start": 12.806,
+     "start": 12.666,
      "end": 13.212
     },
     {
+     "w": "Here",
+     "start": 13.456,
+     "end": 13.653
+    },
+    {
+     "w": "is",
+     "start": 13.7,
+     "end": 13.769
+    },
+    {
+     "w": "one",
+     "start": 13.839,
+     "end": 14.025
+    },
+    {
+     "w": "already:",
+     "start": 14.06,
+     "end": 14.524
+    },
+    {
+     "w": "a",
+     "start": 14.733,
+     "end": 14.803
+    },
+    {
+     "w": "big",
+     "start": 14.872,
+     "end": 15.035
+    },
+    {
+     "w": "square",
+     "start": 15.081,
+     "end": 15.546
+    },
+    {
      "w": "with",
-     "start": 13.386,
-     "end": 13.572
+     "start": 15.662,
+     "end": 15.859
     },
     {
      "w": "side",
-     "start": 13.607,
-     "end": 13.839
+     "start": 15.906,
+     "end": 16.161
     },
     {
      "w": "length",
-     "start": 13.874,
-     "end": 14.083
+     "start": 16.208,
+     "end": 16.416
     },
     {
      "w": "three.",
-     "start": 14.118,
-     "end": 14.536
+     "start": 16.463,
+     "end": 16.904
     }
    ]
   },
   {
    "id": "naive",
    "file": "naive.mp3",
-   "hash": "d4d47847648f4e7e",
-   "duration": 12.478,
+   "hash": "e9d8b17d36cb4f04",
+   "duration": 14.382,
    "words": [
     {
      "w": "The",
@@ -452,232 +452,232 @@
     {
      "w": "idea:",
      "start": 0.453,
-     "end": 0.766
+     "end": 0.836
     },
     {
      "w": "take",
-     "start": 0.813,
-     "end": 0.998
+     "start": 1.08,
+     "end": 1.3
     },
     {
      "w": "every",
-     "start": 1.045,
-     "end": 1.219
+     "start": 1.335,
+     "end": 1.544
     },
     {
      "w": "group",
-     "start": 1.265,
-     "end": 1.451
+     "start": 1.591,
+     "end": 1.823
     },
     {
      "w": "of",
-     "start": 1.509,
-     "end": 1.556
+     "start": 1.904,
+     "end": 2.009
     },
     {
      "w": "four",
-     "start": 1.614,
-     "end": 1.776
+     "start": 2.125,
+     "end": 2.357
     },
     {
      "w": "lanterns",
-     "start": 1.834,
-     "end": 2.194
+     "start": 2.415,
+     "end": 2.821
     },
     {
      "w": "and",
-     "start": 2.229,
-     "end": 2.299
+     "start": 2.868,
+     "end": 2.961
     },
     {
      "w": "check",
-     "start": 2.334,
-     "end": 2.485
+     "start": 2.995,
+     "end": 3.193
     },
     {
      "w": "whether",
-     "start": 2.531,
-     "end": 2.74
+     "start": 3.239,
+     "end": 3.46
     },
     {
      "w": "they",
-     "start": 2.775,
-     "end": 2.868
+     "start": 3.506,
+     "end": 3.622
     },
     {
      "w": "form",
-     "start": 2.914,
-     "end": 3.1
+     "start": 3.692,
+     "end": 3.913
     },
     {
      "w": "a",
-     "start": 3.146,
-     "end": 3.17
-    },
-    {
-     "w": "square.",
-     "start": 3.216,
-     "end": 3.646
-    },
-    {
-     "w": "With",
-     "start": 3.82,
+     "start": 3.959,
      "end": 3.982
     },
     {
-     "w": "my",
-     "start": 4.029,
-     "end": 4.098
+     "w": "square.",
+     "start": 4.04,
+     "end": 4.458
     },
     {
-     "w": "fifteen",
-     "start": 4.156,
-     "end": 4.412
+     "w": "With",
+     "start": 4.667,
+     "end": 4.853
+    },
+    {
+     "w": "my",
+     "start": 4.888,
+     "end": 4.957
+    },
+    {
+     "w": "sixteen",
+     "start": 5.016,
+     "end": 5.364
     },
     {
      "w": "lanterns",
-     "start": 4.458,
-     "end": 4.795
+     "start": 5.422,
+     "end": 5.875
     },
     {
      "w": "that",
-     "start": 4.83,
-     "end": 4.946
+     "start": 6.049,
+     "end": 6.258
     },
     {
      "w": "still",
-     "start": 4.992,
-     "end": 5.201
+     "start": 6.304,
+     "end": 6.525
     },
     {
      "w": "works.",
-     "start": 5.271,
-     "end": 5.631
+     "start": 6.583,
+     "end": 6.978
     },
     {
      "w": "But",
-     "start": 5.805,
-     "end": 5.921
+     "start": 7.129,
+     "end": 7.256
     },
     {
      "w": "my",
-     "start": 5.956,
-     "end": 6.014
+     "start": 7.291,
+     "end": 7.361
     },
     {
      "w": "real",
-     "start": 6.072,
-     "end": 6.223
+     "start": 7.43,
+     "end": 7.593
     },
     {
      "w": "puzzle",
-     "start": 6.269,
-     "end": 6.536
+     "start": 7.628,
+     "end": 7.872
     },
     {
      "w": "field",
-     "start": 6.56,
-     "end": 6.734
+     "start": 7.906,
+     "end": 8.15
     },
     {
      "w": "has",
-     "start": 6.769,
-     "end": 6.861
+     "start": 8.301,
+     "end": 8.464
     },
     {
      "w": "over",
-     "start": 6.908,
-     "end": 7.059
-    },
-    {
-     "w": "a",
-     "start": 7.105,
-     "end": 7.129
-    },
-    {
-     "w": "thousand",
-     "start": 7.21,
-     "end": 7.605
-    },
-    {
-     "w": "lit",
-     "start": 7.663,
-     "end": 7.79
-    },
-    {
-     "w": "lanterns.",
-     "start": 7.86,
-     "end": 8.359
-    },
-    {
-     "w": "That",
-     "start": 8.533,
+     "start": 8.522,
      "end": 8.673
     },
     {
+     "w": "a",
+     "start": 8.719,
+     "end": 8.742
+    },
+    {
+     "w": "thousand",
+     "start": 8.835,
+     "end": 9.242
+    },
+    {
+     "w": "lit",
+     "start": 9.288,
+     "end": 9.427
+    },
+    {
+     "w": "lanterns.",
+     "start": 9.497,
+     "end": 10.054
+    },
+    {
+     "w": "That",
+     "start": 10.263,
+     "end": 10.426
+    },
+    {
      "w": "would",
-     "start": 8.696,
-     "end": 8.812
+     "start": 10.449,
+     "end": 10.577
     },
     {
      "w": "be",
-     "start": 8.835,
-     "end": 8.893
+     "start": 10.6,
+     "end": 10.658
     },
     {
      "w": "more",
-     "start": 8.916,
-     "end": 9.033
+     "start": 10.704,
+     "end": 10.855
     },
     {
      "w": "than",
-     "start": 9.056,
-     "end": 9.172
+     "start": 10.879,
+     "end": 10.995
     },
     {
      "w": "a",
-     "start": 9.195,
-     "end": 9.23
+     "start": 11.029,
+     "end": 11.053
     },
     {
      "w": "hundred",
-     "start": 9.346,
-     "end": 9.694
+     "start": 11.134,
+     "end": 11.447
     },
     {
      "w": "billion",
-     "start": 9.741,
-     "end": 10.043
+     "start": 11.517,
+     "end": 11.865
     },
     {
      "w": "groups.",
-     "start": 10.101,
-     "end": 10.461
+     "start": 11.923,
+     "end": 12.376
     },
     {
      "w": "This",
-     "start": 10.635,
-     "end": 10.844
+     "start": 12.527,
+     "end": 12.759
     },
     {
      "w": "is",
-     "start": 10.925,
-     "end": 11.029
+     "start": 12.841,
+     "end": 12.945
     },
     {
      "w": "the",
-     "start": 11.088,
-     "end": 11.18
+     "start": 12.992,
+     "end": 13.061
     },
     {
      "w": "false",
-     "start": 11.273,
-     "end": 11.587
+     "start": 13.177,
+     "end": 13.491
     },
     {
      "w": "trail.",
-     "start": 11.622,
-     "end": 12.028
+     "start": 13.514,
+     "end": 13.932
     }
    ]
   },

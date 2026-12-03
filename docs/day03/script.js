@@ -8,7 +8,7 @@ export const meta = {
 };
 
 /**
- * Own example: a 6 × 6 field, 15 lit lanterns ('#').
+ * Own example: a 6 × 6 field, 16 lit lanterns ('#').
  * Part 1 (edges parallel to the field): 3 squares.
  * Part 2 (any rotation): 7 squares — the 3 above plus 4 tilted ones.
  * Squares are listed corner by corner, [x, y] with x = column, y = row.
@@ -54,21 +54,21 @@ export const segments = [
     },
     overlayAt: 0.15,
     text: {
-      de: 'Die Aufgabe in meinen Worten: Zähle alle Quadrate, deren vier Ecken auf leuchtenden Laternen liegen. Im ersten Teil laufen die Seiten parallel zu den Reihen und Spalten. Mein eigenes Feld hat sechs mal sechs Plätze und fünfzehn leuchtende Laternen. Hier ist schon eins: ein großes Quadrat mit Seitenlänge drei.',
-      en: 'The task in my own words: count every square whose four corners sit on lit lanterns. In the first part, the sides run parallel to the rows and columns. My own field has six by six spots and fifteen lit lanterns. Here is one already: a big square with side length three.',
+      de: 'Die Aufgabe in meinen Worten: Zähle alle Quadrate, deren vier Ecken auf leuchtenden Laternen liegen. Im ersten Teil laufen die Seiten parallel zu den Reihen und Spalten. Mein eigenes Feld hat sechs mal sechs Plätze und sechzehn leuchtende Laternen. Hier ist schon eins: ein großes Quadrat mit Seitenlänge drei.',
+      en: 'The task in my own words: count every square whose four corners sit on lit lanterns. In the first part, the sides run parallel to the rows and columns. My own field has six by six spots and sixteen lit lanterns. Here is one already: a big square with side length three.',
     },
   },
   {
     id: 'naive',
     scene: 'naive',
     overlay: {
-      de: '<div class="kicker">Falsche Fährte</div><h2>Alle Vierergruppen prüfen</h2><div class="eq">n⁴ / 24</div><p>15 Laternen: 1365 Gruppen. Über tausend Laternen: mehr als hundert Milliarden.</p>',
-      en: '<div class="kicker">False trail</div><h2>Checking every group of four</h2><div class="eq">n⁴ / 24</div><p>15 lanterns: 1365 groups. Over a thousand lanterns: more than a hundred billion.</p>',
+      de: '<div class="kicker">Falsche Fährte</div><h2>Alle Vierergruppen prüfen</h2><div class="eq">n⁴ / 24</div><p>16 Laternen: 1820 Gruppen. Über tausend Laternen: mehr als hundert Milliarden.</p>',
+      en: '<div class="kicker">False trail</div><h2>Checking every group of four</h2><div class="eq">n⁴ / 24</div><p>16 lanterns: 1820 groups. Over a thousand lanterns: more than a hundred billion.</p>',
     },
     overlayAt: 0.12,
     text: {
-      de: 'Der erste Gedanke: Ich nehme jede Gruppe aus vier Laternen und prüfe, ob sie ein Quadrat bilden. Bei meinen fünfzehn Laternen geht das noch. Mein echtes Rätselfeld hat aber über tausend leuchtende Laternen. Dann wären es mehr als hundert Milliarden Gruppen. Das ist die falsche Fährte.',
-      en: 'The first idea: take every group of four lanterns and check whether they form a square. With my fifteen lanterns that still works. But my real puzzle field has over a thousand lit lanterns. That would be more than a hundred billion groups. This is the false trail.',
+      de: 'Der erste Gedanke: Ich nehme jede Gruppe aus vier Laternen und prüfe, ob sie ein Quadrat bilden. Bei meinen sechzehn Laternen geht das noch. Mein echtes Rätselfeld hat aber über tausend leuchtende Laternen. Dann wären es mehr als hundert Milliarden Gruppen. Das ist die falsche Fährte.',
+      en: 'The first idea: take every group of four lanterns and check whether they form a square. With my sixteen lanterns that still works. But my real puzzle field has over a thousand lit lanterns. That would be more than a hundred billion groups. This is the false trail.',
     },
   },
   {
