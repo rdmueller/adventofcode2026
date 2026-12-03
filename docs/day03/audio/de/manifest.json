@@ -1,0 +1,2316 @@
+{
+ "voice": "Bln19NIJw0MUD9YPzbVE",
+ "model": "eleven_multilingual_v2",
+ "segments": [
+  {
+   "id": "intro",
+   "file": "intro.mp3",
+   "hash": "d43fbb0127e875b8",
+   "duration": 12.106,
+   "words": [
+    {
+     "w": "Tag",
+     "start": 0,
+     "end": 0.302
+    },
+    {
+     "w": "drei.",
+     "start": 0.325,
+     "end": 0.743
+    },
+    {
+     "w": "Eine",
+     "start": 0.917,
+     "end": 1.091
+    },
+    {
+     "w": "Wiese",
+     "start": 1.126,
+     "end": 1.358
+    },
+    {
+     "w": "bei",
+     "start": 1.405,
+     "end": 1.533
+    },
+    {
+     "w": "Nacht,",
+     "start": 1.579,
+     "end": 1.962
+    },
+    {
+     "w": "darauf",
+     "start": 2.113,
+     "end": 2.45
+    },
+    {
+     "w": "Laternen",
+     "start": 2.531,
+     "end": 2.995
+    },
+    {
+     "w": "in",
+     "start": 3.065,
+     "end": 3.111
+    },
+    {
+     "w": "einem",
+     "start": 3.158,
+     "end": 3.32
+    },
+    {
+     "w": "strengen",
+     "start": 3.367,
+     "end": 3.715
+    },
+    {
+     "w": "Raster",
+     "start": 3.773,
+     "end": 4.087
+    },
+    {
+     "w": "aus",
+     "start": 4.145,
+     "end": 4.296
+    },
+    {
+     "w": "Reihen",
+     "start": 4.412,
+     "end": 4.772
+    },
+    {
+     "w": "und",
+     "start": 4.865,
+     "end": 4.992
+    },
+    {
+     "w": "Spalten.",
+     "start": 5.062,
+     "end": 5.654
+    },
+    {
+     "w": "Manche",
+     "start": 5.805,
+     "end": 6.13
+    },
+    {
+     "w": "leuchten,",
+     "start": 6.188,
+     "end": 6.792
+    },
+    {
+     "w": "die",
+     "start": 6.908,
+     "end": 7.024
+    },
+    {
+     "w": "meisten",
+     "start": 7.07,
+     "end": 7.454
+    },
+    {
+     "w": "sind",
+     "start": 7.5,
+     "end": 7.663
+    },
+    {
+     "w": "dunkel.",
+     "start": 7.709,
+     "end": 8.139
+    },
+    {
+     "w": "Und",
+     "start": 8.313,
+     "end": 8.44
+    },
+    {
+     "w": "irgendwo",
+     "start": 8.487,
+     "end": 8.998
+    },
+    {
+     "w": "in",
+     "start": 9.242,
+     "end": 9.369
+    },
+    {
+     "w": "diesem",
+     "start": 9.392,
+     "end": 9.567
+    },
+    {
+     "w": "Muster",
+     "start": 9.59,
+     "end": 10.019
+    },
+    {
+     "w": "verstecken",
+     "start": 10.136,
+     "end": 10.553
+    },
+    {
+     "w": "sich",
+     "start": 10.588,
+     "end": 10.728
+    },
+    {
+     "w": "Quadrate.",
+     "start": 10.797,
+     "end": 11.656
+    }
+   ]
+  },
+  {
+   "id": "task",
+   "file": "task.mp3",
+   "hash": "3e9a22be1710d23e",
+   "duration": 18.422,
+   "words": [
+    {
+     "w": "Die",
+     "start": 0,
+     "end": 0.163
+    },
+    {
+     "w": "Aufgabe",
+     "start": 0.197,
+     "end": 0.546
+    },
+    {
+     "w": "in",
+     "start": 0.569,
+     "end": 0.615
+    },
+    {
+     "w": "meinen",
+     "start": 0.673,
+     "end": 0.871
+    },
+    {
+     "w": "Worten:",
+     "start": 0.894,
+     "end": 1.265
+    },
+    {
+     "w": "Zähle",
+     "start": 1.382,
+     "end": 1.718
+    },
+    {
+     "w": "alle",
+     "start": 1.788,
+     "end": 1.974
+    },
+    {
+     "w": "Quadrate,",
+     "start": 2.009,
+     "end": 2.705
+    },
+    {
+     "w": "deren",
+     "start": 2.856,
+     "end": 3.135
+    },
+    {
+     "w": "vier",
+     "start": 3.193,
+     "end": 3.402
+    },
+    {
+     "w": "Ecken",
+     "start": 3.46,
+     "end": 3.704
+    },
+    {
+     "w": "auf",
+     "start": 3.773,
+     "end": 3.901
+    },
+    {
+     "w": "leuchtenden",
+     "start": 4.017,
+     "end": 4.458
+    },
+    {
+     "w": "Laternen",
+     "start": 4.516,
+     "end": 4.981
+    },
+    {
+     "w": "liegen.",
+     "start": 5.05,
+     "end": 5.364
+    },
+    {
+     "w": "Im",
+     "start": 5.48,
+     "end": 5.596
+    },
+    {
+     "w": "ersten",
+     "start": 5.666,
+     "end": 5.933
+    },
+    {
+     "w": "Teil",
+     "start": 5.968,
+     "end": 6.211
+    },
+    {
+     "w": "laufen",
+     "start": 6.42,
+     "end": 6.699
+    },
+    {
+     "w": "die",
+     "start": 6.734,
+     "end": 6.815
+    },
+    {
+     "w": "Seiten",
+     "start": 6.85,
+     "end": 7.14
+    },
+    {
+     "w": "parallel",
+     "start": 7.21,
+     "end": 7.674
+    },
+    {
+     "w": "zu",
+     "start": 7.732,
+     "end": 7.814
+    },
+    {
+     "w": "den",
+     "start": 7.86,
+     "end": 7.976
+    },
+    {
+     "w": "Reihen",
+     "start": 8.057,
+     "end": 8.359
+    },
+    {
+     "w": "und",
+     "start": 8.475,
+     "end": 8.661
+    },
+    {
+     "w": "Spalten.",
+     "start": 8.731,
+     "end": 9.323
+    },
+    {
+     "w": "Mein",
+     "start": 9.497,
+     "end": 9.636
+    },
+    {
+     "w": "eigenes",
+     "start": 9.683,
+     "end": 9.961
+    },
+    {
+     "w": "Feld",
+     "start": 10.019,
+     "end": 10.286
+    },
+    {
+     "w": "hat",
+     "start": 10.437,
+     "end": 10.704
+    },
+    {
+     "w": "sechs",
+     "start": 10.82,
+     "end": 11.111
+    },
+    {
+     "w": "mal",
+     "start": 11.157,
+     "end": 11.308
+    },
+    {
+     "w": "sechs",
+     "start": 11.366,
+     "end": 11.575
+    },
+    {
+     "w": "Plätze",
+     "start": 11.633,
+     "end": 12.086
+    },
+    {
+     "w": "und",
+     "start": 12.295,
+     "end": 12.457
+    },
+    {
+     "w": "fünfzehn",
+     "start": 12.539,
+     "end": 13.061
+    },
+    {
+     "w": "leuchtende",
+     "start": 13.13,
+     "end": 13.56
+    },
+    {
+     "w": "Laternen.",
+     "start": 13.618,
+     "end": 14.175
+    },
+    {
+     "w": "Hier",
+     "start": 14.384,
+     "end": 14.605
+    },
+    {
+     "w": "ist",
+     "start": 14.675,
+     "end": 14.849
+    },
+    {
+     "w": "schon",
+     "start": 14.872,
+     "end": 15.116
+    },
+    {
+     "w": "eins:",
+     "start": 15.197,
+     "end": 15.58
+    },
+    {
+     "w": "ein",
+     "start": 15.696,
+     "end": 15.812
+    },
+    {
+     "w": "großes",
+     "start": 15.87,
+     "end": 16.172
+    },
+    {
+     "w": "Quadrat",
+     "start": 16.219,
+     "end": 16.602
+    },
+    {
+     "w": "mit",
+     "start": 16.648,
+     "end": 16.764
+    },
+    {
+     "w": "Seitenlänge",
+     "start": 16.799,
+     "end": 17.357
+    },
+    {
+     "w": "drei.",
+     "start": 17.403,
+     "end": 17.972
+    }
+   ]
+  },
+  {
+   "id": "naive",
+   "file": "naive.mp3",
+   "hash": "4e8b6ed931956dc0",
+   "duration": 17.215,
+   "words": [
+    {
+     "w": "Der",
+     "start": 0,
+     "end": 0.174
+    },
+    {
+     "w": "erste",
+     "start": 0.221,
+     "end": 0.453
+    },
+    {
+     "w": "Gedanke:",
+     "start": 0.499,
+     "end": 0.987
+    },
+    {
+     "w": "Ich",
+     "start": 1.161,
+     "end": 1.289
+    },
+    {
+     "w": "nehme",
+     "start": 1.324,
+     "end": 1.474
+    },
+    {
+     "w": "jede",
+     "start": 1.521,
+     "end": 1.765
+    },
+    {
+     "w": "Gruppe",
+     "start": 1.811,
+     "end": 2.055
+    },
+    {
+     "w": "aus",
+     "start": 2.113,
+     "end": 2.252
+    },
+    {
+     "w": "vier",
+     "start": 2.334,
+     "end": 2.543
+    },
+    {
+     "w": "Laternen",
+     "start": 2.577,
+     "end": 2.972
+    },
+    {
+     "w": "und",
+     "start": 3.146,
+     "end": 3.332
+    },
+    {
+     "w": "prüfe,",
+     "start": 3.39,
+     "end": 3.878
+    },
+    {
+     "w": "ob",
+     "start": 4.029,
+     "end": 4.191
+    },
+    {
+     "w": "sie",
+     "start": 4.261,
+     "end": 4.365
+    },
+    {
+     "w": "ein",
+     "start": 4.435,
+     "end": 4.54
+    },
+    {
+     "w": "Quadrat",
+     "start": 4.598,
+     "end": 5.085
+    },
+    {
+     "w": "bilden.",
+     "start": 5.166,
+     "end": 5.573
+    },
+    {
+     "w": "Bei",
+     "start": 5.689,
+     "end": 5.793
+    },
+    {
+     "w": "meinen",
+     "start": 5.828,
+     "end": 6.026
+    },
+    {
+     "w": "fünfzehn",
+     "start": 6.084,
+     "end": 6.455
+    },
+    {
+     "w": "Laternen",
+     "start": 6.513,
+     "end": 6.896
+    },
+    {
+     "w": "geht",
+     "start": 7.14,
+     "end": 7.372
+    },
+    {
+     "w": "das",
+     "start": 7.419,
+     "end": 7.57
+    },
+    {
+     "w": "noch.",
+     "start": 7.651,
+     "end": 7.953
+    },
+    {
+     "w": "Mein",
+     "start": 8.127,
+     "end": 8.266
+    },
+    {
+     "w": "echtes",
+     "start": 8.324,
+     "end": 8.58
+    },
+    {
+     "w": "Rätselfeld",
+     "start": 8.638,
+     "end": 9.195
+    },
+    {
+     "w": "hat",
+     "start": 9.369,
+     "end": 9.532
+    },
+    {
+     "w": "aber",
+     "start": 9.578,
+     "end": 9.741
+    },
+    {
+     "w": "über",
+     "start": 9.915,
+     "end": 10.24
+    },
+    {
+     "w": "tausend",
+     "start": 10.286,
+     "end": 10.646
+    },
+    {
+     "w": "leuchtende",
+     "start": 10.728,
+     "end": 11.122
+    },
+    {
+     "w": "Laternen.",
+     "start": 11.18,
+     "end": 11.726
+    },
+    {
+     "w": "Dann",
+     "start": 11.935,
+     "end": 12.237
+    },
+    {
+     "w": "wären",
+     "start": 12.446,
+     "end": 12.69
+    },
+    {
+     "w": "es",
+     "start": 12.725,
+     "end": 12.794
+    },
+    {
+     "w": "mehr",
+     "start": 12.852,
+     "end": 13.015
+    },
+    {
+     "w": "als",
+     "start": 13.084,
+     "end": 13.293
+    },
+    {
+     "w": "hundert",
+     "start": 13.363,
+     "end": 13.839
+    },
+    {
+     "w": "Milliarden",
+     "start": 13.897,
+     "end": 14.327
+    },
+    {
+     "w": "Gruppen.",
+     "start": 14.385,
+     "end": 14.838
+    },
+    {
+     "w": "Das",
+     "start": 14.988,
+     "end": 15.302
+    },
+    {
+     "w": "ist",
+     "start": 15.546,
+     "end": 15.708
+    },
+    {
+     "w": "die",
+     "start": 15.732,
+     "end": 15.801
+    },
+    {
+     "w": "falsche",
+     "start": 15.859,
+     "end": 16.161
+    },
+    {
+     "w": "Fährte.",
+     "start": 16.231,
+     "end": 16.765
+    }
+   ]
+  },
+  {
+   "id": "edge",
+   "file": "edge.mp3",
+   "hash": "d8c973bd851b6965",
+   "duration": 20.93,
+   "words": [
+    {
+     "w": "Was",
+     "start": 0,
+     "end": 0.163
+    },
+    {
+     "w": "ich",
+     "start": 0.209,
+     "end": 0.29
+    },
+    {
+     "w": "gelernt",
+     "start": 0.337,
+     "end": 0.639
+    },
+    {
+     "w": "habe,",
+     "start": 0.685,
+     "end": 1.068
+    },
+    {
+     "w": "erstens:",
+     "start": 1.184,
+     "end": 1.718
+    },
+    {
+     "w": "Ein",
+     "start": 1.892,
+     "end": 2.032
+    },
+    {
+     "w": "Quadrat",
+     "start": 2.09,
+     "end": 2.554
+    },
+    {
+     "w": "ist",
+     "start": 2.728,
+     "end": 2.902
+    },
+    {
+     "w": "schon",
+     "start": 2.926,
+     "end": 3.111
+    },
+    {
+     "w": "durch",
+     "start": 3.146,
+     "end": 3.297
+    },
+    {
+     "w": "seine",
+     "start": 3.332,
+     "end": 3.541
+    },
+    {
+     "w": "obere",
+     "start": 3.657,
+     "end": 3.982
+    },
+    {
+     "w": "Kante",
+     "start": 4.029,
+     "end": 4.284
+    },
+    {
+     "w": "festgelegt.",
+     "start": 4.342,
+     "end": 5.062
+    },
+    {
+     "w": "Also",
+     "start": 5.213,
+     "end": 5.422
+    },
+    {
+     "w": "nehme",
+     "start": 5.468,
+     "end": 5.631
+    },
+    {
+     "w": "ich",
+     "start": 5.654,
+     "end": 5.724
+    },
+    {
+     "w": "nur",
+     "start": 5.782,
+     "end": 5.921
+    },
+    {
+     "w": "Paare",
+     "start": 5.979,
+     "end": 6.316
+    },
+    {
+     "w": "von",
+     "start": 6.362,
+     "end": 6.502
+    },
+    {
+     "w": "Laternen",
+     "start": 6.548,
+     "end": 7.07
+    },
+    {
+     "w": "in",
+     "start": 7.279,
+     "end": 7.407
+    },
+    {
+     "w": "derselben",
+     "start": 7.442,
+     "end": 7.848
+    },
+    {
+     "w": "Reihe.",
+     "start": 7.895,
+     "end": 8.301
+    },
+    {
+     "w": "Ist",
+     "start": 8.452,
+     "end": 8.615
+    },
+    {
+     "w": "ihr",
+     "start": 8.649,
+     "end": 8.719
+    },
+    {
+     "w": "Abstand",
+     "start": 8.754,
+     "end": 9.114
+    },
+    {
+     "w": "d,",
+     "start": 9.172,
+     "end": 9.474
+    },
+    {
+     "w": "schaue",
+     "start": 9.683,
+     "end": 9.961
+    },
+    {
+     "w": "ich",
+     "start": 10.008,
+     "end": 10.101
+    },
+    {
+     "w": "genau",
+     "start": 10.136,
+     "end": 10.472
+    },
+    {
+     "w": "d",
+     "start": 10.53,
+     "end": 10.739
+    },
+    {
+     "w": "Reihen",
+     "start": 10.809,
+     "end": 11.064
+    },
+    {
+     "w": "tiefer",
+     "start": 11.122,
+     "end": 11.436
+    },
+    {
+     "w": "nach,",
+     "start": 11.482,
+     "end": 11.842
+    },
+    {
+     "w": "ob",
+     "start": 12.016,
+     "end": 12.167
+    },
+    {
+     "w": "dort",
+     "start": 12.237,
+     "end": 12.399
+    },
+    {
+     "w": "beide",
+     "start": 12.457,
+     "end": 12.701
+    },
+    {
+     "w": "Plätze",
+     "start": 12.748,
+     "end": 13.038
+    },
+    {
+     "w": "leuchten.",
+     "start": 13.108,
+     "end": 13.631
+    },
+    {
+     "w": "Weil",
+     "start": 13.805,
+     "end": 13.99
+    },
+    {
+     "w": "jedes",
+     "start": 14.083,
+     "end": 14.304
+    },
+    {
+     "w": "Quadrat",
+     "start": 14.339,
+     "end": 14.792
+    },
+    {
+     "w": "genau",
+     "start": 14.942,
+     "end": 15.268
+    },
+    {
+     "w": "eine",
+     "start": 15.337,
+     "end": 15.488
+    },
+    {
+     "w": "obere",
+     "start": 15.558,
+     "end": 15.848
+    },
+    {
+     "w": "Kante",
+     "start": 15.894,
+     "end": 16.173
+    },
+    {
+     "w": "hat,",
+     "start": 16.231,
+     "end": 16.521
+    },
+    {
+     "w": "zähle",
+     "start": 16.696,
+     "end": 16.939
+    },
+    {
+     "w": "ich",
+     "start": 16.963,
+     "end": 17.032
+    },
+    {
+     "w": "nichts",
+     "start": 17.079,
+     "end": 17.311
+    },
+    {
+     "w": "doppelt.",
+     "start": 17.346,
+     "end": 17.799
+    },
+    {
+     "w": "In",
+     "start": 18.008,
+     "end": 18.112
+    },
+    {
+     "w": "meinem",
+     "start": 18.158,
+     "end": 18.379
+    },
+    {
+     "w": "Feld",
+     "start": 18.437,
+     "end": 18.774
+    },
+    {
+     "w": "finde",
+     "start": 18.925,
+     "end": 19.134
+    },
+    {
+     "w": "ich",
+     "start": 19.157,
+     "end": 19.227
+    },
+    {
+     "w": "so",
+     "start": 19.261,
+     "end": 19.377
+    },
+    {
+     "w": "drei",
+     "start": 19.436,
+     "end": 19.679
+    },
+    {
+     "w": "Quadrate.",
+     "start": 19.737,
+     "end": 20.48
+    }
+   ]
+  },
+  {
+   "id": "rotate",
+   "file": "rotate.mp3",
+   "hash": "a2a6559e76de7b78",
+   "duration": 16.797,
+   "words": [
+    {
+     "w": "Teil",
+     "start": 0,
+     "end": 0.29
+    },
+    {
+     "w": "zwei:",
+     "start": 0.36,
+     "end": 0.836
+    },
+    {
+     "w": "Die",
+     "start": 1.01,
+     "end": 1.115
+    },
+    {
+     "w": "Quadrate",
+     "start": 1.149,
+     "end": 1.544
+    },
+    {
+     "w": "müssen",
+     "start": 1.602,
+     "end": 1.846
+    },
+    {
+     "w": "nicht",
+     "start": 1.892,
+     "end": 2.078
+    },
+    {
+     "w": "mehr",
+     "start": 2.125,
+     "end": 2.241
+    },
+    {
+     "w": "gerade",
+     "start": 2.299,
+     "end": 2.624
+    },
+    {
+     "w": "stehen,",
+     "start": 2.67,
+     "end": 3.158
+    },
+    {
+     "w": "sie",
+     "start": 3.274,
+     "end": 3.39
+    },
+    {
+     "w": "dürfen",
+     "start": 3.425,
+     "end": 3.646
+    },
+    {
+     "w": "beliebig",
+     "start": 3.692,
+     "end": 4.145
+    },
+    {
+     "w": "gedreht",
+     "start": 4.18,
+     "end": 4.528
+    },
+    {
+     "w": "sein.",
+     "start": 4.586,
+     "end": 4.923
+    },
+    {
+     "w": "Plötzlich",
+     "start": 5.05,
+     "end": 5.503
+    },
+    {
+     "w": "tauchen",
+     "start": 5.55,
+     "end": 5.863
+    },
+    {
+     "w": "neue",
+     "start": 5.979,
+     "end": 6.235
+    },
+    {
+     "w": "auf:",
+     "start": 6.304,
+     "end": 6.734
+    },
+    {
+     "w": "kleine",
+     "start": 6.908,
+     "end": 7.245
+    },
+    {
+     "w": "Rauten",
+     "start": 7.279,
+     "end": 7.628
+    },
+    {
+     "w": "und",
+     "start": 7.744,
+     "end": 7.86
+    },
+    {
+     "w": "ein",
+     "start": 7.918,
+     "end": 8.011
+    },
+    {
+     "w": "schräges",
+     "start": 8.057,
+     "end": 8.44
+    },
+    {
+     "w": "Quadrat,",
+     "start": 8.475,
+     "end": 9.079
+    },
+    {
+     "w": "dessen",
+     "start": 9.23,
+     "end": 9.509
+    },
+    {
+     "w": "Seite",
+     "start": 9.567,
+     "end": 9.985
+    },
+    {
+     "w": "zwei",
+     "start": 10.159,
+     "end": 10.461
+    },
+    {
+     "w": "Plätze",
+     "start": 10.519,
+     "end": 10.797
+    },
+    {
+     "w": "nach",
+     "start": 10.844,
+     "end": 11.018
+    },
+    {
+     "w": "rechts",
+     "start": 11.076,
+     "end": 11.447
+    },
+    {
+     "w": "und",
+     "start": 11.622,
+     "end": 11.831
+    },
+    {
+     "w": "einen",
+     "start": 11.923,
+     "end": 12.202
+    },
+    {
+     "w": "nach",
+     "start": 12.237,
+     "end": 12.399
+    },
+    {
+     "w": "unten",
+     "start": 12.481,
+     "end": 12.783
+    },
+    {
+     "w": "geht.",
+     "start": 12.852,
+     "end": 13.235
+    },
+    {
+     "w": "In",
+     "start": 13.41,
+     "end": 13.526
+    },
+    {
+     "w": "meinem",
+     "start": 13.572,
+     "end": 13.793
+    },
+    {
+     "w": "Feld",
+     "start": 13.862,
+     "end": 14.222
+    },
+    {
+     "w": "sind",
+     "start": 14.466,
+     "end": 14.652
+    },
+    {
+     "w": "es",
+     "start": 14.687,
+     "end": 14.745
+    },
+    {
+     "w": "jetzt",
+     "start": 14.803,
+     "end": 14.977
+    },
+    {
+     "w": "sieben",
+     "start": 15.186,
+     "end": 15.569
+    },
+    {
+     "w": "statt",
+     "start": 15.604,
+     "end": 15.848
+    },
+    {
+     "w": "drei.",
+     "start": 15.871,
+     "end": 16.347
+    }
+   ]
+  },
+  {
+   "id": "diagonal",
+   "file": "diagonal.mp3",
+   "hash": "e70268d17a6fbb7f",
+   "duration": 21.069,
+   "words": [
+    {
+     "w": "Zweitens:",
+     "start": 0,
+     "end": 0.697
+    },
+    {
+     "w": "Die",
+     "start": 0.813,
+     "end": 0.94
+    },
+    {
+     "w": "obere",
+     "start": 0.998,
+     "end": 1.254
+    },
+    {
+     "w": "Kante",
+     "start": 1.3,
+     "end": 1.567
+    },
+    {
+     "w": "hilft",
+     "start": 1.637,
+     "end": 1.916
+    },
+    {
+     "w": "jetzt",
+     "start": 1.962,
+     "end": 2.101
+    },
+    {
+     "w": "nicht",
+     "start": 2.159,
+     "end": 2.334
+    },
+    {
+     "w": "mehr.",
+     "start": 2.357,
+     "end": 2.612
+    },
+    {
+     "w": "Aber",
+     "start": 2.705,
+     "end": 2.891
+    },
+    {
+     "w": "jedes",
+     "start": 2.949,
+     "end": 3.193
+    },
+    {
+     "w": "Paar",
+     "start": 3.239,
+     "end": 3.355
+    },
+    {
+     "w": "von",
+     "start": 3.413,
+     "end": 3.518
+    },
+    {
+     "w": "Laternen",
+     "start": 3.553,
+     "end": 3.971
+    },
+    {
+     "w": "kann",
+     "start": 4.18,
+     "end": 4.389
+    },
+    {
+     "w": "die",
+     "start": 4.435,
+     "end": 4.516
+    },
+    {
+     "w": "Diagonale",
+     "start": 4.563,
+     "end": 5.132
+    },
+    {
+     "w": "eines",
+     "start": 5.19,
+     "end": 5.41
+    },
+    {
+     "w": "Quadrats",
+     "start": 5.457,
+     "end": 5.956
+    },
+    {
+     "w": "sein.",
+     "start": 5.979,
+     "end": 6.316
+    },
+    {
+     "w": "Von",
+     "start": 6.397,
+     "end": 6.536
+    },
+    {
+     "w": "der",
+     "start": 6.56,
+     "end": 6.641
+    },
+    {
+     "w": "Mitte",
+     "start": 6.687,
+     "end": 6.92
+    },
+    {
+     "w": "aus",
+     "start": 6.978,
+     "end": 7.256
+    },
+    {
+     "w": "drehe",
+     "start": 7.407,
+     "end": 7.674
+    },
+    {
+     "w": "ich",
+     "start": 7.744,
+     "end": 7.837
+    },
+    {
+     "w": "die",
+     "start": 7.86,
+     "end": 7.941
+    },
+    {
+     "w": "halbe",
+     "start": 7.999,
+     "end": 8.29
+    },
+    {
+     "w": "Diagonale",
+     "start": 8.313,
+     "end": 8.8
+    },
+    {
+     "w": "um",
+     "start": 8.87,
+     "end": 8.975
+    },
+    {
+     "w": "neunzig",
+     "start": 9.067,
+     "end": 9.497
+    },
+    {
+     "w": "Grad,",
+     "start": 9.543,
+     "end": 10.066
+    },
+    {
+     "w": "einmal",
+     "start": 10.194,
+     "end": 10.461
+    },
+    {
+     "w": "nach",
+     "start": 10.484,
+     "end": 10.635
+    },
+    {
+     "w": "links",
+     "start": 10.681,
+     "end": 11.006
+    },
+    {
+     "w": "und",
+     "start": 11.215,
+     "end": 11.378
+    },
+    {
+     "w": "einmal",
+     "start": 11.447,
+     "end": 11.703
+    },
+    {
+     "w": "nach",
+     "start": 11.738,
+     "end": 11.9
+    },
+    {
+     "w": "rechts.",
+     "start": 11.947,
+     "end": 12.469
+    },
+    {
+     "w": "Dort",
+     "start": 12.504,
+     "end": 12.852
+    },
+    {
+     "w": "liegen",
+     "start": 13.061,
+     "end": 13.27
+    },
+    {
+     "w": "die",
+     "start": 13.293,
+     "end": 13.363
+    },
+    {
+     "w": "beiden",
+     "start": 13.398,
+     "end": 13.63
+    },
+    {
+     "w": "anderen",
+     "start": 13.711,
+     "end": 14.048
+    },
+    {
+     "w": "Ecken.",
+     "start": 14.118,
+     "end": 14.524
+    },
+    {
+     "w": "Leuchten",
+     "start": 14.675,
+     "end": 15.058
+    },
+    {
+     "w": "sie,",
+     "start": 15.105,
+     "end": 15.383
+    },
+    {
+     "w": "habe",
+     "start": 15.499,
+     "end": 15.732
+    },
+    {
+     "w": "ich",
+     "start": 15.755,
+     "end": 15.836
+    },
+    {
+     "w": "ein",
+     "start": 15.882,
+     "end": 15.964
+    },
+    {
+     "w": "Quadrat.",
+     "start": 16.022,
+     "end": 16.73
+    },
+    {
+     "w": "Das",
+     "start": 16.881,
+     "end": 17.043
+    },
+    {
+     "w": "sind",
+     "start": 17.067,
+     "end": 17.229
+    },
+    {
+     "w": "knapp",
+     "start": 17.31,
+     "end": 17.577
+    },
+    {
+     "w": "eine",
+     "start": 17.694,
+     "end": 17.891
+    },
+    {
+     "w": "Million",
+     "start": 17.926,
+     "end": 18.216
+    },
+    {
+     "w": "Paare",
+     "start": 18.274,
+     "end": 18.727
+    },
+    {
+     "w": "statt",
+     "start": 18.901,
+     "end": 19.145
+    },
+    {
+     "w": "hundert",
+     "start": 19.168,
+     "end": 19.482
+    },
+    {
+     "w": "Milliarden",
+     "start": 19.528,
+     "end": 19.923
+    },
+    {
+     "w": "Gruppen.",
+     "start": 19.981,
+     "end": 20.619
+    }
+   ]
+  },
+  {
+   "id": "parity",
+   "file": "parity.mp3",
+   "hash": "c4d8d768b2cb9e88",
+   "duration": 18.376,
+   "words": [
+    {
+     "w": "Drittens,",
+     "start": 0,
+     "end": 0.569
+    },
+    {
+     "w": "eine",
+     "start": 0.615,
+     "end": 0.813
+    },
+    {
+     "w": "Falle:",
+     "start": 0.859,
+     "end": 1.219
+    },
+    {
+     "w": "Die",
+     "start": 1.265,
+     "end": 1.382
+    },
+    {
+     "w": "Mitte",
+     "start": 1.416,
+     "end": 1.591
+    },
+    {
+     "w": "einer",
+     "start": 1.637,
+     "end": 1.776
+    },
+    {
+     "w": "Diagonale",
+     "start": 1.811,
+     "end": 2.252
+    },
+    {
+     "w": "kann",
+     "start": 2.299,
+     "end": 2.438
+    },
+    {
+     "w": "zwischen",
+     "start": 2.473,
+     "end": 2.728
+    },
+    {
+     "w": "den",
+     "start": 2.752,
+     "end": 2.844
+    },
+    {
+     "w": "Laternen",
+     "start": 2.891,
+     "end": 3.274
+    },
+    {
+     "w": "liegen.",
+     "start": 3.309,
+     "end": 3.576
+    },
+    {
+     "w": "Dann",
+     "start": 3.599,
+     "end": 3.913
+    },
+    {
+     "w": "landen",
+     "start": 4.238,
+     "end": 4.505
+    },
+    {
+     "w": "auch",
+     "start": 4.563,
+     "end": 4.656
+    },
+    {
+     "w": "die",
+     "start": 4.69,
+     "end": 4.772
+    },
+    {
+     "w": "gedrehten",
+     "start": 4.818,
+     "end": 5.248
+    },
+    {
+     "w": "Ecken",
+     "start": 5.317,
+     "end": 5.55
+    },
+    {
+     "w": "auf",
+     "start": 5.608,
+     "end": 5.712
+    },
+    {
+     "w": "halben",
+     "start": 5.793,
+     "end": 6.037
+    },
+    {
+     "w": "Plätzen,",
+     "start": 6.072,
+     "end": 6.56
+    },
+    {
+     "w": "wo",
+     "start": 6.769,
+     "end": 6.943
+    },
+    {
+     "w": "gar",
+     "start": 7.001,
+     "end": 7.14
+    },
+    {
+     "w": "keine",
+     "start": 7.187,
+     "end": 7.396
+    },
+    {
+     "w": "Laterne",
+     "start": 7.442,
+     "end": 7.837
+    },
+    {
+     "w": "steht.",
+     "start": 7.872,
+     "end": 8.197
+    },
+    {
+     "w": "Ich",
+     "start": 8.371,
+     "end": 8.51
+    },
+    {
+     "w": "rechne",
+     "start": 8.545,
+     "end": 8.742
+    },
+    {
+     "w": "deshalb",
+     "start": 8.789,
+     "end": 9.044
+    },
+    {
+     "w": "mit",
+     "start": 9.091,
+     "end": 9.218
+    },
+    {
+     "w": "doppelten",
+     "start": 9.265,
+     "end": 9.625
+    },
+    {
+     "w": "Koordinaten",
+     "start": 9.671,
+     "end": 10.263
+    },
+    {
+     "w": "und",
+     "start": 10.472,
+     "end": 10.623
+    },
+    {
+     "w": "teile",
+     "start": 10.658,
+     "end": 10.89
+    },
+    {
+     "w": "erst",
+     "start": 10.96,
+     "end": 11.203
+    },
+    {
+     "w": "am",
+     "start": 11.261,
+     "end": 11.366
+    },
+    {
+     "w": "Ende",
+     "start": 11.482,
+     "end": 11.703
+    },
+    {
+     "w": "durch",
+     "start": 11.761,
+     "end": 11.923
+    },
+    {
+     "w": "zwei.",
+     "start": 12.005,
+     "end": 12.399
+    },
+    {
+     "w": "Ist",
+     "start": 12.434,
+     "end": 12.585
+    },
+    {
+     "w": "der",
+     "start": 12.608,
+     "end": 12.678
+    },
+    {
+     "w": "Zähler",
+     "start": 12.713,
+     "end": 12.945
+    },
+    {
+     "w": "ungerade,",
+     "start": 13.015,
+     "end": 13.653
+    },
+    {
+     "w": "überspringe",
+     "start": 13.7,
+     "end": 14.164
+    },
+    {
+     "w": "ich",
+     "start": 14.187,
+     "end": 14.257
+    },
+    {
+     "w": "das",
+     "start": 14.292,
+     "end": 14.408
+    },
+    {
+     "w": "Paar.",
+     "start": 14.466,
+     "end": 14.744
+    },
+    {
+     "w": "So",
+     "start": 14.919,
+     "end": 15.116
+    },
+    {
+     "w": "bleibt",
+     "start": 15.162,
+     "end": 15.429
+    },
+    {
+     "w": "alles",
+     "start": 15.488,
+     "end": 15.743
+    },
+    {
+     "w": "ganzzahlig,",
+     "start": 15.789,
+     "end": 16.567
+    },
+    {
+     "w": "ohne",
+     "start": 16.741,
+     "end": 16.997
+    },
+    {
+     "w": "Rundungsfehler.",
+     "start": 17.032,
+     "end": 17.926
+    }
+   ]
+  },
+  {
+   "id": "twice",
+   "file": "twice.mp3",
+   "hash": "d6d882a94ab41d9e",
+   "duration": 15.218,
+   "words": [
+    {
+     "w": "Viertens:",
+     "start": 0,
+     "end": 0.464
+    },
+    {
+     "w": "Jedes",
+     "start": 0.639,
+     "end": 0.871
+    },
+    {
+     "w": "Quadrat",
+     "start": 0.906,
+     "end": 1.358
+    },
+    {
+     "w": "hat",
+     "start": 1.509,
+     "end": 1.707
+    },
+    {
+     "w": "zwei",
+     "start": 1.776,
+     "end": 2.101
+    },
+    {
+     "w": "Diagonalen.",
+     "start": 2.159,
+     "end": 2.914
+    },
+    {
+     "w": "Meine",
+     "start": 3.065,
+     "end": 3.228
+    },
+    {
+     "w": "Suche",
+     "start": 3.251,
+     "end": 3.506
+    },
+    {
+     "w": "findet",
+     "start": 3.553,
+     "end": 3.773
+    },
+    {
+     "w": "es",
+     "start": 3.831,
+     "end": 3.889
+    },
+    {
+     "w": "also",
+     "start": 3.947,
+     "end": 4.11
+    },
+    {
+     "w": "zweimal,",
+     "start": 4.168,
+     "end": 4.865
+    },
+    {
+     "w": "einmal",
+     "start": 4.981,
+     "end": 5.387
+    },
+    {
+     "w": "über",
+     "start": 5.468,
+     "end": 5.666
+    },
+    {
+     "w": "jede.",
+     "start": 5.724,
+     "end": 6.118
+    },
+    {
+     "w": "Darum",
+     "start": 6.235,
+     "end": 6.641
+    },
+    {
+     "w": "teile",
+     "start": 6.815,
+     "end": 7.036
+    },
+    {
+     "w": "ich",
+     "start": 7.059,
+     "end": 7.129
+    },
+    {
+     "w": "die",
+     "start": 7.152,
+     "end": 7.221
+    },
+    {
+     "w": "Zahl",
+     "start": 7.268,
+     "end": 7.454
+    },
+    {
+     "w": "der",
+     "start": 7.523,
+     "end": 7.593
+    },
+    {
+     "w": "Treffer",
+     "start": 7.616,
+     "end": 7.93
+    },
+    {
+     "w": "am",
+     "start": 7.999,
+     "end": 8.115
+    },
+    {
+     "w": "Ende",
+     "start": 8.197,
+     "end": 8.522
+    },
+    {
+     "w": "durch",
+     "start": 8.696,
+     "end": 8.94
+    },
+    {
+     "w": "zwei.",
+     "start": 8.998,
+     "end": 9.462
+    },
+    {
+     "w": "Im",
+     "start": 9.636,
+     "end": 9.764
+    },
+    {
+     "w": "ersten",
+     "start": 9.834,
+     "end": 10.031
+    },
+    {
+     "w": "Teil",
+     "start": 10.077,
+     "end": 10.275
+    },
+    {
+     "w": "war",
+     "start": 10.484,
+     "end": 10.635
+    },
+    {
+     "w": "das",
+     "start": 10.658,
+     "end": 10.739
+    },
+    {
+     "w": "nicht",
+     "start": 10.797,
+     "end": 10.948
+    },
+    {
+     "w": "nötig,",
+     "start": 10.983,
+     "end": 11.471
+    },
+    {
+     "w": "denn",
+     "start": 11.68,
+     "end": 11.831
+    },
+    {
+     "w": "dort",
+     "start": 11.854,
+     "end": 12.051
+    },
+    {
+     "w": "gibt",
+     "start": 12.086,
+     "end": 12.26
+    },
+    {
+     "w": "es",
+     "start": 12.307,
+     "end": 12.365
+    },
+    {
+     "w": "pro",
+     "start": 12.411,
+     "end": 12.516
+    },
+    {
+     "w": "Quadrat",
+     "start": 12.55,
+     "end": 12.968
+    },
+    {
+     "w": "nur",
+     "start": 13.142,
+     "end": 13.34
+    },
+    {
+     "w": "eine",
+     "start": 13.386,
+     "end": 13.56
+    },
+    {
+     "w": "obere",
+     "start": 13.677,
+     "end": 14.071
+    },
+    {
+     "w": "Kante.",
+     "start": 14.129,
+     "end": 14.768
+    }
+   ]
+  },
+  {
+   "id": "boxes",
+   "file": "boxes.mp3",
+   "hash": "d698450ca407da6d",
+   "duration": 18.886,
+   "words": [
+    {
+     "w": "Fünftens,",
+     "start": 0,
+     "end": 0.627
+    },
+    {
+     "w": "mein",
+     "start": 0.743,
+     "end": 0.917
+    },
+    {
+     "w": "Test:",
+     "start": 0.964,
+     "end": 1.324
+    },
+    {
+     "w": "Jedes",
+     "start": 1.498,
+     "end": 1.8
+    },
+    {
+     "w": "schiefe",
+     "start": 1.846,
+     "end": 2.101
+    },
+    {
+     "w": "Quadrat",
+     "start": 2.125,
+     "end": 2.508
+    },
+    {
+     "w": "passt",
+     "start": 2.566,
+     "end": 2.775
+    },
+    {
+     "w": "genau",
+     "start": 2.821,
+     "end": 3.1
+    },
+    {
+     "w": "in",
+     "start": 3.17,
+     "end": 3.251
+    },
+    {
+     "w": "einen",
+     "start": 3.309,
+     "end": 3.471
+    },
+    {
+     "w": "geraden",
+     "start": 3.506,
+     "end": 3.855
+    },
+    {
+     "w": "Rahmen.",
+     "start": 3.936,
+     "end": 4.365
+    },
+    {
+     "w": "Ein",
+     "start": 4.54,
+     "end": 4.667
+    },
+    {
+     "w": "Rahmen",
+     "start": 4.737,
+     "end": 5.004
+    },
+    {
+     "w": "mit",
+     "start": 5.039,
+     "end": 5.166
+    },
+    {
+     "w": "Seitenlänge",
+     "start": 5.213,
+     "end": 5.759
+    },
+    {
+     "w": "drei",
+     "start": 5.793,
+     "end": 6.118
+    },
+    {
+     "w": "enthält",
+     "start": 6.327,
+     "end": 6.722
+    },
+    {
+     "w": "drei",
+     "start": 6.757,
+     "end": 6.989
+    },
+    {
+     "w": "Quadrate:",
+     "start": 7.024,
+     "end": 7.663
+    },
+    {
+     "w": "das",
+     "start": 7.721,
+     "end": 7.941
+    },
+    {
+     "w": "gerade",
+     "start": 8.011,
+     "end": 8.406
+    },
+    {
+     "w": "und",
+     "start": 8.615,
+     "end": 8.824
+    },
+    {
+     "w": "zwei",
+     "start": 8.882,
+     "end": 9.149
+    },
+    {
+     "w": "gedrehte.",
+     "start": 9.195,
+     "end": 9.718
+    },
+    {
+     "w": "Für",
+     "start": 9.81,
+     "end": 9.915
+    },
+    {
+     "w": "ein",
+     "start": 9.95,
+     "end": 10.066
+    },
+    {
+     "w": "Feld,",
+     "start": 10.136,
+     "end": 10.519
+    },
+    {
+     "w": "in",
+     "start": 10.635,
+     "end": 10.751
+    },
+    {
+     "w": "dem",
+     "start": 10.786,
+     "end": 10.902
+    },
+    {
+     "w": "alle",
+     "start": 10.971,
+     "end": 11.18
+    },
+    {
+     "w": "Laternen",
+     "start": 11.238,
+     "end": 11.633
+    },
+    {
+     "w": "leuchten,",
+     "start": 11.68,
+     "end": 12.225
+    },
+    {
+     "w": "kann",
+     "start": 12.399,
+     "end": 12.574
+    },
+    {
+     "w": "ich",
+     "start": 12.608,
+     "end": 12.678
+    },
+    {
+     "w": "die",
+     "start": 12.713,
+     "end": 12.782
+    },
+    {
+     "w": "Antwort",
+     "start": 12.829,
+     "end": 13.142
+    },
+    {
+     "w": "deshalb",
+     "start": 13.165,
+     "end": 13.49
+    },
+    {
+     "w": "von",
+     "start": 13.537,
+     "end": 13.688
+    },
+    {
+     "w": "Hand",
+     "start": 13.746,
+     "end": 13.932
+    },
+    {
+     "w": "ausrechnen.",
+     "start": 14.001,
+     "end": 14.559
+    },
+    {
+     "w": "Bei",
+     "start": 14.593,
+     "end": 14.721
+    },
+    {
+     "w": "vier",
+     "start": 14.779,
+     "end": 15.011
+    },
+    {
+     "w": "mal",
+     "start": 15.058,
+     "end": 15.209
+    },
+    {
+     "w": "vier",
+     "start": 15.255,
+     "end": 15.522
+    },
+    {
+     "w": "sind",
+     "start": 15.731,
+     "end": 15.94
+    },
+    {
+     "w": "es",
+     "start": 15.975,
+     "end": 16.045
+    },
+    {
+     "w": "zwanzig.",
+     "start": 16.161,
+     "end": 16.695
+    },
+    {
+     "w": "Genau",
+     "start": 16.788,
+     "end": 17.008
+    },
+    {
+     "w": "das",
+     "start": 17.043,
+     "end": 17.136
+    },
+    {
+     "w": "prüft",
+     "start": 17.182,
+     "end": 17.403
+    },
+    {
+     "w": "einer",
+     "start": 17.438,
+     "end": 17.577
+    },
+    {
+     "w": "meiner",
+     "start": 17.612,
+     "end": 17.798
+    },
+    {
+     "w": "Tests.",
+     "start": 17.856,
+     "end": 18.436
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "file": "outro.mp3",
+   "hash": "21f41c5c78d229e9",
+   "duration": 2.865,
+   "words": [
+    {
+     "w": "Zwei",
+     "start": 0,
+     "end": 0.337
+    },
+    {
+     "w": "Sterne",
+     "start": 0.383,
+     "end": 0.673
+    },
+    {
+     "w": "für",
+     "start": 0.72,
+     "end": 0.801
+    },
+    {
+     "w": "Tag",
+     "start": 0.836,
+     "end": 1.045
+    },
+    {
+     "w": "drei.",
+     "start": 1.068,
+     "end": 1.451
+    },
+    {
+     "w": "Bis",
+     "start": 1.567,
+     "end": 1.73
+    },
+    {
+     "w": "morgen!",
+     "start": 1.8,
+     "end": 2.415
+    }
+   ]
+  }
+ ]
+}

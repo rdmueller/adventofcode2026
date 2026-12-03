@@ -67,6 +67,6 @@ test('part 2: a full 6x6 field holds 25 + 32 + 27 + 16 + 5 = 105 squares', () =>
 });
 
 test('part 2 never finds fewer squares than part 1', () => {
-  const field = '#.##.\n.#.##\n##.#.\n.##.#\n#.#.#';
+  const field = '##..#\n.#.#.\n#.##.\n..#.#\n#.#..';
   assert.ok(part2(field) >= part1(field));
 });
