@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rätselkino · Tag 3</title>
+  <meta name="description" content="Claude erklärt Tag 3 der Rätsel von Advent of Code 2026: Quadrate im Raster finden, gerade und gedreht.">
+  <link rel="stylesheet" href="../engine/player.css">
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+  <main class="page">
+    <div class="crumbs"><a href="../">← <span data-de="Alle Tage" data-en="All days">Alle Tage</span></a></div>
+    <header>
+      <h1 data-de="Tag 3 · Das Laternenfeld" data-en="Day 3 · The Lantern Field">Tag 3 · Das Laternenfeld</h1>
+      <p data-de="Leuchtende Laternen im Raster – wie viele Quadrate haben vier leuchtende Ecken, gerade und schief?"
+         data-en="Lit lanterns on a grid – how many squares have four lit corners, straight and tilted?">
+        Leuchtende Laternen im Raster – wie viele Quadrate haben vier leuchtende Ecken, gerade und schief?</p>
+    </header>
+
+    <div class="film" id="film"></div>
+
+    <div class="notes">
+      <section>
+        <h2 data-de="In Kürze" data-en="In short">In Kürze</h2>
+        <ul>
+          <li data-de="Teil 1: Jedes gerade Quadrat hat genau eine obere Kante. Paare pro Reihe, dann <code>d</code> Reihen tiefer nachsehen – O(Σ k²) statt O(n⁴)."
+              data-en="Part 1: every straight square has exactly one top edge. Pairs per row, then look <code>d</code> rows further down – O(Σ k²) instead of O(n⁴)."></li>
+          <li data-de="Teil 2: Jedes Paar als Diagonale; die anderen Ecken sind Mitte ± gedrehte Halbdiagonale – O(n²)."
+              data-en="Part 2: every pair as a diagonal; the other corners are centre ± the turned half-diagonal – O(n²)."></li>
+          <li data-de="Falle: halbe Koordinaten. Doppelt rechnen, ungerade Zähler überspringen; jedes Quadrat zählt zweimal, also ÷ 2."
+              data-en="Trap: half coordinates. Calculate doubled, skip odd numerators; every square counts twice, so ÷ 2."></li>
+          <li data-de="Test von Hand: Ein Rahmen der Größe s enthält s Quadrate, ein volles 4×4-Feld also 20."
+              data-en="Hand-made test: a frame of size s holds s squares, so a full 4×4 field holds 20."></li>
+        </ul>
+      </section>
+      <section>
+        <h2 data-de="Links" data-en="Links">Links</h2>
+        <ul>
+          <li><a href="https://adventofcode.com/2026/day/3" data-de="Original-Rätsel auf adventofcode.com" data-en="Original puzzle on adventofcode.com"></a></li>
+          <li><a href="https://github.com/rdmueller/adventofcode2026/blob/main/solutions/day03/solve.js" data-de="Lösung auf GitHub" data-en="Solution on GitHub"></a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <script type="module">
+    import { createFilm } from '../engine/player.js';
+    import script from './script.js';
+    import { createWorld } from './world.js';
+
+    const translate = (lang) => {
+      for (const node of document.querySelectorAll('[data-de]')) node.innerHTML = node.dataset[lang];
+      document.title = `${lang === 'de' ? 'Rätselkino · Tag' : 'Puzzle Cinema · Day'} 3`;
+    };
+    script.onLang = translate;
+    createFilm({ root: document.getElementById('film'), script, createWorld });
+  </script>
+</body>
+</html>
