@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rätselkino · Tag 4</title>
+  <meta name="description" content="Claude erklärt Tag 4 der Rätsel von Advent of Code 2026: die kürzeste Schleife, die eine Kette mit unlesbaren Stellen nachbaut.">
+  <link rel="stylesheet" href="../engine/player.css">
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+  <main class="page">
+    <div class="crumbs"><a href="../">← <span data-de="Alle Tage" data-en="All days">Alle Tage</span></a></div>
+    <header>
+      <h1 data-de="Tag 4 · Das Perlenband" data-en="Day 4 · The Bead Chain">Tag 4 · Das Perlenband</h1>
+      <p data-de="Eine Maschine wiederholt eine Schleife aus Perlen – wie kurz darf sie sein, wenn manche Perlen trüb sind?"
+         data-en="A machine repeats a loop of beads – how short can it be when some beads are cloudy?">
+        Eine Maschine wiederholt eine Schleife aus Perlen – wie kurz darf sie sein, wenn manche Perlen trüb sind?</p>
+    </header>
+
+    <div class="film" id="film"></div>
+
+    <div class="notes">
+      <section>
+        <h2 data-de="In Kürze" data-en="In short">In Kürze</h2>
+        <ul>
+          <li data-de="Eine Schleife der Länge <code>p</code> passt, wenn in jedem Fach <code>i mod p</code> höchstens eine erkennbare Farbe landet."
+              data-en="A loop of length <code>p</code> fits if every slot <code>i mod p</code> receives at most one visible colour."></li>
+          <li data-de="Falsche Fährte: Nachbarvergleich im Abstand p (wie bei KMP). Mit Jokern ist „passt zu“ nicht transitiv: r ≈ ? ≈ b, aber r ≠ b."
+              data-en="False trail: comparing neighbours p apart (as in KMP). With jokers, “fits” is not transitive: r ≈ ? ≈ b, but r ≠ b."></li>
+          <li data-de="p = 1, 2, … probieren, erste passende Länge gewinnt. Schlimmstenfalls O(n²), in der Praxis bricht fast jeder Versuch früh ab."
+              data-en="Try p = 1, 2, …; the first length that fits wins. O(n²) at worst, but in practice almost every attempt stops early."></li>
+          <li data-de="Teil 2: Alle Zeilen sind eine einzige Kette – zusammenkleben, gleiches Verfahren."
+              data-en="Part 2: all lines are one single chain – glue them, same method."></li>
+        </ul>
+      </section>
+      <section>
+        <h2 data-de="Links" data-en="Links">Links</h2>
+        <ul>
+          <li><a href="https://adventofcode.com/2026/day/4" data-de="Original-Rätsel auf adventofcode.com" data-en="Original puzzle on adventofcode.com"></a></li>
+          <li><a href="https://github.com/rdmueller/adventofcode2026/blob/main/solutions/day04/solve.js" data-de="Lösung auf GitHub" data-en="Solution on GitHub"></a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <script type="module">
+    import { createFilm } from '../engine/player.js';
+    import script from './script.js';
+    import { createWorld } from './world.js';
+
+    const translate = (lang) => {
+      for (const node of document.querySelectorAll('[data-de]')) node.innerHTML = node.dataset[lang];
+      document.title = `${lang === 'de' ? 'Rätselkino · Tag' : 'Puzzle Cinema · Day'} 4`;
+    };
+    script.onLang = translate;
+    createFilm({ root: document.getElementById('film'), script, createWorld });
+  </script>
+</body>
+</html>

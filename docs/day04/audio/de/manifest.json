@@ -1,0 +1,2035 @@
+{
+ "voice": "Bln19NIJw0MUD9YPzbVE",
+ "model": "eleven_multilingual_v2",
+ "segments": [
+  {
+   "id": "intro",
+   "file": "intro.mp3",
+   "hash": "c79799f092739257",
+   "duration": 16.147,
+   "words": [
+    {
+     "w": "Tag",
+     "start": 0,
+     "end": 0.36
+    },
+    {
+     "w": "vier.",
+     "start": 0.418,
+     "end": 0.859
+    },
+    {
+     "w": "Eine",
+     "start": 1.184,
+     "end": 1.358
+    },
+    {
+     "w": "Maschine",
+     "start": 1.405,
+     "end": 1.788
+    },
+    {
+     "w": "fädelt",
+     "start": 1.869,
+     "end": 2.194
+    },
+    {
+     "w": "Perlenketten.",
+     "start": 2.241,
+     "end": 2.972
+    },
+    {
+     "w": "Sie",
+     "start": 2.995,
+     "end": 3.111
+    },
+    {
+     "w": "bekommt",
+     "start": 3.146,
+     "end": 3.425
+    },
+    {
+     "w": "eine",
+     "start": 3.448,
+     "end": 3.587
+    },
+    {
+     "w": "kurze",
+     "start": 3.634,
+     "end": 3.924
+    },
+    {
+     "w": "Schleife",
+     "start": 3.959,
+     "end": 4.447
+    },
+    {
+     "w": "aus",
+     "start": 4.598,
+     "end": 4.76
+    },
+    {
+     "w": "farbigen",
+     "start": 4.841,
+     "end": 5.259
+    },
+    {
+     "w": "Perlen",
+     "start": 5.317,
+     "end": 5.677
+    },
+    {
+     "w": "und",
+     "start": 5.886,
+     "end": 6.026
+    },
+    {
+     "w": "wiederholt",
+     "start": 6.084,
+     "end": 6.49
+    },
+    {
+     "w": "diese",
+     "start": 6.513,
+     "end": 6.711
+    },
+    {
+     "w": "Schleife",
+     "start": 6.745,
+     "end": 7.175
+    },
+    {
+     "w": "immer",
+     "start": 7.326,
+     "end": 7.581
+    },
+    {
+     "w": "wieder,",
+     "start": 7.639,
+     "end": 8.057
+    },
+    {
+     "w": "bis",
+     "start": 8.173,
+     "end": 8.359
+    },
+    {
+     "w": "die",
+     "start": 8.406,
+     "end": 8.487
+    },
+    {
+     "w": "Kette",
+     "start": 8.533,
+     "end": 8.8
+    },
+    {
+     "w": "lang",
+     "start": 8.928,
+     "end": 9.183
+    },
+    {
+     "w": "genug",
+     "start": 9.207,
+     "end": 9.532
+    },
+    {
+     "w": "ist.",
+     "start": 9.613,
+     "end": 9.927
+    },
+    {
+     "w": "Leider",
+     "start": 10.17,
+     "end": 10.437
+    },
+    {
+     "w": "sind",
+     "start": 10.461,
+     "end": 10.588
+    },
+    {
+     "w": "manche",
+     "start": 10.623,
+     "end": 10.867
+    },
+    {
+     "w": "Perlen",
+     "start": 10.925,
+     "end": 11.25
+    },
+    {
+     "w": "der",
+     "start": 11.459,
+     "end": 11.598
+    },
+    {
+     "w": "alten",
+     "start": 11.645,
+     "end": 11.889
+    },
+    {
+     "w": "Ketten",
+     "start": 11.947,
+     "end": 12.26
+    },
+    {
+     "w": "trüb",
+     "start": 12.33,
+     "end": 12.597
+    },
+    {
+     "w": "geworden.",
+     "start": 12.666,
+     "end": 13.177
+    },
+    {
+     "w": "Ihre",
+     "start": 13.351,
+     "end": 13.56
+    },
+    {
+     "w": "Farbe",
+     "start": 13.618,
+     "end": 14.013
+    },
+    {
+     "w": "kann",
+     "start": 14.164,
+     "end": 14.385
+    },
+    {
+     "w": "niemand",
+     "start": 14.478,
+     "end": 14.779
+    },
+    {
+     "w": "mehr",
+     "start": 14.838,
+     "end": 14.988
+    },
+    {
+     "w": "erkennen.",
+     "start": 15.023,
+     "end": 15.697
+    }
+   ]
+  },
+  {
+   "id": "task",
+   "file": "task.mp3",
+   "hash": "9463813e19bd759c",
+   "duration": 23.066,
+   "words": [
+    {
+     "w": "Die",
+     "start": 0,
+     "end": 0.174
+    },
+    {
+     "w": "Aufgabe",
+     "start": 0.209,
+     "end": 0.615
+    },
+    {
+     "w": "in",
+     "start": 0.673,
+     "end": 0.743
+    },
+    {
+     "w": "meinen",
+     "start": 0.801,
+     "end": 1.022
+    },
+    {
+     "w": "Worten:",
+     "start": 1.057,
+     "end": 1.405
+    },
+    {
+     "w": "Jede",
+     "start": 1.579,
+     "end": 1.846
+    },
+    {
+     "w": "Perle",
+     "start": 1.904,
+     "end": 2.136
+    },
+    {
+     "w": "der",
+     "start": 2.183,
+     "end": 2.264
+    },
+    {
+     "w": "Schleife",
+     "start": 2.287,
+     "end": 2.786
+    },
+    {
+     "w": "kostet",
+     "start": 2.902,
+     "end": 3.355
+    },
+    {
+     "w": "Geld.",
+     "start": 3.425,
+     "end": 3.843
+    },
+    {
+     "w": "Finde",
+     "start": 3.959,
+     "end": 4.214
+    },
+    {
+     "w": "also",
+     "start": 4.272,
+     "end": 4.447
+    },
+    {
+     "w": "für",
+     "start": 4.493,
+     "end": 4.586
+    },
+    {
+     "w": "jede",
+     "start": 4.632,
+     "end": 4.853
+    },
+    {
+     "w": "Kette",
+     "start": 4.899,
+     "end": 5.224
+    },
+    {
+     "w": "die",
+     "start": 5.399,
+     "end": 5.55
+    },
+    {
+     "w": "kürzeste",
+     "start": 5.608,
+     "end": 6.072
+    },
+    {
+     "w": "Schleife,",
+     "start": 6.107,
+     "end": 6.745
+    },
+    {
+     "w": "die",
+     "start": 6.861,
+     "end": 7.001
+    },
+    {
+     "w": "sie",
+     "start": 7.036,
+     "end": 7.129
+    },
+    {
+     "w": "nachbaut.",
+     "start": 7.175,
+     "end": 7.79
+    },
+    {
+     "w": "Meine",
+     "start": 7.941,
+     "end": 8.127
+    },
+    {
+     "w": "erste",
+     "start": 8.15,
+     "end": 8.429
+    },
+    {
+     "w": "Kette",
+     "start": 8.475,
+     "end": 8.684
+    },
+    {
+     "w": "lautet",
+     "start": 8.742,
+     "end": 9.149
+    },
+    {
+     "w": "grün,",
+     "start": 9.532,
+     "end": 10.089
+    },
+    {
+     "w": "blau,",
+     "start": 10.182,
+     "end": 10.751
+    },
+    {
+     "w": "rot,",
+     "start": 10.82,
+     "end": 11.355
+    },
+    {
+     "w": "grün,",
+     "start": 11.471,
+     "end": 12.028
+    },
+    {
+     "w": "blau,",
+     "start": 12.144,
+     "end": 12.794
+    },
+    {
+     "w": "rot,",
+     "start": 12.875,
+     "end": 13.386
+    },
+    {
+     "w": "grün.",
+     "start": 13.479,
+     "end": 13.944
+    },
+    {
+     "w": "Die",
+     "start": 14.06,
+     "end": 14.187
+    },
+    {
+     "w": "Schleife",
+     "start": 14.211,
+     "end": 14.721
+    },
+    {
+     "w": "grün,",
+     "start": 14.965,
+     "end": 15.534
+    },
+    {
+     "w": "blau,",
+     "start": 15.65,
+     "end": 16.266
+    },
+    {
+     "w": "rot",
+     "start": 16.382,
+     "end": 16.753
+    },
+    {
+     "w": "reicht:",
+     "start": 17.194,
+     "end": 17.751
+    },
+    {
+     "w": "drei",
+     "start": 17.867,
+     "end": 18.262
+    },
+    {
+     "w": "Perlen.",
+     "start": 18.436,
+     "end": 18.993
+    },
+    {
+     "w": "Was",
+     "start": 19.168,
+     "end": 19.319
+    },
+    {
+     "w": "über",
+     "start": 19.365,
+     "end": 19.527
+    },
+    {
+     "w": "das",
+     "start": 19.551,
+     "end": 19.644
+    },
+    {
+     "w": "Ende",
+     "start": 19.725,
+     "end": 19.945
+    },
+    {
+     "w": "hinausragt,",
+     "start": 19.98,
+     "end": 20.7
+    },
+    {
+     "w": "schneidet",
+     "start": 20.874,
+     "end": 21.211
+    },
+    {
+     "w": "die",
+     "start": 21.234,
+     "end": 21.304
+    },
+    {
+     "w": "Maschine",
+     "start": 21.339,
+     "end": 21.687
+    },
+    {
+     "w": "einfach",
+     "start": 21.757,
+     "end": 22.117
+    },
+    {
+     "w": "ab.",
+     "start": 22.186,
+     "end": 22.616
+    }
+   ]
+  },
+  {
+   "id": "wild",
+   "file": "wild.mp3",
+   "hash": "29f40b4ff0cd738f",
+   "duration": 17.215,
+   "words": [
+    {
+     "w": "Eine",
+     "start": 0,
+     "end": 0.232
+    },
+    {
+     "w": "trübe",
+     "start": 0.279,
+     "end": 0.557
+    },
+    {
+     "w": "Perle",
+     "start": 0.604,
+     "end": 0.882
+    },
+    {
+     "w": "ist",
+     "start": 0.94,
+     "end": 1.057
+    },
+    {
+     "w": "ein",
+     "start": 1.126,
+     "end": 1.219
+    },
+    {
+     "w": "Joker:",
+     "start": 1.3,
+     "end": 1.834
+    },
+    {
+     "w": "Dort",
+     "start": 2.043,
+     "end": 2.299
+    },
+    {
+     "w": "darf",
+     "start": 2.368,
+     "end": 2.531
+    },
+    {
+     "w": "die",
+     "start": 2.577,
+     "end": 2.647
+    },
+    {
+     "w": "Maschine",
+     "start": 2.682,
+     "end": 3.042
+    },
+    {
+     "w": "jede",
+     "start": 3.111,
+     "end": 3.379
+    },
+    {
+     "w": "Farbe",
+     "start": 3.448,
+     "end": 3.738
+    },
+    {
+     "w": "setzen.",
+     "start": 3.773,
+     "end": 4.191
+    },
+    {
+     "w": "Meine",
+     "start": 4.214,
+     "end": 4.389
+    },
+    {
+     "w": "zweite",
+     "start": 4.435,
+     "end": 4.737
+    },
+    {
+     "w": "Kette",
+     "start": 4.783,
+     "end": 5.05
+    },
+    {
+     "w": "ist",
+     "start": 5.108,
+     "end": 5.271
+    },
+    {
+     "w": "orange,",
+     "start": 5.352,
+     "end": 6.06
+    },
+    {
+     "w": "trüb,",
+     "start": 6.211,
+     "end": 6.653
+    },
+    {
+     "w": "grün,",
+     "start": 6.827,
+     "end": 7.314
+    },
+    {
+     "w": "trüb,",
+     "start": 7.465,
+     "end": 7.941
+    },
+    {
+     "w": "orange.",
+     "start": 8.15,
+     "end": 8.858
+    },
+    {
+     "w": "Eine",
+     "start": 9.009,
+     "end": 9.195
+    },
+    {
+     "w": "Schleife",
+     "start": 9.23,
+     "end": 9.613
+    },
+    {
+     "w": "aus",
+     "start": 9.671,
+     "end": 9.834
+    },
+    {
+     "w": "zwei",
+     "start": 9.927,
+     "end": 10.147
+    },
+    {
+     "w": "Perlen",
+     "start": 10.217,
+     "end": 10.553
+    },
+    {
+     "w": "scheitert,",
+     "start": 10.623,
+     "end": 11.204
+    },
+    {
+     "w": "denn",
+     "start": 11.378,
+     "end": 11.529
+    },
+    {
+     "w": "orange",
+     "start": 11.598,
+     "end": 11.993
+    },
+    {
+     "w": "und",
+     "start": 12.051,
+     "end": 12.132
+    },
+    {
+     "w": "grün",
+     "start": 12.19,
+     "end": 12.516
+    },
+    {
+     "w": "würden",
+     "start": 12.69,
+     "end": 12.945
+    },
+    {
+     "w": "auf",
+     "start": 12.992,
+     "end": 13.073
+    },
+    {
+     "w": "denselben",
+     "start": 13.119,
+     "end": 13.584
+    },
+    {
+     "w": "Platz",
+     "start": 13.607,
+     "end": 13.862
+    },
+    {
+     "w": "der",
+     "start": 13.909,
+     "end": 13.99
+    },
+    {
+     "w": "Schleife",
+     "start": 14.025,
+     "end": 14.396
+    },
+    {
+     "w": "fallen.",
+     "start": 14.454,
+     "end": 14.896
+    },
+    {
+     "w": "Mit",
+     "start": 15.139,
+     "end": 15.302
+    },
+    {
+     "w": "drei",
+     "start": 15.325,
+     "end": 15.546
+    },
+    {
+     "w": "Perlen",
+     "start": 15.604,
+     "end": 15.882
+    },
+    {
+     "w": "passt",
+     "start": 15.952,
+     "end": 16.231
+    },
+    {
+     "w": "es.",
+     "start": 16.3,
+     "end": 16.765
+    }
+   ]
+  },
+  {
+   "id": "trap",
+   "file": "trap.mp3",
+   "hash": "a9efcd8480773ee6",
+   "duration": 24.505,
+   "words": [
+    {
+     "w": "Meine",
+     "start": 0,
+     "end": 0.244
+    },
+    {
+     "w": "falsche",
+     "start": 0.29,
+     "end": 0.592
+    },
+    {
+     "w": "Fährte:",
+     "start": 0.65,
+     "end": 1.126
+    },
+    {
+     "w": "Für",
+     "start": 1.3,
+     "end": 1.44
+    },
+    {
+     "w": "Perioden",
+     "start": 1.474,
+     "end": 1.916
+    },
+    {
+     "w": "in",
+     "start": 1.962,
+     "end": 2.02
+    },
+    {
+     "w": "Texten",
+     "start": 2.078,
+     "end": 2.496
+    },
+    {
+     "w": "gibt",
+     "start": 2.647,
+     "end": 2.891
+    },
+    {
+     "w": "es",
+     "start": 2.926,
+     "end": 2.984
+    },
+    {
+     "w": "einen",
+     "start": 3.042,
+     "end": 3.216
+    },
+    {
+     "w": "klassischen",
+     "start": 3.274,
+     "end": 3.727
+    },
+    {
+     "w": "Trick.",
+     "start": 3.785,
+     "end": 4.18
+    },
+    {
+     "w": "Man",
+     "start": 4.423,
+     "end": 4.551
+    },
+    {
+     "w": "vergleicht",
+     "start": 4.598,
+     "end": 4.981
+    },
+    {
+     "w": "die",
+     "start": 5.004,
+     "end": 5.074
+    },
+    {
+     "w": "Kette",
+     "start": 5.12,
+     "end": 5.364
+    },
+    {
+     "w": "mit",
+     "start": 5.41,
+     "end": 5.526
+    },
+    {
+     "w": "sich",
+     "start": 5.561,
+     "end": 5.724
+    },
+    {
+     "w": "selbst,",
+     "start": 5.759,
+     "end": 6.223
+    },
+    {
+     "w": "um",
+     "start": 6.397,
+     "end": 6.56
+    },
+    {
+     "w": "p",
+     "start": 6.629,
+     "end": 6.745
+    },
+    {
+     "w": "Plätze",
+     "start": 7.024,
+     "end": 7.361
+    },
+    {
+     "w": "verschoben.",
+     "start": 7.407,
+     "end": 7.999
+    },
+    {
+     "w": "Bei",
+     "start": 8.15,
+     "end": 8.313
+    },
+    {
+     "w": "rot,",
+     "start": 8.359,
+     "end": 8.8
+    },
+    {
+     "w": "trüb,",
+     "start": 8.916,
+     "end": 9.416
+    },
+    {
+     "w": "blau",
+     "start": 9.59,
+     "end": 9.973
+    },
+    {
+     "w": "sagt",
+     "start": 10.147,
+     "end": 10.426
+    },
+    {
+     "w": "der",
+     "start": 10.449,
+     "end": 10.519
+    },
+    {
+     "w": "Vergleich:",
+     "start": 10.565,
+     "end": 11.204
+    },
+    {
+     "w": "Rot",
+     "start": 11.447,
+     "end": 11.714
+    },
+    {
+     "w": "passt",
+     "start": 11.889,
+     "end": 12.167
+    },
+    {
+     "w": "zur",
+     "start": 12.214,
+     "end": 12.33
+    },
+    {
+     "w": "trüben",
+     "start": 12.365,
+     "end": 12.666
+    },
+    {
+     "w": "Perle,",
+     "start": 12.713,
+     "end": 13.259
+    },
+    {
+     "w": "die",
+     "start": 13.433,
+     "end": 13.549
+    },
+    {
+     "w": "trübe",
+     "start": 13.595,
+     "end": 13.897
+    },
+    {
+     "w": "Perle",
+     "start": 13.944,
+     "end": 14.303
+    },
+    {
+     "w": "passt",
+     "start": 14.477,
+     "end": 14.814
+    },
+    {
+     "w": "zu",
+     "start": 14.872,
+     "end": 14.976
+    },
+    {
+     "w": "Blau,",
+     "start": 15.034,
+     "end": 15.476
+    },
+    {
+     "w": "also",
+     "start": 15.685,
+     "end": 16.068
+    },
+    {
+     "w": "reicht",
+     "start": 16.277,
+     "end": 16.521
+    },
+    {
+     "w": "eine",
+     "start": 16.567,
+     "end": 16.695
+    },
+    {
+     "w": "Schleife",
+     "start": 16.718,
+     "end": 17.089
+    },
+    {
+     "w": "aus",
+     "start": 17.147,
+     "end": 17.345
+    },
+    {
+     "w": "einer",
+     "start": 17.414,
+     "end": 17.589
+    },
+    {
+     "w": "Perle.",
+     "start": 17.682,
+     "end": 18.216
+    },
+    {
+     "w": "Falsch!",
+     "start": 18.39,
+     "end": 18.889
+    },
+    {
+     "w": "Der",
+     "start": 18.982,
+     "end": 19.144
+    },
+    {
+     "w": "Joker",
+     "start": 19.191,
+     "end": 19.481
+    },
+    {
+     "w": "verbindet",
+     "start": 19.655,
+     "end": 20.143
+    },
+    {
+     "w": "nichts.",
+     "start": 20.259,
+     "end": 20.805
+    },
+    {
+     "w": "Rot",
+     "start": 20.979,
+     "end": 21.246
+    },
+    {
+     "w": "und",
+     "start": 21.315,
+     "end": 21.408
+    },
+    {
+     "w": "Blau",
+     "start": 21.455,
+     "end": 21.757
+    },
+    {
+     "w": "landen",
+     "start": 21.931,
+     "end": 22.256
+    },
+    {
+     "w": "trotzdem",
+     "start": 22.302,
+     "end": 22.743
+    },
+    {
+     "w": "im",
+     "start": 22.813,
+     "end": 22.976
+    },
+    {
+     "w": "selben",
+     "start": 23.092,
+     "end": 23.417
+    },
+    {
+     "w": "Fach.",
+     "start": 23.475,
+     "end": 24.055
+    }
+   ]
+  },
+  {
+   "id": "slots",
+   "file": "slots.mp3",
+   "hash": "e42b758b03183453",
+   "duration": 23.716,
+   "words": [
+    {
+     "w": "Zweitens,",
+     "start": 0,
+     "end": 0.743
+    },
+    {
+     "w": "die",
+     "start": 0.813,
+     "end": 0.929
+    },
+    {
+     "w": "Lösung:",
+     "start": 0.975,
+     "end": 1.44
+    },
+    {
+     "w": "Ich",
+     "start": 1.556,
+     "end": 1.741
+    },
+    {
+     "w": "stelle",
+     "start": 1.765,
+     "end": 2.02
+    },
+    {
+     "w": "mir",
+     "start": 2.067,
+     "end": 2.159
+    },
+    {
+     "w": "die",
+     "start": 2.183,
+     "end": 2.264
+    },
+    {
+     "w": "Schleife",
+     "start": 2.299,
+     "end": 2.728
+    },
+    {
+     "w": "als",
+     "start": 2.786,
+     "end": 2.995
+    },
+    {
+     "w": "p",
+     "start": 3.146,
+     "end": 3.262
+    },
+    {
+     "w": "Fächer",
+     "start": 3.437,
+     "end": 3.738
+    },
+    {
+     "w": "vor.",
+     "start": 3.796,
+     "end": 4.156
+    },
+    {
+     "w": "Perle",
+     "start": 4.331,
+     "end": 4.644
+    },
+    {
+     "w": "Nummer",
+     "start": 4.69,
+     "end": 4.923
+    },
+    {
+     "w": "i",
+     "start": 5.004,
+     "end": 5.248
+    },
+    {
+     "w": "fällt",
+     "start": 5.364,
+     "end": 5.666
+    },
+    {
+     "w": "in",
+     "start": 5.735,
+     "end": 5.828
+    },
+    {
+     "w": "Fach",
+     "start": 5.921,
+     "end": 6.188
+    },
+    {
+     "w": "i",
+     "start": 6.304,
+     "end": 6.455
+    },
+    {
+     "w": "modulo",
+     "start": 6.548,
+     "end": 7.001
+    },
+    {
+     "w": "p.",
+     "start": 7.082,
+     "end": 7.384
+    },
+    {
+     "w": "Das",
+     "start": 7.593,
+     "end": 7.755
+    },
+    {
+     "w": "erste",
+     "start": 7.814,
+     "end": 8.022
+    },
+    {
+     "w": "Fach",
+     "start": 8.069,
+     "end": 8.324
+    },
+    {
+     "w": "merkt",
+     "start": 8.568,
+     "end": 8.835
+    },
+    {
+     "w": "sich",
+     "start": 8.858,
+     "end": 8.986
+    },
+    {
+     "w": "die",
+     "start": 9.021,
+     "end": 9.125
+    },
+    {
+     "w": "erste",
+     "start": 9.207,
+     "end": 9.52
+    },
+    {
+     "w": "erkennbare",
+     "start": 9.578,
+     "end": 10.112
+    },
+    {
+     "w": "Farbe,",
+     "start": 10.182,
+     "end": 10.612
+    },
+    {
+     "w": "die",
+     "start": 10.646,
+     "end": 10.762
+    },
+    {
+     "w": "hineinfällt.",
+     "start": 10.809,
+     "end": 11.61
+    },
+    {
+     "w": "Kommt",
+     "start": 11.819,
+     "end": 12.074
+    },
+    {
+     "w": "später",
+     "start": 12.098,
+     "end": 12.481
+    },
+    {
+     "w": "eine",
+     "start": 12.527,
+     "end": 12.678
+    },
+    {
+     "w": "andere",
+     "start": 12.713,
+     "end": 13.038
+    },
+    {
+     "w": "Farbe,",
+     "start": 13.096,
+     "end": 13.479
+    },
+    {
+     "w": "ist",
+     "start": 13.595,
+     "end": 13.793
+    },
+    {
+     "w": "p",
+     "start": 13.909,
+     "end": 14.083
+    },
+    {
+     "w": "zu",
+     "start": 14.199,
+     "end": 14.315
+    },
+    {
+     "w": "kurz.",
+     "start": 14.385,
+     "end": 14.779
+    },
+    {
+     "w": "Ich",
+     "start": 14.953,
+     "end": 15.093
+    },
+    {
+     "w": "probiere",
+     "start": 15.128,
+     "end": 15.476
+    },
+    {
+     "w": "p",
+     "start": 15.522,
+     "end": 15.58
+    },
+    {
+     "w": "gleich",
+     "start": 15.755,
+     "end": 16.056
+    },
+    {
+     "w": "eins,",
+     "start": 16.138,
+     "end": 16.509
+    },
+    {
+     "w": "zwei,",
+     "start": 16.567,
+     "end": 17.032
+    },
+    {
+     "w": "drei",
+     "start": 17.066,
+     "end": 17.403
+    },
+    {
+     "w": "und",
+     "start": 17.519,
+     "end": 17.693
+    },
+    {
+     "w": "so",
+     "start": 17.728,
+     "end": 17.798
+    },
+    {
+     "w": "weiter.",
+     "start": 17.856,
+     "end": 18.274
+    },
+    {
+     "w": "Die",
+     "start": 18.483,
+     "end": 18.611
+    },
+    {
+     "w": "erste",
+     "start": 18.669,
+     "end": 18.889
+    },
+    {
+     "w": "Länge",
+     "start": 18.936,
+     "end": 19.156
+    },
+    {
+     "w": "ohne",
+     "start": 19.226,
+     "end": 19.423
+    },
+    {
+     "w": "Konflikt",
+     "start": 19.47,
+     "end": 19.876
+    },
+    {
+     "w": "ist",
+     "start": 20.085,
+     "end": 20.259
+    },
+    {
+     "w": "die",
+     "start": 20.294,
+     "end": 20.387
+    },
+    {
+     "w": "Antwort.",
+     "start": 20.445,
+     "end": 20.956
+    },
+    {
+     "w": "Spätestens",
+     "start": 21.13,
+     "end": 21.641
+    },
+    {
+     "w": "die",
+     "start": 21.676,
+     "end": 21.745
+    },
+    {
+     "w": "ganze",
+     "start": 21.792,
+     "end": 22.059
+    },
+    {
+     "w": "Kette",
+     "start": 22.117,
+     "end": 22.337
+    },
+    {
+     "w": "passt",
+     "start": 22.407,
+     "end": 22.697
+    },
+    {
+     "w": "immer.",
+     "start": 22.732,
+     "end": 23.266
+    }
+   ]
+  },
+  {
+   "id": "cost",
+   "file": "cost.mp3",
+   "hash": "0b232ed964cbf82c",
+   "duration": 16.658,
+   "words": [
+    {
+     "w": "Drittens,",
+     "start": 0,
+     "end": 0.615
+    },
+    {
+     "w": "der",
+     "start": 0.789,
+     "end": 0.906
+    },
+    {
+     "w": "Aufwand:",
+     "start": 0.952,
+     "end": 1.556
+    },
+    {
+     "w": "Für",
+     "start": 1.672,
+     "end": 1.846
+    },
+    {
+     "w": "jede",
+     "start": 1.881,
+     "end": 2.101
+    },
+    {
+     "w": "Länge",
+     "start": 2.159,
+     "end": 2.368
+    },
+    {
+     "w": "p",
+     "start": 2.45,
+     "end": 2.519
+    },
+    {
+     "w": "laufe",
+     "start": 2.67,
+     "end": 2.902
+    },
+    {
+     "w": "ich",
+     "start": 2.949,
+     "end": 3.03
+    },
+    {
+     "w": "höchstens",
+     "start": 3.088,
+     "end": 3.495
+    },
+    {
+     "w": "einmal",
+     "start": 3.576,
+     "end": 3.866
+    },
+    {
+     "w": "über",
+     "start": 3.936,
+     "end": 4.087
+    },
+    {
+     "w": "die",
+     "start": 4.122,
+     "end": 4.203
+    },
+    {
+     "w": "Kette.",
+     "start": 4.249,
+     "end": 4.69
+    },
+    {
+     "w": "Im",
+     "start": 4.737,
+     "end": 4.853
+    },
+    {
+     "w": "schlimmsten",
+     "start": 4.899,
+     "end": 5.259
+    },
+    {
+     "w": "Fall",
+     "start": 5.317,
+     "end": 5.503
+    },
+    {
+     "w": "ist",
+     "start": 5.677,
+     "end": 5.875
+    },
+    {
+     "w": "das",
+     "start": 5.898,
+     "end": 6.026
+    },
+    {
+     "w": "quadratisch.",
+     "start": 6.084,
+     "end": 6.838
+    },
+    {
+     "w": "In",
+     "start": 6.873,
+     "end": 6.989
+    },
+    {
+     "w": "der",
+     "start": 7.012,
+     "end": 7.094
+    },
+    {
+     "w": "Praxis",
+     "start": 7.129,
+     "end": 7.465
+    },
+    {
+     "w": "bricht",
+     "start": 7.616,
+     "end": 7.872
+    },
+    {
+     "w": "fast",
+     "start": 7.906,
+     "end": 8.104
+    },
+    {
+     "w": "jeder",
+     "start": 8.173,
+     "end": 8.382
+    },
+    {
+     "w": "Versuch",
+     "start": 8.429,
+     "end": 8.777
+    },
+    {
+     "w": "nach",
+     "start": 8.835,
+     "end": 8.963
+    },
+    {
+     "w": "wenigen",
+     "start": 9.021,
+     "end": 9.392
+    },
+    {
+     "w": "Perlen",
+     "start": 9.451,
+     "end": 9.799
+    },
+    {
+     "w": "ab,",
+     "start": 9.857,
+     "end": 10.147
+    },
+    {
+     "w": "weil",
+     "start": 10.321,
+     "end": 10.484
+    },
+    {
+     "w": "zwei",
+     "start": 10.553,
+     "end": 10.786
+    },
+    {
+     "w": "Farben",
+     "start": 10.879,
+     "end": 11.192
+    },
+    {
+     "w": "im",
+     "start": 11.227,
+     "end": 11.308
+    },
+    {
+     "w": "selben",
+     "start": 11.378,
+     "end": 11.656
+    },
+    {
+     "w": "Fach",
+     "start": 11.703,
+     "end": 11.9
+    },
+    {
+     "w": "kollidieren.",
+     "start": 11.958,
+     "end": 12.574
+    },
+    {
+     "w": "Die",
+     "start": 12.783,
+     "end": 12.899
+    },
+    {
+     "w": "Ketten",
+     "start": 12.934,
+     "end": 13.189
+    },
+    {
+     "w": "im",
+     "start": 13.235,
+     "end": 13.317
+    },
+    {
+     "w": "ersten",
+     "start": 13.433,
+     "end": 13.7
+    },
+    {
+     "w": "Teil",
+     "start": 13.758,
+     "end": 13.932
+    },
+    {
+     "w": "sind",
+     "start": 13.99,
+     "end": 14.129
+    },
+    {
+     "w": "kurz,",
+     "start": 14.187,
+     "end": 14.663
+    },
+    {
+     "w": "das",
+     "start": 14.745,
+     "end": 14.907
+    },
+    {
+     "w": "kostet",
+     "start": 14.988,
+     "end": 15.325
+    },
+    {
+     "w": "also",
+     "start": 15.372,
+     "end": 15.546
+    },
+    {
+     "w": "nichts.",
+     "start": 15.604,
+     "end": 16.208
+    }
+   ]
+  },
+  {
+   "id": "glue",
+   "file": "glue.mp3",
+   "hash": "559b9f23c1eb2eb1",
+   "duration": 29.057,
+   "words": [
+    {
+     "w": "Teil",
+     "start": 0,
+     "end": 0.313
+    },
+    {
+     "w": "zwei:",
+     "start": 0.383,
+     "end": 0.906
+    },
+    {
+     "w": "Die",
+     "start": 1.231,
+     "end": 1.37
+    },
+    {
+     "w": "vielen",
+     "start": 1.405,
+     "end": 1.672
+    },
+    {
+     "w": "Zeilen",
+     "start": 1.718,
+     "end": 1.985
+    },
+    {
+     "w": "waren",
+     "start": 2.032,
+     "end": 2.218
+    },
+    {
+     "w": "gar",
+     "start": 2.276,
+     "end": 2.403
+    },
+    {
+     "w": "keine",
+     "start": 2.45,
+     "end": 2.647
+    },
+    {
+     "w": "einzelnen",
+     "start": 2.705,
+     "end": 3.123
+    },
+    {
+     "w": "Ketten,",
+     "start": 3.193,
+     "end": 3.657
+    },
+    {
+     "w": "sondern",
+     "start": 3.808,
+     "end": 4.098
+    },
+    {
+     "w": "Stücke",
+     "start": 4.191,
+     "end": 4.609
+    },
+    {
+     "w": "einer",
+     "start": 4.69,
+     "end": 4.923
+    },
+    {
+     "w": "einzigen",
+     "start": 4.992,
+     "end": 5.503
+    },
+    {
+     "w": "langen",
+     "start": 5.619,
+     "end": 5.886
+    },
+    {
+     "w": "Kette.",
+     "start": 5.956,
+     "end": 6.374
+    },
+    {
+     "w": "Ich",
+     "start": 6.653,
+     "end": 6.85
+    },
+    {
+     "w": "klebe",
+     "start": 7.024,
+     "end": 7.326
+    },
+    {
+     "w": "sie",
+     "start": 7.361,
+     "end": 7.454
+    },
+    {
+     "w": "also",
+     "start": 7.5,
+     "end": 7.697
+    },
+    {
+     "w": "zusammen.",
+     "start": 7.755,
+     "end": 8.255
+    },
+    {
+     "w": "Meine",
+     "start": 8.58,
+     "end": 8.812
+    },
+    {
+     "w": "drei",
+     "start": 8.847,
+     "end": 9.009
+    },
+    {
+     "w": "kurzen",
+     "start": 9.056,
+     "end": 9.392
+    },
+    {
+     "w": "Stücke",
+     "start": 9.439,
+     "end": 9.81
+    },
+    {
+     "w": "rot",
+     "start": 9.985,
+     "end": 10.31
+    },
+    {
+     "w": "grün,",
+     "start": 10.379,
+     "end": 10.879
+    },
+    {
+     "w": "blau",
+     "start": 11.053,
+     "end": 11.366
+    },
+    {
+     "w": "rot,",
+     "start": 11.424,
+     "end": 11.819
+    },
+    {
+     "w": "grün",
+     "start": 11.993,
+     "end": 12.307
+    },
+    {
+     "w": "blau",
+     "start": 12.353,
+     "end": 12.678
+    },
+    {
+     "w": "brauchen",
+     "start": 12.887,
+     "end": 13.247
+    },
+    {
+     "w": "einzeln",
+     "start": 13.305,
+     "end": 13.642
+    },
+    {
+     "w": "je",
+     "start": 13.851,
+     "end": 14.06
+    },
+    {
+     "w": "zwei",
+     "start": 14.141,
+     "end": 14.408
+    },
+    {
+     "w": "Perlen,",
+     "start": 14.489,
+     "end": 14.988
+    },
+    {
+     "w": "zusammen",
+     "start": 15.162,
+     "end": 15.569
+    },
+    {
+     "w": "sechs.",
+     "start": 15.604,
+     "end": 16.091
+    },
+    {
+     "w": "Aneinandergeklebt",
+     "start": 16.242,
+     "end": 17.264
+    },
+    {
+     "w": "ergeben",
+     "start": 17.473,
+     "end": 17.844
+    },
+    {
+     "w": "sie",
+     "start": 17.879,
+     "end": 18.007
+    },
+    {
+     "w": "rot,",
+     "start": 18.065,
+     "end": 18.541
+    },
+    {
+     "w": "grün,",
+     "start": 18.657,
+     "end": 19.156
+    },
+    {
+     "w": "blau,",
+     "start": 19.284,
+     "end": 19.795
+    },
+    {
+     "w": "zweimal:",
+     "start": 19.969,
+     "end": 20.7
+    },
+    {
+     "w": "Drei",
+     "start": 20.851,
+     "end": 21.188
+    },
+    {
+     "w": "Perlen",
+     "start": 21.304,
+     "end": 21.641
+    },
+    {
+     "w": "reichen.",
+     "start": 21.722,
+     "end": 22.256
+    },
+    {
+     "w": "Mein",
+     "start": 22.535,
+     "end": 22.709
+    },
+    {
+     "w": "Fächer-Verfahren",
+     "start": 22.779,
+     "end": 23.44
+    },
+    {
+     "w": "bleibt",
+     "start": 23.487,
+     "end": 23.789
+    },
+    {
+     "w": "gleich.",
+     "start": 23.812,
+     "end": 24.253
+    },
+    {
+     "w": "Selbst",
+     "start": 24.532,
+     "end": 24.799
+    },
+    {
+     "w": "bei",
+     "start": 24.822,
+     "end": 24.938
+    },
+    {
+     "w": "zwanzigtausend",
+     "start": 24.996,
+     "end": 25.751
+    },
+    {
+     "w": "Perlen",
+     "start": 25.797,
+     "end": 26.111
+    },
+    {
+     "w": "ist",
+     "start": 26.32,
+     "end": 26.517
+    },
+    {
+     "w": "es",
+     "start": 26.575,
+     "end": 26.633
+    },
+    {
+     "w": "nach",
+     "start": 26.68,
+     "end": 26.83
+    },
+    {
+     "w": "einem",
+     "start": 26.877,
+     "end": 27.051
+    },
+    {
+     "w": "Wimpernschlag",
+     "start": 27.144,
+     "end": 27.817
+    },
+    {
+     "w": "fertig.",
+     "start": 27.875,
+     "end": 28.607
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "file": "outro.mp3",
+   "hash": "fa7371f626538955",
+   "duration": 7.277,
+   "words": [
+    {
+     "w": "Zwei",
+     "start": 0,
+     "end": 0.372
+    },
+    {
+     "w": "Sterne",
+     "start": 0.418,
+     "end": 0.778
+    },
+    {
+     "w": "für",
+     "start": 0.824,
+     "end": 0.929
+    },
+    {
+     "w": "Tag",
+     "start": 0.987,
+     "end": 1.254
+    },
+    {
+     "w": "vier.",
+     "start": 1.312,
+     "end": 1.591
+    },
+    {
+     "w": "Die",
+     "start": 1.637,
+     "end": 1.753
+    },
+    {
+     "w": "Lehre",
+     "start": 1.8,
+     "end": 2.02
+    },
+    {
+     "w": "des",
+     "start": 2.055,
+     "end": 2.159
+    },
+    {
+     "w": "Tages:",
+     "start": 2.206,
+     "end": 2.577
+    },
+    {
+     "w": "Ein",
+     "start": 2.612,
+     "end": 2.798
+    },
+    {
+     "w": "Joker",
+     "start": 2.856,
+     "end": 3.181
+    },
+    {
+     "w": "passt",
+     "start": 3.239,
+     "end": 3.483
+    },
+    {
+     "w": "zu",
+     "start": 3.529,
+     "end": 3.611
+    },
+    {
+     "w": "allem,",
+     "start": 3.68,
+     "end": 3.994
+    },
+    {
+     "w": "aber",
+     "start": 4.075,
+     "end": 4.377
+    },
+    {
+     "w": "er",
+     "start": 4.551,
+     "end": 4.69
+    },
+    {
+     "w": "verbindet",
+     "start": 4.725,
+     "end": 5.132
+    },
+    {
+     "w": "nichts.",
+     "start": 5.213,
+     "end": 5.584
+    },
+    {
+     "w": "Bis",
+     "start": 5.666,
+     "end": 5.968
+    },
+    {
+     "w": "morgen!",
+     "start": 6.118,
+     "end": 6.827
+    }
+   ]
+  }
+ ]
+}
