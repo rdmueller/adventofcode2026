@@ -1,0 +1,2753 @@
+{
+ "voice": "Bln19NIJw0MUD9YPzbVE",
+ "model": "eleven_multilingual_v2",
+ "segments": [
+  {
+   "id": "intro",
+   "file": "intro.mp3",
+   "hash": "0e2f709500fd1402",
+   "duration": 11.317,
+   "words": [
+    {
+     "w": "Day",
+     "start": 0,
+     "end": 0.255
+    },
+    {
+     "w": "five.",
+     "start": 0.337,
+     "end": 0.824
+    },
+    {
+     "w": "On",
+     "start": 0.975,
+     "end": 1.149
+    },
+    {
+     "w": "my",
+     "start": 1.184,
+     "end": 1.254
+    },
+    {
+     "w": "desk",
+     "start": 1.312,
+     "end": 1.509
+    },
+    {
+     "w": "lies",
+     "start": 1.579,
+     "end": 1.718
+    },
+    {
+     "w": "a",
+     "start": 1.765,
+     "end": 1.788
+    },
+    {
+     "w": "calculator",
+     "start": 1.846,
+     "end": 2.322
+    },
+    {
+     "w": "with",
+     "start": 2.357,
+     "end": 2.496
+    },
+    {
+     "w": "strange",
+     "start": 2.531,
+     "end": 2.868
+    },
+    {
+     "w": "keys.",
+     "start": 2.914,
+     "end": 3.39
+    },
+    {
+     "w": "The",
+     "start": 3.599,
+     "end": 3.715
+    },
+    {
+     "w": "display",
+     "start": 3.762,
+     "end": 4.063
+    },
+    {
+     "w": "starts",
+     "start": 4.122,
+     "end": 4.377
+    },
+    {
+     "w": "at",
+     "start": 4.412,
+     "end": 4.493
+    },
+    {
+     "w": "zero,",
+     "start": 4.54,
+     "end": 4.946
+    },
+    {
+     "w": "and",
+     "start": 4.969,
+     "end": 5.062
+    },
+    {
+     "w": "every",
+     "start": 5.178,
+     "end": 5.457
+    },
+    {
+     "w": "key",
+     "start": 5.515,
+     "end": 5.689
+    },
+    {
+     "w": "changes",
+     "start": 5.747,
+     "end": 6.072
+    },
+    {
+     "w": "the",
+     "start": 6.107,
+     "end": 6.177
+    },
+    {
+     "w": "number",
+     "start": 6.211,
+     "end": 6.444
+    },
+    {
+     "w": "in",
+     "start": 6.502,
+     "end": 6.571
+    },
+    {
+     "w": "its",
+     "start": 6.618,
+     "end": 6.734
+    },
+    {
+     "w": "own",
+     "start": 6.78,
+     "end": 6.931
+    },
+    {
+     "w": "way.",
+     "start": 7.001,
+     "end": 7.361
+    },
+    {
+     "w": "The",
+     "start": 7.639,
+     "end": 7.744
+    },
+    {
+     "w": "question",
+     "start": 7.79,
+     "end": 8.092
+    },
+    {
+     "w": "of",
+     "start": 8.139,
+     "end": 8.197
+    },
+    {
+     "w": "the",
+     "start": 8.231,
+     "end": 8.301
+    },
+    {
+     "w": "day:",
+     "start": 8.348,
+     "end": 8.707
+    },
+    {
+     "w": "which",
+     "start": 8.951,
+     "end": 9.16
+    },
+    {
+     "w": "numbers",
+     "start": 9.218,
+     "end": 9.462
+    },
+    {
+     "w": "can",
+     "start": 9.497,
+     "end": 9.613
+    },
+    {
+     "w": "I",
+     "start": 9.66,
+     "end": 9.694
+    },
+    {
+     "w": "type",
+     "start": 9.776,
+     "end": 9.961
+    },
+    {
+     "w": "with",
+     "start": 9.985,
+     "end": 10.101
+    },
+    {
+     "w": "it",
+     "start": 10.136,
+     "end": 10.194
+    },
+    {
+     "w": "at",
+     "start": 10.24,
+     "end": 10.333
+    },
+    {
+     "w": "all?",
+     "start": 10.391,
+     "end": 10.867
+    }
+   ]
+  },
+  {
+   "id": "keys",
+   "file": "keys.mp3",
+   "hash": "fe9f629ba0a9faaf",
+   "duration": 23.345,
+   "words": [
+    {
+     "w": "There",
+     "start": 0,
+     "end": 0.209
+    },
+    {
+     "w": "are",
+     "start": 0.244,
+     "end": 0.36
+    },
+    {
+     "w": "six",
+     "start": 0.441,
+     "end": 0.639
+    },
+    {
+     "w": "kinds",
+     "start": 0.708,
+     "end": 0.964
+    },
+    {
+     "w": "of",
+     "start": 0.998,
+     "end": 1.068
+    },
+    {
+     "w": "keys.",
+     "start": 1.138,
+     "end": 1.474
+    },
+    {
+     "w": "A",
+     "start": 1.591,
+     "end": 1.649
+    },
+    {
+     "w": "digit",
+     "start": 1.741,
+     "end": 2.02
+    },
+    {
+     "w": "key",
+     "start": 2.067,
+     "end": 2.206
+    },
+    {
+     "w": "appends",
+     "start": 2.276,
+     "end": 2.612
+    },
+    {
+     "w": "its",
+     "start": 2.659,
+     "end": 2.752
+    },
+    {
+     "w": "digit:",
+     "start": 2.821,
+     "end": 3.251
+    },
+    {
+     "w": "twelve",
+     "start": 3.367,
+     "end": 3.692
+    },
+    {
+     "w": "becomes",
+     "start": 3.727,
+     "end": 4.017
+    },
+    {
+     "w": "one",
+     "start": 4.087,
+     "end": 4.238
+    },
+    {
+     "w": "hundred",
+     "start": 4.272,
+     "end": 4.528
+    },
+    {
+     "w": "twenty-two.",
+     "start": 4.551,
+     "end": 5.224
+    },
+    {
+     "w": "Times",
+     "start": 5.468,
+     "end": 5.805
+    },
+    {
+     "w": "three",
+     "start": 5.84,
+     "end": 6.246
+    },
+    {
+     "w": "multiplies.",
+     "start": 6.42,
+     "end": 7.198
+    },
+    {
+     "w": "Divided",
+     "start": 7.349,
+     "end": 7.721
+    },
+    {
+     "w": "by",
+     "start": 7.755,
+     "end": 7.837
+    },
+    {
+     "w": "two",
+     "start": 7.895,
+     "end": 8.034
+    },
+    {
+     "w": "divides",
+     "start": 8.081,
+     "end": 8.499
+    },
+    {
+     "w": "and",
+     "start": 8.649,
+     "end": 8.858
+    },
+    {
+     "w": "rounds",
+     "start": 8.94,
+     "end": 9.253
+    },
+    {
+     "w": "down.",
+     "start": 9.323,
+     "end": 9.706
+    },
+    {
+     "w": "A",
+     "start": 9.88,
+     "end": 9.95
+    },
+    {
+     "w": "swap",
+     "start": 10.019,
+     "end": 10.228
+    },
+    {
+     "w": "key",
+     "start": 10.31,
+     "end": 10.426
+    },
+    {
+     "w": "replaces",
+     "start": 10.484,
+     "end": 10.855
+    },
+    {
+     "w": "every",
+     "start": 10.937,
+     "end": 11.111
+    },
+    {
+     "w": "two",
+     "start": 11.146,
+     "end": 11.32
+    },
+    {
+     "w": "with",
+     "start": 11.529,
+     "end": 11.714
+    },
+    {
+     "w": "a",
+     "start": 11.749,
+     "end": 11.773
+    },
+    {
+     "w": "five:",
+     "start": 11.819,
+     "end": 12.295
+    },
+    {
+     "w": "two",
+     "start": 12.376,
+     "end": 12.527
+    },
+    {
+     "w": "hundred",
+     "start": 12.562,
+     "end": 12.759
+    },
+    {
+     "w": "twelve",
+     "start": 12.783,
+     "end": 13.177
+    },
+    {
+     "w": "becomes",
+     "start": 13.328,
+     "end": 13.665
+    },
+    {
+     "w": "five",
+     "start": 13.723,
+     "end": 13.978
+    },
+    {
+     "w": "hundred",
+     "start": 14.152,
+     "end": 14.477
+    },
+    {
+     "w": "fifteen.",
+     "start": 14.535,
+     "end": 15.116
+    },
+    {
+     "w": "The",
+     "start": 15.395,
+     "end": 15.511
+    },
+    {
+     "w": "octal",
+     "start": 15.569,
+     "end": 15.813
+    },
+    {
+     "w": "key",
+     "start": 15.859,
+     "end": 15.987
+    },
+    {
+     "w": "writes",
+     "start": 16.022,
+     "end": 16.3
+    },
+    {
+     "w": "the",
+     "start": 16.358,
+     "end": 16.428
+    },
+    {
+     "w": "number",
+     "start": 16.474,
+     "end": 16.695
+    },
+    {
+     "w": "in",
+     "start": 16.753,
+     "end": 16.823
+    },
+    {
+     "w": "base",
+     "start": 16.881,
+     "end": 17.136
+    },
+    {
+     "w": "eight:",
+     "start": 17.171,
+     "end": 17.473
+    },
+    {
+     "w": "sixty-four",
+     "start": 17.717,
+     "end": 18.227
+    },
+    {
+     "w": "becomes",
+     "start": 18.285,
+     "end": 18.599
+    },
+    {
+     "w": "one,",
+     "start": 18.669,
+     "end": 19.063
+    },
+    {
+     "w": "zero,",
+     "start": 19.238,
+     "end": 19.772
+    },
+    {
+     "w": "zero.",
+     "start": 19.946,
+     "end": 20.538
+    },
+    {
+     "w": "And",
+     "start": 20.712,
+     "end": 20.863
+    },
+    {
+     "w": "backspace",
+     "start": 20.921,
+     "end": 21.385
+    },
+    {
+     "w": "deletes",
+     "start": 21.42,
+     "end": 21.815
+    },
+    {
+     "w": "the",
+     "start": 21.861,
+     "end": 21.931
+    },
+    {
+     "w": "last",
+     "start": 21.989,
+     "end": 22.244
+    },
+    {
+     "w": "digit.",
+     "start": 22.291,
+     "end": 22.895
+    }
+   ]
+  },
+  {
+   "id": "task",
+   "file": "task.mp3",
+   "hash": "8a1fd4160874ca8c",
+   "duration": 20.233,
+   "words": [
+    {
+     "w": "Part",
+     "start": 0,
+     "end": 0.279
+    },
+    {
+     "w": "one",
+     "start": 0.36,
+     "end": 0.697
+    },
+    {
+     "w": "in",
+     "start": 1.08,
+     "end": 1.231
+    },
+    {
+     "w": "my",
+     "start": 1.289,
+     "end": 1.405
+    },
+    {
+     "w": "own",
+     "start": 1.498,
+     "end": 1.683
+    },
+    {
+     "w": "words:",
+     "start": 1.741,
+     "end": 2.334
+    },
+    {
+     "w": "my",
+     "start": 2.577,
+     "end": 2.717
+    },
+    {
+     "w": "calculator",
+     "start": 2.786,
+     "end": 3.309
+    },
+    {
+     "w": "has",
+     "start": 3.367,
+     "end": 3.495
+    },
+    {
+     "w": "only",
+     "start": 3.564,
+     "end": 3.796
+    },
+    {
+     "w": "three",
+     "start": 3.855,
+     "end": 4.133
+    },
+    {
+     "w": "keys,",
+     "start": 4.191,
+     "end": 4.714
+    },
+    {
+     "w": "the",
+     "start": 4.865,
+     "end": 4.981
+    },
+    {
+     "w": "two,",
+     "start": 5.039,
+     "end": 5.41
+    },
+    {
+     "w": "times",
+     "start": 5.561,
+     "end": 5.979
+    },
+    {
+     "w": "three,",
+     "start": 6.049,
+     "end": 6.478
+    },
+    {
+     "w": "and",
+     "start": 6.653,
+     "end": 6.85
+    },
+    {
+     "w": "backspace.",
+     "start": 6.943,
+     "end": 7.732
+    },
+    {
+     "w": "Which",
+     "start": 7.976,
+     "end": 8.208
+    },
+    {
+     "w": "numbers",
+     "start": 8.266,
+     "end": 8.499
+    },
+    {
+     "w": "can",
+     "start": 8.533,
+     "end": 8.626
+    },
+    {
+     "w": "I",
+     "start": 8.684,
+     "end": 8.707
+    },
+    {
+     "w": "reach",
+     "start": 8.777,
+     "end": 8.951
+    },
+    {
+     "w": "with",
+     "start": 8.986,
+     "end": 9.149
+    },
+    {
+     "w": "at",
+     "start": 9.195,
+     "end": 9.311
+    },
+    {
+     "w": "most",
+     "start": 9.381,
+     "end": 9.601
+    },
+    {
+     "w": "three",
+     "start": 9.683,
+     "end": 9.938
+    },
+    {
+     "w": "presses,",
+     "start": 10.008,
+     "end": 10.588
+    },
+    {
+     "w": "and",
+     "start": 10.681,
+     "end": 10.832
+    },
+    {
+     "w": "what",
+     "start": 10.89,
+     "end": 11.029
+    },
+    {
+     "w": "is",
+     "start": 11.076,
+     "end": 11.146
+    },
+    {
+     "w": "their",
+     "start": 11.18,
+     "end": 11.331
+    },
+    {
+     "w": "sum?",
+     "start": 11.389,
+     "end": 11.784
+    },
+    {
+     "w": "With",
+     "start": 11.958,
+     "end": 12.132
+    },
+    {
+     "w": "exactly",
+     "start": 12.179,
+     "end": 12.527
+    },
+    {
+     "w": "three",
+     "start": 12.597,
+     "end": 12.817
+    },
+    {
+     "w": "presses",
+     "start": 12.875,
+     "end": 13.224
+    },
+    {
+     "w": "alone",
+     "start": 13.27,
+     "end": 13.735
+    },
+    {
+     "w": "there",
+     "start": 13.851,
+     "end": 14.036
+    },
+    {
+     "w": "are",
+     "start": 14.071,
+     "end": 14.164
+    },
+    {
+     "w": "twenty-seven",
+     "start": 14.187,
+     "end": 14.803
+    },
+    {
+     "w": "key",
+     "start": 14.895,
+     "end": 15.104
+    },
+    {
+     "w": "sequences.",
+     "start": 15.186,
+     "end": 15.905
+    },
+    {
+     "w": "But",
+     "start": 16.114,
+     "end": 16.265
+    },
+    {
+     "w": "many",
+     "start": 16.323,
+     "end": 16.486
+    },
+    {
+     "w": "of",
+     "start": 16.509,
+     "end": 16.556
+    },
+    {
+     "w": "them",
+     "start": 16.59,
+     "end": 16.707
+    },
+    {
+     "w": "land",
+     "start": 16.765,
+     "end": 16.985
+    },
+    {
+     "w": "on",
+     "start": 17.043,
+     "end": 17.113
+    },
+    {
+     "w": "the",
+     "start": 17.148,
+     "end": 17.229
+    },
+    {
+     "w": "same",
+     "start": 17.264,
+     "end": 17.473
+    },
+    {
+     "w": "number.",
+     "start": 17.519,
+     "end": 17.949
+    },
+    {
+     "w": "Eight",
+     "start": 18.158,
+     "end": 18.39
+    },
+    {
+     "w": "different",
+     "start": 18.425,
+     "end": 18.68
+    },
+    {
+     "w": "numbers",
+     "start": 18.727,
+     "end": 19.029
+    },
+    {
+     "w": "remain.",
+     "start": 19.098,
+     "end": 19.783
+    }
+   ]
+  },
+  {
+   "id": "bfs",
+   "file": "bfs.mp3",
+   "hash": "8eab9c962b07187c",
+   "duration": 21.116,
+   "words": [
+    {
+     "w": "First",
+     "start": 0,
+     "end": 0.302
+    },
+    {
+     "w": "lesson:",
+     "start": 0.348,
+     "end": 0.778
+    },
+    {
+     "w": "I",
+     "start": 0.848,
+     "end": 0.917
+    },
+    {
+     "w": "count",
+     "start": 1.033,
+     "end": 1.196
+    },
+    {
+     "w": "numbers,",
+     "start": 1.254,
+     "end": 1.73
+    },
+    {
+     "w": "not",
+     "start": 1.823,
+     "end": 1.997
+    },
+    {
+     "w": "paths.",
+     "start": 2.055,
+     "end": 2.508
+    },
+    {
+     "w": "I",
+     "start": 2.786,
+     "end": 2.844
+    },
+    {
+     "w": "search",
+     "start": 2.961,
+     "end": 3.239
+    },
+    {
+     "w": "breadth-first.",
+     "start": 3.413,
+     "end": 4.249
+    },
+    {
+     "w": "Layer",
+     "start": 4.528,
+     "end": 4.795
+    },
+    {
+     "w": "zero",
+     "start": 4.853,
+     "end": 5.132
+    },
+    {
+     "w": "is",
+     "start": 5.224,
+     "end": 5.341
+    },
+    {
+     "w": "the",
+     "start": 5.387,
+     "end": 5.468
+    },
+    {
+     "w": "zero.",
+     "start": 5.538,
+     "end": 6.107
+    },
+    {
+     "w": "I",
+     "start": 6.153,
+     "end": 6.211
+    },
+    {
+     "w": "press",
+     "start": 6.304,
+     "end": 6.513
+    },
+    {
+     "w": "every",
+     "start": 6.629,
+     "end": 6.943
+    },
+    {
+     "w": "new",
+     "start": 7.001,
+     "end": 7.117
+    },
+    {
+     "w": "number",
+     "start": 7.163,
+     "end": 7.419
+    },
+    {
+     "w": "with",
+     "start": 7.477,
+     "end": 7.628
+    },
+    {
+     "w": "every",
+     "start": 7.721,
+     "end": 8.034
+    },
+    {
+     "w": "key.",
+     "start": 8.115,
+     "end": 8.51
+    },
+    {
+     "w": "If",
+     "start": 8.603,
+     "end": 8.719
+    },
+    {
+     "w": "a",
+     "start": 8.766,
+     "end": 8.789
+    },
+    {
+     "w": "result",
+     "start": 8.835,
+     "end": 9.102
+    },
+    {
+     "w": "shows",
+     "start": 9.137,
+     "end": 9.311
+    },
+    {
+     "w": "up",
+     "start": 9.346,
+     "end": 9.404
+    },
+    {
+     "w": "a",
+     "start": 9.439,
+     "end": 9.462
+    },
+    {
+     "w": "second",
+     "start": 9.509,
+     "end": 9.741
+    },
+    {
+     "w": "time,",
+     "start": 9.787,
+     "end": 10.124
+    },
+    {
+     "w": "I",
+     "start": 10.24,
+     "end": 10.298
+    },
+    {
+     "w": "cross",
+     "start": 10.414,
+     "end": 10.635
+    },
+    {
+     "w": "it",
+     "start": 10.67,
+     "end": 10.728
+    },
+    {
+     "w": "out,",
+     "start": 10.774,
+     "end": 11.076
+    },
+    {
+     "w": "because",
+     "start": 11.169,
+     "end": 11.424
+    },
+    {
+     "w": "the",
+     "start": 11.447,
+     "end": 11.517
+    },
+    {
+     "w": "keys",
+     "start": 11.552,
+     "end": 11.773
+    },
+    {
+     "w": "do",
+     "start": 11.981,
+     "end": 12.074
+    },
+    {
+     "w": "not",
+     "start": 12.144,
+     "end": 12.249
+    },
+    {
+     "w": "care",
+     "start": 12.295,
+     "end": 12.492
+    },
+    {
+     "w": "how",
+     "start": 12.562,
+     "end": 12.783
+    },
+    {
+     "w": "I",
+     "start": 12.864,
+     "end": 12.887
+    },
+    {
+     "w": "got",
+     "start": 13.003,
+     "end": 13.189
+    },
+    {
+     "w": "to",
+     "start": 13.224,
+     "end": 13.293
+    },
+    {
+     "w": "a",
+     "start": 13.375,
+     "end": 13.398
+    },
+    {
+     "w": "number.",
+     "start": 13.456,
+     "end": 13.839
+    },
+    {
+     "w": "Times",
+     "start": 13.99,
+     "end": 14.315
+    },
+    {
+     "w": "three",
+     "start": 14.362,
+     "end": 14.536
+    },
+    {
+     "w": "on",
+     "start": 14.571,
+     "end": 14.64
+    },
+    {
+     "w": "zero",
+     "start": 14.675,
+     "end": 14.919
+    },
+    {
+     "w": "stays",
+     "start": 14.966,
+     "end": 15.186
+    },
+    {
+     "w": "zero,",
+     "start": 15.244,
+     "end": 15.709
+    },
+    {
+     "w": "backspace",
+     "start": 15.86,
+     "end": 16.37
+    },
+    {
+     "w": "on",
+     "start": 16.405,
+     "end": 16.475
+    },
+    {
+     "w": "two",
+     "start": 16.521,
+     "end": 16.672
+    },
+    {
+     "w": "does",
+     "start": 16.742,
+     "end": 16.974
+    },
+    {
+     "w": "too.",
+     "start": 17.044,
+     "end": 17.346
+    },
+    {
+     "w": "After",
+     "start": 17.555,
+     "end": 17.81
+    },
+    {
+     "w": "three",
+     "start": 17.856,
+     "end": 18.054
+    },
+    {
+     "w": "layers",
+     "start": 18.089,
+     "end": 18.414
+    },
+    {
+     "w": "I",
+     "start": 18.483,
+     "end": 18.541
+    },
+    {
+     "w": "add",
+     "start": 18.658,
+     "end": 18.82
+    },
+    {
+     "w": "up:",
+     "start": 18.867,
+     "end": 19.087
+    },
+    {
+     "w": "three",
+     "start": 19.203,
+     "end": 19.435
+    },
+    {
+     "w": "hundred",
+     "start": 19.47,
+     "end": 19.726
+    },
+    {
+     "w": "ninety-eight.",
+     "start": 19.784,
+     "end": 20.666
+    }
+   ]
+  },
+  {
+   "id": "traps",
+   "file": "traps.mp3",
+   "hash": "b6d9673b388a68f6",
+   "duration": 24.413,
+   "words": [
+    {
+     "w": "Second",
+     "start": 0,
+     "end": 0.313
+    },
+    {
+     "w": "lesson:",
+     "start": 0.36,
+     "end": 0.801
+    },
+    {
+     "w": "zero",
+     "start": 1.126,
+     "end": 1.521
+    },
+    {
+     "w": "is",
+     "start": 1.602,
+     "end": 1.707
+    },
+    {
+     "w": "full",
+     "start": 1.776,
+     "end": 1.962
+    },
+    {
+     "w": "of",
+     "start": 2.043,
+     "end": 2.125
+    },
+    {
+     "w": "traps.",
+     "start": 2.194,
+     "end": 2.705
+    },
+    {
+     "w": "A",
+     "start": 2.833,
+     "end": 2.914
+    },
+    {
+     "w": "digit",
+     "start": 2.995,
+     "end": 3.251
+    },
+    {
+     "w": "on",
+     "start": 3.309,
+     "end": 3.367
+    },
+    {
+     "w": "zero",
+     "start": 3.425,
+     "end": 3.704
+    },
+    {
+     "w": "replaces",
+     "start": 3.75,
+     "end": 4.203
+    },
+    {
+     "w": "it",
+     "start": 4.272,
+     "end": 4.354
+    },
+    {
+     "w": "instead",
+     "start": 4.528,
+     "end": 4.841
+    },
+    {
+     "w": "of",
+     "start": 4.876,
+     "end": 4.923
+    },
+    {
+     "w": "being",
+     "start": 4.981,
+     "end": 5.155
+    },
+    {
+     "w": "appended.",
+     "start": 5.213,
+     "end": 5.84
+    },
+    {
+     "w": "Backspace",
+     "start": 5.956,
+     "end": 6.49
+    },
+    {
+     "w": "on",
+     "start": 6.525,
+     "end": 6.606
+    },
+    {
+     "w": "a",
+     "start": 6.653,
+     "end": 6.676
+    },
+    {
+     "w": "single",
+     "start": 6.722,
+     "end": 7.001
+    },
+    {
+     "w": "digit",
+     "start": 7.036,
+     "end": 7.361
+    },
+    {
+     "w": "gives",
+     "start": 7.605,
+     "end": 7.837
+    },
+    {
+     "w": "zero,",
+     "start": 7.953,
+     "end": 8.487
+    },
+    {
+     "w": "not",
+     "start": 8.696,
+     "end": 8.928
+    },
+    {
+     "w": "an",
+     "start": 8.998,
+     "end": 9.091
+    },
+    {
+     "w": "empty",
+     "start": 9.172,
+     "end": 9.462
+    },
+    {
+     "w": "display.",
+     "start": 9.509,
+     "end": 10.066
+    },
+    {
+     "w": "If",
+     "start": 10.217,
+     "end": 10.333
+    },
+    {
+     "w": "I",
+     "start": 10.379,
+     "end": 10.403
+    },
+    {
+     "w": "swap",
+     "start": 10.461,
+     "end": 10.646
+    },
+    {
+     "w": "the",
+     "start": 10.704,
+     "end": 10.774
+    },
+    {
+     "w": "one",
+     "start": 10.832,
+     "end": 10.96
+    },
+    {
+     "w": "in",
+     "start": 10.983,
+     "end": 11.029
+    },
+    {
+     "w": "ten",
+     "start": 11.099,
+     "end": 11.296
+    },
+    {
+     "w": "for",
+     "start": 11.366,
+     "end": 11.482
+    },
+    {
+     "w": "a",
+     "start": 11.517,
+     "end": 11.54
+    },
+    {
+     "w": "zero,",
+     "start": 11.61,
+     "end": 12.098
+    },
+    {
+     "w": "the",
+     "start": 12.249,
+     "end": 12.33
+    },
+    {
+     "w": "display",
+     "start": 12.376,
+     "end": 12.713
+    },
+    {
+     "w": "reads",
+     "start": 12.794,
+     "end": 13.073
+    },
+    {
+     "w": "zero",
+     "start": 13.247,
+     "end": 13.665
+    },
+    {
+     "w": "zero,",
+     "start": 13.746,
+     "end": 14.245
+    },
+    {
+     "w": "and",
+     "start": 14.338,
+     "end": 14.478
+    },
+    {
+     "w": "that",
+     "start": 14.524,
+     "end": 14.675
+    },
+    {
+     "w": "is",
+     "start": 14.745,
+     "end": 14.907
+    },
+    {
+     "w": "simply",
+     "start": 14.954,
+     "end": 15.36
+    },
+    {
+     "w": "zero.",
+     "start": 15.534,
+     "end": 16.15
+    },
+    {
+     "w": "The",
+     "start": 16.359,
+     "end": 16.486
+    },
+    {
+     "w": "octal",
+     "start": 16.556,
+     "end": 16.904
+    },
+    {
+     "w": "key",
+     "start": 16.974,
+     "end": 17.148
+    },
+    {
+     "w": "yields",
+     "start": 17.322,
+     "end": 17.613
+    },
+    {
+     "w": "digits",
+     "start": 17.659,
+     "end": 17.984
+    },
+    {
+     "w": "that",
+     "start": 18.019,
+     "end": 18.147
+    },
+    {
+     "w": "I",
+     "start": 18.181,
+     "end": 18.216
+    },
+    {
+     "w": "then",
+     "start": 18.286,
+     "end": 18.472
+    },
+    {
+     "w": "read",
+     "start": 18.541,
+     "end": 18.715
+    },
+    {
+     "w": "as",
+     "start": 18.762,
+     "end": 18.832
+    },
+    {
+     "w": "a",
+     "start": 18.878,
+     "end": 18.901
+    },
+    {
+     "w": "decimal",
+     "start": 18.971,
+     "end": 19.308
+    },
+    {
+     "w": "number",
+     "start": 19.354,
+     "end": 19.609
+    },
+    {
+     "w": "again.",
+     "start": 19.656,
+     "end": 20.039
+    },
+    {
+     "w": "And",
+     "start": 20.074,
+     "end": 20.202
+    },
+    {
+     "w": "because",
+     "start": 20.248,
+     "end": 20.469
+    },
+    {
+     "w": "appending",
+     "start": 20.492,
+     "end": 20.863
+    },
+    {
+     "w": "makes",
+     "start": 20.921,
+     "end": 21.096
+    },
+    {
+     "w": "numbers",
+     "start": 21.142,
+     "end": 21.409
+    },
+    {
+     "w": "explode,",
+     "start": 21.455,
+     "end": 22.001
+    },
+    {
+     "w": "I",
+     "start": 22.175,
+     "end": 22.257
+    },
+    {
+     "w": "use",
+     "start": 22.373,
+     "end": 22.558
+    },
+    {
+     "w": "BigInt",
+     "start": 22.605,
+     "end": 23.034
+    },
+    {
+     "w": "right",
+     "start": 23.15,
+     "end": 23.359
+    },
+    {
+     "w": "away.",
+     "start": 23.383,
+     "end": 23.963
+    }
+   ]
+  },
+  {
+   "id": "part2",
+   "file": "part2.mp3",
+   "hash": "44ee16df4bdddd46",
+   "duration": 19.862,
+   "words": [
+    {
+     "w": "Part",
+     "start": 0,
+     "end": 0.29
+    },
+    {
+     "w": "two:",
+     "start": 0.325,
+     "end": 0.685
+    },
+    {
+     "w": "now",
+     "start": 0.859,
+     "end": 1.01
+    },
+    {
+     "w": "I",
+     "start": 1.068,
+     "end": 1.091
+    },
+    {
+     "w": "may",
+     "start": 1.149,
+     "end": 1.254
+    },
+    {
+     "w": "press",
+     "start": 1.289,
+     "end": 1.509
+    },
+    {
+     "w": "as",
+     "start": 1.544,
+     "end": 1.649
+    },
+    {
+     "w": "often",
+     "start": 1.718,
+     "end": 1.962
+    },
+    {
+     "w": "as",
+     "start": 2.009,
+     "end": 2.078
+    },
+    {
+     "w": "I",
+     "start": 2.136,
+     "end": 2.159
+    },
+    {
+     "w": "like.",
+     "start": 2.241,
+     "end": 2.601
+    },
+    {
+     "w": "In",
+     "start": 2.752,
+     "end": 2.879
+    },
+    {
+     "w": "return",
+     "start": 2.937,
+     "end": 3.216
+    },
+    {
+     "w": "the",
+     "start": 3.262,
+     "end": 3.332
+    },
+    {
+     "w": "display",
+     "start": 3.367,
+     "end": 3.68
+    },
+    {
+     "w": "has",
+     "start": 3.727,
+     "end": 3.82
+    },
+    {
+     "w": "only",
+     "start": 3.878,
+     "end": 4.04
+    },
+    {
+     "w": "four",
+     "start": 4.122,
+     "end": 4.354
+    },
+    {
+     "w": "digits.",
+     "start": 4.412,
+     "end": 4.934
+    },
+    {
+     "w": "If",
+     "start": 5.108,
+     "end": 5.236
+    },
+    {
+     "w": "a",
+     "start": 5.283,
+     "end": 5.306
+    },
+    {
+     "w": "key",
+     "start": 5.352,
+     "end": 5.468
+    },
+    {
+     "w": "would",
+     "start": 5.503,
+     "end": 5.631
+    },
+    {
+     "w": "make",
+     "start": 5.666,
+     "end": 5.793
+    },
+    {
+     "w": "the",
+     "start": 5.817,
+     "end": 5.886
+    },
+    {
+     "w": "number",
+     "start": 5.921,
+     "end": 6.177
+    },
+    {
+     "w": "too",
+     "start": 6.258,
+     "end": 6.49
+    },
+    {
+     "w": "long,",
+     "start": 6.571,
+     "end": 7.012
+    },
+    {
+     "w": "nothing",
+     "start": 7.221,
+     "end": 7.512
+    },
+    {
+     "w": "happens.",
+     "start": 7.581,
+     "end": 8.127
+    },
+    {
+     "w": "For",
+     "start": 8.371,
+     "end": 8.499
+    },
+    {
+     "w": "the",
+     "start": 8.533,
+     "end": 8.603
+    },
+    {
+     "w": "film",
+     "start": 8.638,
+     "end": 8.847
+    },
+    {
+     "w": "I",
+     "start": 8.963,
+     "end": 9.056
+    },
+    {
+     "w": "use",
+     "start": 9.149,
+     "end": 9.276
+    },
+    {
+     "w": "a",
+     "start": 9.3,
+     "end": 9.323
+    },
+    {
+     "w": "display",
+     "start": 9.369,
+     "end": 9.648
+    },
+    {
+     "w": "with",
+     "start": 9.694,
+     "end": 9.822
+    },
+    {
+     "w": "two",
+     "start": 9.857,
+     "end": 10.031
+    },
+    {
+     "w": "digits.",
+     "start": 10.089,
+     "end": 10.577
+    },
+    {
+     "w": "Times",
+     "start": 10.786,
+     "end": 11.099
+    },
+    {
+     "w": "three",
+     "start": 11.146,
+     "end": 11.378
+    },
+    {
+     "w": "turns",
+     "start": 11.424,
+     "end": 11.656
+    },
+    {
+     "w": "thirty-three",
+     "start": 11.691,
+     "end": 12.156
+    },
+    {
+     "w": "into",
+     "start": 12.214,
+     "end": 12.388
+    },
+    {
+     "w": "ninety-nine.",
+     "start": 12.446,
+     "end": 13.155
+    },
+    {
+     "w": "If",
+     "start": 13.329,
+     "end": 13.445
+    },
+    {
+     "w": "I",
+     "start": 13.491,
+     "end": 13.514
+    },
+    {
+     "w": "then",
+     "start": 13.561,
+     "end": 13.689
+    },
+    {
+     "w": "press",
+     "start": 13.747,
+     "end": 13.956
+    },
+    {
+     "w": "the",
+     "start": 13.99,
+     "end": 14.06
+    },
+    {
+     "w": "two,",
+     "start": 14.095,
+     "end": 14.478
+    },
+    {
+     "w": "it",
+     "start": 14.652,
+     "end": 14.78
+    },
+    {
+     "w": "stays",
+     "start": 14.826,
+     "end": 15.07
+    },
+    {
+     "w": "at",
+     "start": 15.105,
+     "end": 15.163
+    },
+    {
+     "w": "ninety-nine.",
+     "start": 15.209,
+     "end": 15.825
+    },
+    {
+     "w": "Careful:",
+     "start": 16.15,
+     "end": 16.614
+    },
+    {
+     "w": "the",
+     "start": 16.696,
+     "end": 16.8
+    },
+    {
+     "w": "key",
+     "start": 16.846,
+     "end": 16.963
+    },
+    {
+     "w": "does",
+     "start": 17.009,
+     "end": 17.125
+    },
+    {
+     "w": "not",
+     "start": 17.16,
+     "end": 17.264
+    },
+    {
+     "w": "cut",
+     "start": 17.311,
+     "end": 17.485
+    },
+    {
+     "w": "anything",
+     "start": 17.543,
+     "end": 17.845
+    },
+    {
+     "w": "off.",
+     "start": 17.903,
+     "end": 18.205
+    },
+    {
+     "w": "It",
+     "start": 18.379,
+     "end": 18.507
+    },
+    {
+     "w": "does",
+     "start": 18.553,
+     "end": 18.704
+    },
+    {
+     "w": "nothing.",
+     "start": 18.762,
+     "end": 19.412
+    }
+   ]
+  },
+  {
+   "id": "grid",
+   "file": "grid.mp3",
+   "hash": "72e4c4fd7ec6cded",
+   "duration": 21.209,
+   "words": [
+    {
+     "w": "Any",
+     "start": 0,
+     "end": 0.209
+    },
+    {
+     "w": "number",
+     "start": 0.255,
+     "end": 0.476
+    },
+    {
+     "w": "of",
+     "start": 0.522,
+     "end": 0.569
+    },
+    {
+     "w": "presses",
+     "start": 0.627,
+     "end": 0.952
+    },
+    {
+     "w": "sounds",
+     "start": 0.998,
+     "end": 1.254
+    },
+    {
+     "w": "infinite,",
+     "start": 1.324,
+     "end": 1.892
+    },
+    {
+     "w": "but",
+     "start": 2.043,
+     "end": 2.206
+    },
+    {
+     "w": "it",
+     "start": 2.241,
+     "end": 2.31
+    },
+    {
+     "w": "is",
+     "start": 2.357,
+     "end": 2.438
+    },
+    {
+     "w": "not.",
+     "start": 2.531,
+     "end": 2.949
+    },
+    {
+     "w": "With",
+     "start": 3.193,
+     "end": 3.39
+    },
+    {
+     "w": "two",
+     "start": 3.437,
+     "end": 3.611
+    },
+    {
+     "w": "digits",
+     "start": 3.68,
+     "end": 4.052
+    },
+    {
+     "w": "there",
+     "start": 4.226,
+     "end": 4.4
+    },
+    {
+     "w": "are",
+     "start": 4.435,
+     "end": 4.528
+    },
+    {
+     "w": "only",
+     "start": 4.563,
+     "end": 4.737
+    },
+    {
+     "w": "a",
+     "start": 4.795,
+     "end": 4.83
+    },
+    {
+     "w": "hundred",
+     "start": 4.946,
+     "end": 5.283
+    },
+    {
+     "w": "possible",
+     "start": 5.341,
+     "end": 5.747
+    },
+    {
+     "w": "numbers.",
+     "start": 5.793,
+     "end": 6.293
+    },
+    {
+     "w": "My",
+     "start": 6.618,
+     "end": 6.757
+    },
+    {
+     "w": "breadth-first",
+     "start": 6.873,
+     "end": 7.454
+    },
+    {
+     "w": "search",
+     "start": 7.488,
+     "end": 7.755
+    },
+    {
+     "w": "colours",
+     "start": 8.034,
+     "end": 8.371
+    },
+    {
+     "w": "them",
+     "start": 8.406,
+     "end": 8.533
+    },
+    {
+     "w": "layer",
+     "start": 8.649,
+     "end": 8.975
+    },
+    {
+     "w": "by",
+     "start": 9.044,
+     "end": 9.16
+    },
+    {
+     "w": "layer.",
+     "start": 9.253,
+     "end": 9.671
+    },
+    {
+     "w": "At",
+     "start": 9.845,
+     "end": 10.008
+    },
+    {
+     "w": "some",
+     "start": 10.054,
+     "end": 10.217
+    },
+    {
+     "w": "point",
+     "start": 10.252,
+     "end": 10.461
+    },
+    {
+     "w": "a",
+     "start": 10.519,
+     "end": 10.565
+    },
+    {
+     "w": "layer",
+     "start": 10.623,
+     "end": 10.89
+    },
+    {
+     "w": "brings",
+     "start": 10.96,
+     "end": 11.192
+    },
+    {
+     "w": "nothing",
+     "start": 11.308,
+     "end": 11.633
+    },
+    {
+     "w": "new,",
+     "start": 11.703,
+     "end": 12.005
+    },
+    {
+     "w": "and",
+     "start": 12.179,
+     "end": 12.341
+    },
+    {
+     "w": "then",
+     "start": 12.411,
+     "end": 12.55
+    },
+    {
+     "w": "I",
+     "start": 12.608,
+     "end": 12.632
+    },
+    {
+     "w": "am",
+     "start": 12.713,
+     "end": 12.817
+    },
+    {
+     "w": "done.",
+     "start": 12.91,
+     "end": 13.305
+    },
+    {
+     "w": "With",
+     "start": 13.48,
+     "end": 13.654
+    },
+    {
+     "w": "the",
+     "start": 13.677,
+     "end": 13.747
+    },
+    {
+     "w": "two,",
+     "start": 13.793,
+     "end": 14.165
+    },
+    {
+     "w": "times",
+     "start": 14.246,
+     "end": 14.606
+    },
+    {
+     "w": "three",
+     "start": 14.664,
+     "end": 14.931
+    },
+    {
+     "w": "and",
+     "start": 14.977,
+     "end": 15.082
+    },
+    {
+     "w": "backspace",
+     "start": 15.151,
+     "end": 15.825
+    },
+    {
+     "w": "I",
+     "start": 15.976,
+     "end": 16.045
+    },
+    {
+     "w": "reach",
+     "start": 16.161,
+     "end": 16.37
+    },
+    {
+     "w": "thirty-one",
+     "start": 16.44,
+     "end": 16.928
+    },
+    {
+     "w": "of",
+     "start": 16.974,
+     "end": 17.044
+    },
+    {
+     "w": "the",
+     "start": 17.09,
+     "end": 17.16
+    },
+    {
+     "w": "hundred",
+     "start": 17.218,
+     "end": 17.508
+    },
+    {
+     "w": "numbers.",
+     "start": 17.566,
+     "end": 18.054
+    },
+    {
+     "w": "Their",
+     "start": 18.333,
+     "end": 18.542
+    },
+    {
+     "w": "sum",
+     "start": 18.6,
+     "end": 18.82
+    },
+    {
+     "w": "is",
+     "start": 18.913,
+     "end": 19.087
+    },
+    {
+     "w": "one",
+     "start": 19.18,
+     "end": 19.436
+    },
+    {
+     "w": "thousand",
+     "start": 19.47,
+     "end": 19.807
+    },
+    {
+     "w": "fifty-nine.",
+     "start": 19.865,
+     "end": 20.759
+    }
+   ]
+  },
+  {
+   "id": "fixpoint",
+   "file": "fixpoint.mp3",
+   "hash": "eb123babfe63b777",
+   "duration": 23.717,
+   "words": [
+    {
+     "w": "Third",
+     "start": 0,
+     "end": 0.267
+    },
+    {
+     "w": "lesson:",
+     "start": 0.337,
+     "end": 0.72
+    },
+    {
+     "w": "the",
+     "start": 0.789,
+     "end": 0.882
+    },
+    {
+     "w": "limit",
+     "start": 0.929,
+     "end": 1.149
+    },
+    {
+     "w": "turns",
+     "start": 1.173,
+     "end": 1.382
+    },
+    {
+     "w": "an",
+     "start": 1.416,
+     "end": 1.474
+    },
+    {
+     "w": "endless",
+     "start": 1.556,
+     "end": 1.904
+    },
+    {
+     "w": "question",
+     "start": 1.939,
+     "end": 2.264
+    },
+    {
+     "w": "into",
+     "start": 2.322,
+     "end": 2.473
+    },
+    {
+     "w": "a",
+     "start": 2.531,
+     "end": 2.554
+    },
+    {
+     "w": "finite",
+     "start": 2.601,
+     "end": 3.019
+    },
+    {
+     "w": "one.",
+     "start": 3.077,
+     "end": 3.367
+    },
+    {
+     "w": "With",
+     "start": 3.518,
+     "end": 3.704
+    },
+    {
+     "w": "four",
+     "start": 3.762,
+     "end": 3.959
+    },
+    {
+     "w": "digits",
+     "start": 4.017,
+     "end": 4.342
+    },
+    {
+     "w": "there",
+     "start": 4.458,
+     "end": 4.621
+    },
+    {
+     "w": "are",
+     "start": 4.644,
+     "end": 4.725
+    },
+    {
+     "w": "ten",
+     "start": 4.748,
+     "end": 4.876
+    },
+    {
+     "w": "thousand",
+     "start": 4.946,
+     "end": 5.306
+    },
+    {
+     "w": "numbers.",
+     "start": 5.364,
+     "end": 5.84
+    },
+    {
+     "w": "I",
+     "start": 6.049,
+     "end": 6.095
+    },
+    {
+     "w": "check",
+     "start": 6.177,
+     "end": 6.351
+    },
+    {
+     "w": "each",
+     "start": 6.409,
+     "end": 6.548
+    },
+    {
+     "w": "of",
+     "start": 6.583,
+     "end": 6.629
+    },
+    {
+     "w": "them",
+     "start": 6.664,
+     "end": 6.78
+    },
+    {
+     "w": "at",
+     "start": 6.838,
+     "end": 6.92
+    },
+    {
+     "w": "most",
+     "start": 7.001,
+     "end": 7.314
+    },
+    {
+     "w": "once",
+     "start": 7.593,
+     "end": 7.872
+    },
+    {
+     "w": "with",
+     "start": 7.93,
+     "end": 8.115
+    },
+    {
+     "w": "every",
+     "start": 8.185,
+     "end": 8.394
+    },
+    {
+     "w": "key.",
+     "start": 8.464,
+     "end": 8.858
+    },
+    {
+     "w": "With",
+     "start": 9.009,
+     "end": 9.195
+    },
+    {
+     "w": "ten",
+     "start": 9.23,
+     "end": 9.392
+    },
+    {
+     "w": "keys",
+     "start": 9.474,
+     "end": 9.671
+    },
+    {
+     "w": "that",
+     "start": 9.706,
+     "end": 9.81
+    },
+    {
+     "w": "is",
+     "start": 9.857,
+     "end": 9.927
+    },
+    {
+     "w": "a",
+     "start": 9.961,
+     "end": 9.996
+    },
+    {
+     "w": "hundred",
+     "start": 10.054,
+     "end": 10.321
+    },
+    {
+     "w": "thousand",
+     "start": 10.356,
+     "end": 10.681
+    },
+    {
+     "w": "steps,",
+     "start": 10.716,
+     "end": 11.18
+    },
+    {
+     "w": "the",
+     "start": 11.296,
+     "end": 11.413
+    },
+    {
+     "w": "blink",
+     "start": 11.494,
+     "end": 11.749
+    },
+    {
+     "w": "of",
+     "start": 11.819,
+     "end": 11.889
+    },
+    {
+     "w": "an",
+     "start": 11.935,
+     "end": 11.993
+    },
+    {
+     "w": "eye.",
+     "start": 12.063,
+     "end": 12.446
+    },
+    {
+     "w": "My",
+     "start": 12.69,
+     "end": 12.818
+    },
+    {
+     "w": "code",
+     "start": 12.876,
+     "end": 13.073
+    },
+    {
+     "w": "from",
+     "start": 13.096,
+     "end": 13.201
+    },
+    {
+     "w": "part",
+     "start": 13.259,
+     "end": 13.422
+    },
+    {
+     "w": "one",
+     "start": 13.491,
+     "end": 13.654
+    },
+    {
+     "w": "barely",
+     "start": 13.7,
+     "end": 13.99
+    },
+    {
+     "w": "changed:",
+     "start": 14.048,
+     "end": 14.524
+    },
+    {
+     "w": "no",
+     "start": 14.699,
+     "end": 14.826
+    },
+    {
+     "w": "more",
+     "start": 14.884,
+     "end": 15.024
+    },
+    {
+     "w": "limit",
+     "start": 15.07,
+     "end": 15.279
+    },
+    {
+     "w": "on",
+     "start": 15.326,
+     "end": 15.384
+    },
+    {
+     "w": "presses,",
+     "start": 15.453,
+     "end": 15.976
+    },
+    {
+     "w": "and",
+     "start": 16.045,
+     "end": 16.185
+    },
+    {
+     "w": "I",
+     "start": 16.254,
+     "end": 16.278
+    },
+    {
+     "w": "discard",
+     "start": 16.347,
+     "end": 16.719
+    },
+    {
+     "w": "every",
+     "start": 16.788,
+     "end": 16.997
+    },
+    {
+     "w": "result",
+     "start": 17.055,
+     "end": 17.404
+    },
+    {
+     "w": "above",
+     "start": 17.462,
+     "end": 17.764
+    },
+    {
+     "w": "nine",
+     "start": 17.833,
+     "end": 18.112
+    },
+    {
+     "w": "thousand",
+     "start": 18.158,
+     "end": 18.507
+    },
+    {
+     "w": "nine",
+     "start": 18.6,
+     "end": 18.832
+    },
+    {
+     "w": "hundred",
+     "start": 18.878,
+     "end": 19.203
+    },
+    {
+     "w": "ninety-nine.",
+     "start": 19.273,
+     "end": 19.958
+    },
+    {
+     "w": "My",
+     "start": 20.167,
+     "end": 20.295
+    },
+    {
+     "w": "three",
+     "start": 20.353,
+     "end": 20.562
+    },
+    {
+     "w": "keys",
+     "start": 20.608,
+     "end": 20.84
+    },
+    {
+     "w": "reach",
+     "start": 20.991,
+     "end": 21.189
+    },
+    {
+     "w": "three",
+     "start": 21.235,
+     "end": 21.421
+    },
+    {
+     "w": "thousand",
+     "start": 21.456,
+     "end": 21.757
+    },
+    {
+     "w": "sixty-three",
+     "start": 21.827,
+     "end": 22.326
+    },
+    {
+     "w": "numbers",
+     "start": 22.361,
+     "end": 22.628
+    },
+    {
+     "w": "this",
+     "start": 22.675,
+     "end": 22.814
+    },
+    {
+     "w": "way.",
+     "start": 22.872,
+     "end": 23.267
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "file": "outro.mp3",
+   "hash": "a8cefb21ee10818c",
+   "duration": 8.763,
+   "words": [
+    {
+     "w": "Two",
+     "start": 0,
+     "end": 0.209
+    },
+    {
+     "w": "stars",
+     "start": 0.267,
+     "end": 0.522
+    },
+    {
+     "w": "for",
+     "start": 0.569,
+     "end": 0.673
+    },
+    {
+     "w": "day",
+     "start": 0.72,
+     "end": 0.859
+    },
+    {
+     "w": "five.",
+     "start": 0.929,
+     "end": 1.382
+    },
+    {
+     "w": "The",
+     "start": 1.428,
+     "end": 1.521
+    },
+    {
+     "w": "lesson",
+     "start": 1.591,
+     "end": 1.823
+    },
+    {
+     "w": "of",
+     "start": 1.869,
+     "end": 1.916
+    },
+    {
+     "w": "the",
+     "start": 1.95,
+     "end": 2.02
+    },
+    {
+     "w": "day:",
+     "start": 2.055,
+     "end": 2.45
+    },
+    {
+     "w": "count",
+     "start": 2.531,
+     "end": 2.763
+    },
+    {
+     "w": "states,",
+     "start": 2.798,
+     "end": 3.181
+    },
+    {
+     "w": "not",
+     "start": 3.332,
+     "end": 3.541
+    },
+    {
+     "w": "paths.",
+     "start": 3.622,
+     "end": 4.11
+    },
+    {
+     "w": "And",
+     "start": 4.226,
+     "end": 4.377
+    },
+    {
+     "w": "a",
+     "start": 4.435,
+     "end": 4.458
+    },
+    {
+     "w": "limit",
+     "start": 4.516,
+     "end": 4.737
+    },
+    {
+     "w": "in",
+     "start": 4.783,
+     "end": 4.841
+    },
+    {
+     "w": "a",
+     "start": 4.888,
+     "end": 4.923
+    },
+    {
+     "w": "puzzle",
+     "start": 4.969,
+     "end": 5.271
+    },
+    {
+     "w": "is",
+     "start": 5.329,
+     "end": 5.433
+    },
+    {
+     "w": "often",
+     "start": 5.526,
+     "end": 5.851
+    },
+    {
+     "w": "the",
+     "start": 5.898,
+     "end": 5.968
+    },
+    {
+     "w": "key",
+     "start": 6.026,
+     "end": 6.246
+    },
+    {
+     "w": "to",
+     "start": 6.304,
+     "end": 6.374
+    },
+    {
+     "w": "the",
+     "start": 6.432,
+     "end": 6.502
+    },
+    {
+     "w": "solution.",
+     "start": 6.536,
+     "end": 7.105
+    },
+    {
+     "w": "See",
+     "start": 7.314,
+     "end": 7.488
+    },
+    {
+     "w": "you",
+     "start": 7.523,
+     "end": 7.593
+    },
+    {
+     "w": "tomorrow!",
+     "start": 7.651,
+     "end": 8.313
+    }
+   ]
+  }
+ ]
+}
