@@ -40,7 +40,9 @@ Claude löst jeden Tag das AoC-Rätsel und produziert einen Erklärfilm
      nichts überlappt oder ragt aus dem Bild.
    - `git grep` auf Rätseltitel und Zahlen aus dem Original-Beispiel: kein Treffer.
 7. PR nach `main` öffnen (REST: `gh api repos/rdmueller/adventofcode2026/pulls ...`), die Copilot-Review
-   abwarten, berechtigte Hinweise umsetzen. Dann **selbst mergen** (Ralf hat das so gewollt):
+   abwarten, berechtigte Hinweise umsetzen. Startet die Review 20 Minuten nach dem Öffnen des PRs nicht
+   (kein Reviewer eingetragen, keine Review vorhanden), ohne sie weitermachen und das in der Meldung an Ralf
+   erwähnen (Ralf hat das so entschieden). Dann **selbst mergen** (Ralf hat das so gewollt):
    `gh api -X PUT repos/rdmueller/adventofcode2026/pulls/<n>/merge -f merge_method=merge`.
    Den gemergten Branch nicht selbst löschen: Der Proxy blockiert das (HTTP 403).
    GitHub löscht ihn automatisch („Automatically delete head branches“ in den Repo-Einstellungen).
