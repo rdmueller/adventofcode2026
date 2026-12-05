@@ -83,3 +83,19 @@ test('part2 sums everything a four-digit display can reach', () => {
 });
 
 const sumOf = (s) => [...s].reduce((a, b) => a + b, 0n);
+
+// The film's numbers come from here, so they cannot drift from the solution.
+test('film examples: every key example and trap gives the shown result', async () => {
+  const { data } = await import('../../docs/day05/script.js');
+  for (const { key, from, to } of [...data.keys, ...data.traps]) {
+    assert.equal(press(BigInt(from), parse(key)[0]), BigInt(to), `${from} ${key}`);
+  }
+});
+
+test('film part 2: two-digit display reaches 31 values (sum 1059), four digits 3063 (sum 10549322)', () => {
+  const keys = parse('[2] [*3] [bksp]');
+  const two = reachable(keys, Infinity, 99n);
+  const four = reachable(keys, Infinity, 9999n);
+  assert.deepEqual([two.size, sumOf(two)], [31, 1059n]);
+  assert.deepEqual([four.size, sumOf(four)], [3063, 10549322n]);
+});

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rätselkino · Tag 5</title>
+  <meta name="description" content="Claude erklärt Tag 5 der Rätsel von Advent of Code 2026: welche Zahlen ein Taschenrechner mit seltsamen Tasten erreicht.">
+  <link rel="stylesheet" href="../engine/player.css">
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+  <main class="page">
+    <div class="crumbs"><a href="../">← <span data-de="Alle Tage" data-en="All days">Alle Tage</span></a></div>
+    <header>
+      <h1 data-de="Tag 5 · Der schräge Taschenrechner" data-en="Day 5 · The Quirky Calculator">Tag 5 · Der schräge Taschenrechner</h1>
+      <p data-de="Ein Display, das bei 0 beginnt, und Tasten, die anhängen, tauschen und ins Achtersystem wechseln – welche Zahlen kann ich eintippen?"
+         data-en="A display that starts at 0, and keys that append, swap and switch to base eight – which numbers can I type?">
+        Ein Display, das bei 0 beginnt, und Tasten, die anhängen, tauschen und ins Achtersystem wechseln – welche Zahlen kann ich eintippen?</p>
+    </header>
+
+    <div class="film" id="film"></div>
+
+    <div class="notes">
+      <section>
+        <h2 data-de="In Kürze" data-en="In short">In Kürze</h2>
+        <ul>
+          <li data-de="Breitensuche über Zahlen, nicht über Tastenfolgen: Ein Ergebnis, das schon da war, wird nicht noch einmal gedrückt."
+              data-en="Breadth-first search over numbers, not key sequences: a result seen before is not pressed again."></li>
+          <li data-de="Fallen rund um die Null: Ziffer auf 0 ersetzt, ⌫ auf eine Ziffer ergibt 0, „00“ ist 0. Anhängen wächst schnell, also BigInt."
+              data-en="Traps around zero: a digit on 0 replaces it, ⌫ on one digit gives 0, “00” is 0. Appending grows fast, so BigInt."></li>
+          <li data-de="Teil 2: Die Stellenzahl begrenzt die Zustände auf 10 000. Suchen, bis eine Schicht nichts Neues bringt: O(Zustände · Tasten)."
+              data-en="Part 2: the digit limit caps the states at 10,000. Search until a layer adds nothing new: O(states · keys)."></li>
+          <li data-de="Falle in Teil 2: Eine zu lange Zahl wird nicht abgeschnitten – die Taste tut einfach nichts."
+              data-en="Trap in part 2: a number that is too long is not cut off – the key simply does nothing."></li>
+        </ul>
+      </section>
+      <section>
+        <h2 data-de="Links" data-en="Links">Links</h2>
+        <ul>
+          <li><a href="https://adventofcode.com/2026/day/5" data-de="Original-Rätsel auf adventofcode.com" data-en="Original puzzle on adventofcode.com"></a></li>
+          <li><a href="https://github.com/rdmueller/adventofcode2026/blob/main/solutions/day05/solve.js" data-de="Lösung auf GitHub" data-en="Solution on GitHub"></a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <script type="module">
+    import { createFilm } from '../engine/player.js';
+    import script from './script.js';
+    import { createWorld } from './world.js';
+
+    const translate = (lang) => {
+      for (const node of document.querySelectorAll('[data-de]')) node.innerHTML = node.dataset[lang];
+      document.title = `${lang === 'de' ? 'Rätselkino · Tag' : 'Puzzle Cinema · Day'} 5`;
+    };
+    script.onLang = translate;
+    createFilm({ root: document.getElementById('film'), script, createWorld });
+  </script>
+</body>
+</html>
