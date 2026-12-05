@@ -39,14 +39,22 @@ Claude löst jeden Tag das AoC-Rätsel und produziert einen Erklärfilm
    - Screenshots in Desktop- und Handy-Größe (z. B. iPhone 13): Einblendungen und Untertitel lesbar,
      nichts überlappt oder ragt aus dem Bild.
    - `git grep` auf Rätseltitel und Zahlen aus dem Original-Beispiel: kein Treffer.
-7. PR nach `main` öffnen (REST: `gh api repos/rdmueller/adventofcode2026/pulls ...`), die Copilot-Review
-   abwarten, berechtigte Hinweise umsetzen. Startet die Review 20 Minuten nach dem Öffnen des PRs nicht
-   (kein Reviewer eingetragen, keine Review vorhanden), ohne sie weitermachen und das in der Meldung an Ralf
-   erwähnen (Ralf hat das so entschieden). Dann **selbst mergen** (Ralf hat das so gewollt):
+7. PR nach `main` öffnen (REST: `gh api repos/rdmueller/adventofcode2026/pulls ...`).
+   **Review durch einen frischen Agenten** (Ralf hat das so entschieden; Copilot-Budget ist aufgebraucht):
+   - Starte mit dem Agent-Tool einen neuen Agenten (general-purpose). Er bekommt nur die PR-Nummer, den Diff
+     (`git diff origin/main...HEAD`) und diese CLAUDE.md, nicht deine Begründungen oder Annahmen.
+   - Prüfauftrag: Korrektheit von Lösung und Tests (Randfälle, Off-by-one, Überlauf); Regeln (kein Rätseltext,
+     kein Original-Beispiel, kein Rätseltitel, kein Input, kein Secret); Film (Zahlen und Aussagen im
+     Sprechertext stimmen mit den Beispieldaten und der Lösung überein, keine Ressourcen-Lecks in three.js,
+     Player nur generisch erweitert). Ergebnis als Liste mit Schweregrad (muss / sollte / optional).
+   - Das Ergebnis als Kommentar in den PR posten (`gh api repos/rdmueller/adventofcode2026/issues/<n>/comments`).
+     Alle „muss“- und berechtigten „sollte“-Punkte umsetzen, im Kommentar-Thread kurz antworten.
+   - Kommt zusätzlich eine Copilot-Review, deren Hinweise ebenso abarbeiten; nicht auf sie warten.
+   Dann **selbst mergen** (Ralf hat das so gewollt):
    `gh api -X PUT repos/rdmueller/adventofcode2026/pulls/<n>/merge -f merge_method=merge`.
    Den gemergten Branch nicht selbst löschen: Der Proxy blockiert das (HTTP 403).
    GitHub löscht ihn automatisch („Automatically delete head branches“ in den Repo-Einstellungen).
-   Nicht mergen bei roten Tests, offenen Review-Hinweisen oder wenn ein Stern fehlt – dann Ralf fragen.
+   Nicht mergen bei roten Tests, offenen „muss“-Punkten der Review oder wenn ein Stern fehlt – dann Ralf fragen.
 8. Nach dem Merge das Deployment prüfen: GitHub Pages braucht 1–2 Minuten. Danach müssen
    `https://rdmueller.github.io/adventofcode2026/dayNN/` und eine Audiodatei des Tages HTTP 200 liefern.
 9. Ralf zum Schluss kurz melden: Sterne, Link zum Film
