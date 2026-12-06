@@ -1,5 +1,5 @@
 // Checks each day against the puzzle's own example, if it exists locally.
-// inputs/dayNN.example.json = { "input": "...", "part1": ..., "part2": ..., "more": [{ "input", "part1"?, "part2"? }] }
+// inputs/dayNN.example.json = { "input": "...", "part1": ..., "part2": ..., "params"?: {...}, "more": [{ "input", "part1"?, "part2"? }] }
 // ("more" is optional, for puzzles with several examples) — gitignored,
 // because puzzle examples are part of the puzzle text (AoC FAQ).
 import { test } from 'node:test';
@@ -19,7 +19,7 @@ for (const file of files) {
     for (const part of ['part1', 'part2']) {
       if (ex[part] === undefined) continue;
       test(`day ${dd} ${part} matches puzzle example #${i + 1}`, () => {
-        assert.equal(solution[part](ex.input), ex[part]);
+        assert.equal(solution[part](ex.input, ex.params), ex[part]);
       });
     }
   }
