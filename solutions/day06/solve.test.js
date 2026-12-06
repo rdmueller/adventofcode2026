@@ -130,3 +130,15 @@ test('part 2 result does not depend on the scramble', () => {
 test('part 2 without parameters explains what is missing', () => {
   assert.throws(() => part2(manual(GRID)), /needs \{ anchors, target \}/);
 });
+
+test('orient accepts anchors as an ordered list, same result as an object', () => {
+  const list = { anchors: [[12, [20, 20]], [40, [20, 19]], [5, [19, 20]]], target: 19 };
+  assert.equal(part2(manual(GRID, 4), list), '17,16');
+});
+
+test('bad input gets clear errors', () => {
+  assert.throws(() => part1(''), /empty wiring list/);
+  assert.throws(() => parse('1-x\n'), /bad light id "x"/);
+  assert.throws(() => orient(layout(parse(manual(GRID))), []), /no anchors/);
+  assert.throws(() => layout(parse('1-2\n2-3\n3-4\n')), /expected 4 corners/);
+});

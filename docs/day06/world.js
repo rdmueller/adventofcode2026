@@ -71,8 +71,13 @@ export const SYMMETRIES = [
 export const applySym = ([a, b, c, d], [x, y]) => [a * x + b * y, c * x + d * y];
 
 /** For each symmetry: shift that puts the first anchor in place, and whether all anchors fit. */
+/** Anchors as [[id, [x, y]], …] in their given order (objects would sort numeric keys). */
+const anchorList = (anchors) => (Array.isArray(anchors) ? anchors : Object.entries(anchors)).map(([id, q]) => [Number(id), q]);
+
+const anchorIds = (anchors) => anchorList(anchors).map(([id]) => id);
+
 export const placements = (pos, anchors) => {
-  const list = Object.entries(anchors).map(([id, q]) => [pos.get(Number(id)), q]);
+  const list = anchorList(anchors).map(([id, q]) => [pos.get(id), q]);
   return SYMMETRIES.map((m) => {
     const r0 = applySym(m, list[0][0]);
     const shift = [list[0][1][0] - r0[0], list[0][1][1] - r0[1]];
@@ -107,7 +112,8 @@ export function createWorld({ THREE, scene, camera, renderer, script }) {
     return [...all.filter((x) => !x.fits), ...all.filter((x) => x.fits)];
   })();
   const mirrorFits = placements(local, data.mirror).filter((x) => x.fits);
-  const center = ids.find((id) => rings.get(id) === Math.max(...rings.values()));
+  const innermost = Math.max(...rings.values());
+  const center = ids.find((id) => rings.get(id) === innermost);
 
   const v = (x, y, z) => new THREE.Vector3(x, y, z);
   const lerpV = (a, b, k) => new THREE.Vector3().lerpVectors(a, b, k);
@@ -263,7 +269,7 @@ export function createWorld({ THREE, scene, camera, renderer, script }) {
     return m;
   });
   const showAnchors = (anchors, colorOf = () => 0xffffff, opacity = 1) => {
-    Object.entries(anchors).forEach(([id, q], i) => {
+    anchorList(anchors).forEach(([id, q], i) => {
       const m = anchorRings[i];
       m.visible = true;
       m.position.copy(atCoord(q)).setY(0.05);
@@ -441,14 +447,14 @@ export function createWorld({ THREE, scene, camera, renderer, script }) {
       // The tangle hovers over the coordinate sheet; three anchor places are marked.
       const k = seg(p, 0.35, 0.6);
       for (const id of ids) {
-        const anchor = String(id) in data.anchors;
+        const anchor = anchorIds(data.anchors).includes(id);
         lamp(id, tangle(id), anchor && k > 0 ? 0x9fd8ff : 0xffe6a8, { glow: 0.5 });
         if (anchor && k > 0) tag(id, tangle(id), String(id), '#9fd8ff', 0.45, k);
       }
       drawWires(tangle, { opacityOf: () => 0.45 });
       if (k > 0) {
         showAnchors(data.anchors, () => 0x9fd8ff, k);
-        Object.entries(data.anchors).forEach(([id, q], i) => {
+        anchorList(data.anchors).forEach(([id, q], i) => {
           const off = [v(1.9, 0, 0.9), v(2.2, 0, -0.9), v(-1.9, 0, 1.4)][i];
           label(`${id} → ${q.join(',')}`, atCoord(q).add(off).setY(0.6), '#9fd8ff', 0.8, k);
         });
@@ -507,13 +513,13 @@ export function createWorld({ THREE, scene, camera, renderer, script }) {
       };
       const fits = order[i].fits;
       const onSpot = (id) => {
-        const q = anchors[id];
+        const q = new Map(anchorList(anchors)).get(id);
         const r = order[i].place(local.get(id));
         return q && r[0] === q[0] && r[1] === q[1];
       };
       const final = sceneKey === 'orient' && p > 0.84;
       for (const id of ids) {
-        const isAnchor = String(id) in anchors;
+        const isAnchor = anchorIds(anchors).includes(id);
         let color = 0xffe6a8;
         if (isAnchor) color = settled ? (onSpot(id) ? OK : BAD) : 0x9fd8ff;
         if (final && id === data.target) color = GOLD;
@@ -527,17 +533,17 @@ export function createWorld({ THREE, scene, camera, renderer, script }) {
         else if (p >= p0)
           caption(`${L(lang, 'Lage', 'position')} ${i + 1}/8 ${settled ? (fits ? '✓' : '✗') : '…'}`, settled ? (fits ? '#7cf29a' : '#ff8a7a') : '#f2b544');
       } else if (p < 0.62) {
-        caption2(L(lang, `Anker ${Object.keys(anchors).join(', ')} in einer Reihe`, `anchors ${Object.keys(anchors).join(', ')} in a row`), '#f2b544');
+        caption2(L(lang, `Anker ${anchorIds(anchors).join(', ')} in einer Reihe`, `anchors ${anchorIds(anchors).join(', ')} in a row`), '#f2b544');
         if (p >= p0) caption(L(lang, `Lage ${(i % 2) + 1} von 2 passt`, `position ${(i % 2) + 1} of 2 fits`), '#ff8a7a');
       } else {
-        caption(L(lang, 'Gegenprobe: 40 Schritte', 'cross-check: 40 steps'), '#7cf29a');
+        caption(L(lang, 'Gegenprobe 41×41: 40 Schritte', 'cross-check 41×41: 40 steps'), '#7cf29a');
       }
     }
 
     if (sceneKey === 'outro') {
       for (const id of ids) {
         const r = rings.get(id);
-        const pulse = Math.max(0, Math.sin(t * 2.2 - (2 - r) * 0.9));
+        const pulse = Math.max(0, Math.sin(t * 2.2 - (innermost - r) * 0.9));
         lamp(id, atLocal(local.get(id)), id === center ? GOLD : 0xffe6a8, { glow: 0.35 + pulse });
       }
       drawWires((id) => atLocal(local.get(id)), { color: 0xa8b4d0, opacityOf: () => 0.55 });

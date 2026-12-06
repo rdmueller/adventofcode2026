@@ -26,10 +26,12 @@ export const data = {
   cornerA: 12,
   cornerC: 21,
   probe: 19,
-  anchors: { 12: [20, 20], 40: [20, 19], 5: [19, 20] },
+  // Arrays, not objects: object keys that look like numbers are sorted, and the order matters
+  // in the film (the first anchor is the one shifted into place).
+  anchors: [[12, [20, 20]], [40, [20, 19]], [5, [19, 20]]],
   target: 19,
   answer: [17, 16],
-  mirror: { 12: [20, 20], 40: [20, 19], 7: [20, 18] },
+  mirror: [[12, [20, 20]], [40, [20, 19]], [7, [20, 18]]],
 };
 
 const learned = { de: 'Was ich gelernt habe', en: 'What I learned' };

@@ -14,6 +14,12 @@
 // up to one of the 8 symmetries of the square; three anchor lights with known
 // target coordinates pick the one symmetry (plus shift) that fits.
 
+const toId = (text) => {
+  const id = Number(text.trim());
+  if (!Number.isInteger(id) || text.trim() === '') throw new Error(`bad light id "${text}"`);
+  return id;
+};
+
 /** Text -> Map(id -> Set of neighbour ids), wires undirected. */
 export const parse = (input) => {
   const g = new Map();
@@ -25,11 +31,11 @@ export const parse = (input) => {
     const line = raw.trim();
     if (!line) continue;
     const [left, right = ''] = line.split('-');
-    const a = Number(left);
+    const a = toId(left);
     node(a);
     for (const t of right.split(',')) {
       if (!t.trim()) continue;
-      const b = Number(t);
+      const b = toId(t);
       node(a).add(b);
       node(b).add(a);
     }
@@ -60,7 +66,9 @@ export const peel = (graph) => {
 };
 
 export const part1 = (input) => {
-  const layers = peel(parse(input));
+  const graph = parse(input);
+  if (!graph.size) throw new Error('empty wiring list');
+  const layers = peel(graph);
   const last = layers.at(-1);
   if (last.length !== 1) throw new Error(`no single middle (last ring has ${last.length} lights)`);
   return last[0];
@@ -96,7 +104,11 @@ export const layout = (graph) => {
   for (const id of graph.keys()) {
     const a = dA.get(id);
     const b = dC.get(id);
-    pos.set(id, [(a - b + n - 1) / 2, (a + b - (n - 1)) / 2]);
+    const x = (a - b + n - 1) / 2;
+    const y = (a + b - (n - 1)) / 2;
+    if (!Number.isInteger(x) || !Number.isInteger(y) || x < 0 || y < 0 || x >= n || y >= n)
+      throw new Error('not a square grid');
+    pos.set(id, [x, y]);
   }
   return pos;
 };
@@ -109,9 +121,12 @@ export const SYMMETRIES = [
 
 const apply = ([a, b, c, d], [x, y]) => [a * x + b * y, c * x + d * y];
 
-/** Finds the symmetry + shift that sends every anchor's light to its target coordinates. */
+/** Finds the symmetry + shift that sends every anchor's light to its target coordinates.
+ *  anchors: { id: [x, y] } or [[id, [x, y]], …]. */
 export const orient = (pos, anchors) => {
-  const pairs = Object.entries(anchors).map(([id, xy]) => {
+  const list = Array.isArray(anchors) ? anchors : Object.entries(anchors);
+  if (!list.length) throw new Error('no anchors');
+  const pairs = list.map(([id, xy]) => {
     if (!pos.has(Number(id))) throw new Error(`anchor light ${id} not in grid`);
     return [pos.get(Number(id)), xy];
   });
