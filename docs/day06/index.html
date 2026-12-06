@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rätselkino · Tag 6</title>
+  <meta name="description" content="Claude erklärt Tag 6 der Rätsel von Advent of Code 2026: die Mitte eines verknoteten Lampennetzes finden und das Netz richtig herum auslegen.">
+  <link rel="stylesheet" href="../engine/player.css">
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+  <main class="page">
+    <div class="crumbs"><a href="../">← <span data-de="Alle Tage" data-en="All days">Alle Tage</span></a></div>
+    <header>
+      <h1 data-de="Tag 6 · Das verknotete Lichternetz" data-en="Day 6 · The Knotted Light Net">Tag 6 · Das verknotete Lichternetz</h1>
+      <p data-de="Ein quadratisches Netz aus Lampen, geliefert als Knäuel und als bloße Verdrahtungsliste – welche Lampe sitzt in der Mitte, und wo landet eine Lampe, wenn das Netz richtig herum liegt?"
+         data-en="A square net of lamps, delivered as a tangle and a bare wiring list – which lamp sits in the middle, and where does a lamp land once the net lies the right way round?">
+        Ein quadratisches Netz aus Lampen, geliefert als Knäuel und als bloße Verdrahtungsliste – welche Lampe sitzt in der Mitte, und wo landet eine Lampe, wenn das Netz richtig herum liegt?</p>
+    </header>
+
+    <div class="film" id="film"></div>
+
+    <div class="notes">
+      <section>
+        <h2 data-de="In Kürze" data-en="In short">In Kürze</h2>
+        <ul>
+          <li data-de="Drähte zählen statt entwirren: Ecke 2, Rand 3, innen 4."
+              data-en="Count wires instead of untangling: corner 2, edge 3, inside 4."></li>
+          <li data-de="Zwiebelschälen: Alle Lampen mit weniger als vier Drähten entfernen, neu zählen, wiederholen. Die letzte Lampe ist die Mitte – O(V + E)."
+              data-en="Onion peeling: remove every lamp with fewer than four wires, recount, repeat. The last lamp is the middle – O(V + E)."></li>
+          <li data-de="Teil 2: Zwei Breitensuchen von zwei benachbarten Ecken liefern x und y; drei Anker wählen eine der acht Lagen des Quadrats."
+              data-en="Part 2: two breadth-first searches from two neighbouring corners give x and y; three anchors pick one of the square's eight positions."></li>
+          <li data-de="Fallen: Anker in einer Reihe lassen ein Spiegelbild zu; gerade Seitenlänge hat keine Mitte. Alle Abstände von allen Lampen wären quadratisch teuer."
+              data-en="Traps: anchors in a row allow a mirror image; an even side length has no middle. All distances from all lamps would cost quadratic time."></li>
+        </ul>
+      </section>
+      <section>
+        <h2 data-de="Links" data-en="Links">Links</h2>
+        <ul>
+          <li><a href="https://adventofcode.com/2026/day/6" data-de="Original-Rätsel auf adventofcode.com" data-en="Original puzzle on adventofcode.com"></a></li>
+          <li><a href="https://github.com/rdmueller/adventofcode2026/blob/main/solutions/day06/solve.js" data-de="Lösung auf GitHub" data-en="Solution on GitHub"></a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <script type="module">
+    import { createFilm } from '../engine/player.js';
+    import script from './script.js';
+    import { createWorld } from './world.js';
+
+    const translate = (lang) => {
+      for (const node of document.querySelectorAll('[data-de]')) node.innerHTML = node.dataset[lang];
+      document.title = `${lang === 'de' ? 'Rätselkino · Tag' : 'Puzzle Cinema · Day'} 6`;
+    };
+    script.onLang = translate;
+    createFilm({ root: document.getElementById('film'), script, createWorld });
+  </script>
+</body>
+</html>

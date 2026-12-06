@@ -1,0 +1,2688 @@
+{
+ "voice": "Bln19NIJw0MUD9YPzbVE",
+ "model": "eleven_multilingual_v2",
+ "segments": [
+  {
+   "id": "intro",
+   "file": "intro.mp3",
+   "hash": "05175d8725c6701a",
+   "duration": 17.958,
+   "words": [
+    {
+     "w": "Tag",
+     "start": 0,
+     "end": 0.441
+    },
+    {
+     "w": "sechs.",
+     "start": 0.592,
+     "end": 1.173
+    },
+    {
+     "w": "Vor",
+     "start": 1.382,
+     "end": 1.591
+    },
+    {
+     "w": "mir",
+     "start": 1.649,
+     "end": 1.927
+    },
+    {
+     "w": "liegt",
+     "start": 2.136,
+     "end": 2.368
+    },
+    {
+     "w": "ein",
+     "start": 2.426,
+     "end": 2.508
+    },
+    {
+     "w": "Netz",
+     "start": 2.566,
+     "end": 2.81
+    },
+    {
+     "w": "aus",
+     "start": 2.879,
+     "end": 3.019
+    },
+    {
+     "w": "Lampen.",
+     "start": 3.1,
+     "end": 3.646
+    },
+    {
+     "w": "Eigentlich",
+     "start": 3.82,
+     "end": 4.307
+    },
+    {
+     "w": "ist",
+     "start": 4.354,
+     "end": 4.47
+    },
+    {
+     "w": "es",
+     "start": 4.505,
+     "end": 4.574
+    },
+    {
+     "w": "ein",
+     "start": 4.632,
+     "end": 4.725
+    },
+    {
+     "w": "ordentliches",
+     "start": 4.841,
+     "end": 5.399
+    },
+    {
+     "w": "Quadrat,",
+     "start": 5.457,
+     "end": 6.037
+    },
+    {
+     "w": "jede",
+     "start": 6.211,
+     "end": 6.513
+    },
+    {
+     "w": "Lampe",
+     "start": 6.571,
+     "end": 6.827
+    },
+    {
+     "w": "mit",
+     "start": 6.873,
+     "end": 6.978
+    },
+    {
+     "w": "ihren",
+     "start": 7.024,
+     "end": 7.221
+    },
+    {
+     "w": "Nachbarn",
+     "start": 7.256,
+     "end": 7.686
+    },
+    {
+     "w": "links,",
+     "start": 7.86,
+     "end": 8.336
+    },
+    {
+     "w": "rechts,",
+     "start": 8.545,
+     "end": 9.033
+    },
+    {
+     "w": "oben",
+     "start": 9.149,
+     "end": 9.497
+    },
+    {
+     "w": "und",
+     "start": 9.613,
+     "end": 9.752
+    },
+    {
+     "w": "unten",
+     "start": 9.868,
+     "end": 10.205
+    },
+    {
+     "w": "verdrahtet.",
+     "start": 10.263,
+     "end": 10.948
+    },
+    {
+     "w": "Aber",
+     "start": 11.227,
+     "end": 11.424
+    },
+    {
+     "w": "geliefert",
+     "start": 11.459,
+     "end": 12.005
+    },
+    {
+     "w": "wird",
+     "start": 12.179,
+     "end": 12.353
+    },
+    {
+     "w": "es",
+     "start": 12.411,
+     "end": 12.458
+    },
+    {
+     "w": "als",
+     "start": 12.527,
+     "end": 12.69
+    },
+    {
+     "w": "wirrer",
+     "start": 12.771,
+     "end": 13.026
+    },
+    {
+     "w": "Knäuel.",
+     "start": 13.084,
+     "end": 13.711
+    },
+    {
+     "w": "Die",
+     "start": 13.955,
+     "end": 14.083
+    },
+    {
+     "w": "Frage",
+     "start": 14.129,
+     "end": 14.454
+    },
+    {
+     "w": "des",
+     "start": 14.489,
+     "end": 14.594
+    },
+    {
+     "w": "Tages:",
+     "start": 14.64,
+     "end": 15.151
+    },
+    {
+     "w": "Welche",
+     "start": 15.325,
+     "end": 15.639
+    },
+    {
+     "w": "Lampe",
+     "start": 15.685,
+     "end": 15.94
+    },
+    {
+     "w": "sitzt",
+     "start": 15.975,
+     "end": 16.208
+    },
+    {
+     "w": "genau",
+     "start": 16.254,
+     "end": 16.579
+    },
+    {
+     "w": "in",
+     "start": 16.66,
+     "end": 16.718
+    },
+    {
+     "w": "der",
+     "start": 16.753,
+     "end": 16.846
+    },
+    {
+     "w": "Mitte?",
+     "start": 16.893,
+     "end": 17.508
+    }
+   ]
+  },
+  {
+   "id": "task",
+   "file": "task.mp3",
+   "hash": "fe6e75db1be06b4c",
+   "duration": 24.645,
+   "words": [
+    {
+     "w": "Teil",
+     "start": 0,
+     "end": 0.279
+    },
+    {
+     "w": "eins",
+     "start": 0.372,
+     "end": 0.685
+    },
+    {
+     "w": "in",
+     "start": 0.755,
+     "end": 0.824
+    },
+    {
+     "w": "meinen",
+     "start": 0.882,
+     "end": 1.091
+    },
+    {
+     "w": "Worten:",
+     "start": 1.138,
+     "end": 1.614
+    },
+    {
+     "w": "Ich",
+     "start": 1.858,
+     "end": 2.009
+    },
+    {
+     "w": "bekomme",
+     "start": 2.043,
+     "end": 2.31
+    },
+    {
+     "w": "nur",
+     "start": 2.345,
+     "end": 2.589
+    },
+    {
+     "w": "eine",
+     "start": 2.717,
+     "end": 3.019
+    },
+    {
+     "w": "Liste.",
+     "start": 3.077,
+     "end": 3.564
+    },
+    {
+     "w": "Jede",
+     "start": 3.657,
+     "end": 3.913
+    },
+    {
+     "w": "Zeile",
+     "start": 3.982,
+     "end": 4.307
+    },
+    {
+     "w": "nennt",
+     "start": 4.551,
+     "end": 4.795
+    },
+    {
+     "w": "eine",
+     "start": 4.841,
+     "end": 5.004
+    },
+    {
+     "w": "Lampe",
+     "start": 5.074,
+     "end": 5.387
+    },
+    {
+     "w": "und",
+     "start": 5.596,
+     "end": 5.863
+    },
+    {
+     "w": "dahinter",
+     "start": 5.979,
+     "end": 6.536
+    },
+    {
+     "w": "einige",
+     "start": 6.653,
+     "end": 7.024
+    },
+    {
+     "w": "Lampen,",
+     "start": 7.07,
+     "end": 7.477
+    },
+    {
+     "w": "mit",
+     "start": 7.593,
+     "end": 7.755
+    },
+    {
+     "w": "denen",
+     "start": 7.79,
+     "end": 7.964
+    },
+    {
+     "w": "sie",
+     "start": 8.011,
+     "end": 8.104
+    },
+    {
+     "w": "verbunden",
+     "start": 8.15,
+     "end": 8.626
+    },
+    {
+     "w": "ist.",
+     "start": 8.684,
+     "end": 9.021
+    },
+    {
+     "w": "Ein",
+     "start": 9.067,
+     "end": 9.276
+    },
+    {
+     "w": "Draht",
+     "start": 9.323,
+     "end": 9.787
+    },
+    {
+     "w": "steht",
+     "start": 10.031,
+     "end": 10.275
+    },
+    {
+     "w": "nur",
+     "start": 10.321,
+     "end": 10.426
+    },
+    {
+     "w": "einmal",
+     "start": 10.495,
+     "end": 10.786
+    },
+    {
+     "w": "in",
+     "start": 10.832,
+     "end": 10.879
+    },
+    {
+     "w": "der",
+     "start": 10.913,
+     "end": 10.995
+    },
+    {
+     "w": "Liste,",
+     "start": 11.041,
+     "end": 11.471
+    },
+    {
+     "w": "mal",
+     "start": 11.622,
+     "end": 11.923
+    },
+    {
+     "w": "bei",
+     "start": 11.993,
+     "end": 12.098
+    },
+    {
+     "w": "der",
+     "start": 12.132,
+     "end": 12.214
+    },
+    {
+     "w": "einen,",
+     "start": 12.272,
+     "end": 12.713
+    },
+    {
+     "w": "mal",
+     "start": 12.864,
+     "end": 13.119
+    },
+    {
+     "w": "bei",
+     "start": 13.189,
+     "end": 13.317
+    },
+    {
+     "w": "der",
+     "start": 13.351,
+     "end": 13.433
+    },
+    {
+     "w": "anderen",
+     "start": 13.491,
+     "end": 13.92
+    },
+    {
+     "w": "Lampe.",
+     "start": 13.99,
+     "end": 14.443
+    },
+    {
+     "w": "Für",
+     "start": 14.617,
+     "end": 14.768
+    },
+    {
+     "w": "den",
+     "start": 14.791,
+     "end": 14.896
+    },
+    {
+     "w": "Film",
+     "start": 14.954,
+     "end": 15.232
+    },
+    {
+     "w": "nehme",
+     "start": 15.476,
+     "end": 15.697
+    },
+    {
+     "w": "ich",
+     "start": 15.72,
+     "end": 15.801
+    },
+    {
+     "w": "ein",
+     "start": 15.859,
+     "end": 15.952
+    },
+    {
+     "w": "Netz",
+     "start": 16.022,
+     "end": 16.324
+    },
+    {
+     "w": "aus",
+     "start": 16.475,
+     "end": 16.684
+    },
+    {
+     "w": "fünf",
+     "start": 16.8,
+     "end": 17.137
+    },
+    {
+     "w": "mal",
+     "start": 17.253,
+     "end": 17.427
+    },
+    {
+     "w": "fünf",
+     "start": 17.496,
+     "end": 17.763
+    },
+    {
+     "w": "Lampen",
+     "start": 17.856,
+     "end": 18.332
+    },
+    {
+     "w": "mit",
+     "start": 18.506,
+     "end": 18.692
+    },
+    {
+     "w": "fünfundzwanzig",
+     "start": 18.75,
+     "end": 19.47
+    },
+    {
+     "w": "Nummern",
+     "start": 19.505,
+     "end": 19.842
+    },
+    {
+     "w": "und",
+     "start": 20.051,
+     "end": 20.271
+    },
+    {
+     "w": "vierzig",
+     "start": 20.387,
+     "end": 20.898
+    },
+    {
+     "w": "Drähten.",
+     "start": 20.945,
+     "end": 21.49
+    },
+    {
+     "w": "Wo",
+     "start": 21.873,
+     "end": 21.989
+    },
+    {
+     "w": "die",
+     "start": 22.024,
+     "end": 22.094
+    },
+    {
+     "w": "Lampen",
+     "start": 22.129,
+     "end": 22.384
+    },
+    {
+     "w": "liegen,",
+     "start": 22.442,
+     "end": 22.791
+    },
+    {
+     "w": "verrät",
+     "start": 22.825,
+     "end": 23.162
+    },
+    {
+     "w": "die",
+     "start": 23.197,
+     "end": 23.267
+    },
+    {
+     "w": "Liste",
+     "start": 23.301,
+     "end": 23.568
+    },
+    {
+     "w": "nicht.",
+     "start": 23.615,
+     "end": 24.195
+    }
+   ]
+  },
+  {
+   "id": "degrees",
+   "file": "degrees.mp3",
+   "hash": "a8348dc71b9c4a04",
+   "duration": 17.633,
+   "words": [
+    {
+     "w": "Erste",
+     "start": 0,
+     "end": 0.337
+    },
+    {
+     "w": "Lehre:",
+     "start": 0.395,
+     "end": 0.929
+    },
+    {
+     "w": "Ich",
+     "start": 0.987,
+     "end": 1.173
+    },
+    {
+     "w": "muss",
+     "start": 1.242,
+     "end": 1.428
+    },
+    {
+     "w": "das",
+     "start": 1.463,
+     "end": 1.591
+    },
+    {
+     "w": "Netz",
+     "start": 1.66,
+     "end": 1.869
+    },
+    {
+     "w": "gar",
+     "start": 1.927,
+     "end": 2.055
+    },
+    {
+     "w": "nicht",
+     "start": 2.101,
+     "end": 2.252
+    },
+    {
+     "w": "entwirren.",
+     "start": 2.31,
+     "end": 2.891
+    },
+    {
+     "w": "Es",
+     "start": 3.065,
+     "end": 3.228
+    },
+    {
+     "w": "reicht,",
+     "start": 3.297,
+     "end": 3.576
+    },
+    {
+     "w": "die",
+     "start": 3.599,
+     "end": 3.704
+    },
+    {
+     "w": "Drähte",
+     "start": 3.738,
+     "end": 4.075
+    },
+    {
+     "w": "jeder",
+     "start": 4.133,
+     "end": 4.435
+    },
+    {
+     "w": "Lampe",
+     "start": 4.481,
+     "end": 4.748
+    },
+    {
+     "w": "zu",
+     "start": 4.807,
+     "end": 4.911
+    },
+    {
+     "w": "zählen.",
+     "start": 4.969,
+     "end": 5.375
+    },
+    {
+     "w": "Eine",
+     "start": 5.55,
+     "end": 5.782
+    },
+    {
+     "w": "Ecke",
+     "start": 5.817,
+     "end": 6.037
+    },
+    {
+     "w": "hat",
+     "start": 6.095,
+     "end": 6.246
+    },
+    {
+     "w": "zwei",
+     "start": 6.281,
+     "end": 6.606
+    },
+    {
+     "w": "Drähte,",
+     "start": 6.653,
+     "end": 7.163
+    },
+    {
+     "w": "eine",
+     "start": 7.291,
+     "end": 7.535
+    },
+    {
+     "w": "Lampe",
+     "start": 7.593,
+     "end": 7.848
+    },
+    {
+     "w": "am",
+     "start": 7.883,
+     "end": 7.964
+    },
+    {
+     "w": "Rand",
+     "start": 8.046,
+     "end": 8.243
+    },
+    {
+     "w": "drei,",
+     "start": 8.278,
+     "end": 8.766
+    },
+    {
+     "w": "eine",
+     "start": 8.975,
+     "end": 9.242
+    },
+    {
+     "w": "Lampe",
+     "start": 9.288,
+     "end": 9.636
+    },
+    {
+     "w": "innen",
+     "start": 9.81,
+     "end": 10.089
+    },
+    {
+     "w": "vier.",
+     "start": 10.159,
+     "end": 10.553
+    },
+    {
+     "w": "Im",
+     "start": 10.762,
+     "end": 10.89
+    },
+    {
+     "w": "Knäuel",
+     "start": 10.948,
+     "end": 11.285
+    },
+    {
+     "w": "sehe",
+     "start": 11.331,
+     "end": 11.482
+    },
+    {
+     "w": "ich",
+     "start": 11.517,
+     "end": 11.587
+    },
+    {
+     "w": "also",
+     "start": 11.645,
+     "end": 11.831
+    },
+    {
+     "w": "sofort,",
+     "start": 11.877,
+     "end": 12.365
+    },
+    {
+     "w": "wer",
+     "start": 12.446,
+     "end": 12.62
+    },
+    {
+     "w": "außen",
+     "start": 12.678,
+     "end": 12.98
+    },
+    {
+     "w": "sitzt:",
+     "start": 13.026,
+     "end": 13.421
+    },
+    {
+     "w": "vier",
+     "start": 13.63,
+     "end": 13.886
+    },
+    {
+     "w": "Ecken,",
+     "start": 13.944,
+     "end": 14.315
+    },
+    {
+     "w": "zwölf",
+     "start": 14.489,
+     "end": 14.779
+    },
+    {
+     "w": "Randlampen",
+     "start": 14.838,
+     "end": 15.383
+    },
+    {
+     "w": "und",
+     "start": 15.592,
+     "end": 15.766
+    },
+    {
+     "w": "neun",
+     "start": 15.859,
+     "end": 16.103
+    },
+    {
+     "w": "innere",
+     "start": 16.196,
+     "end": 16.486
+    },
+    {
+     "w": "Lampen.",
+     "start": 16.533,
+     "end": 17.183
+    }
+   ]
+  },
+  {
+   "id": "peel",
+   "file": "peel.mp3",
+   "hash": "fd1605e523886fa1",
+   "duration": 27.617,
+   "words": [
+    {
+     "w": "Zweite",
+     "start": 0,
+     "end": 0.36
+    },
+    {
+     "w": "Lehre:",
+     "start": 0.406,
+     "end": 0.778
+    },
+    {
+     "w": "Ich",
+     "start": 0.894,
+     "end": 1.115
+    },
+    {
+     "w": "schäle",
+     "start": 1.161,
+     "end": 1.474
+    },
+    {
+     "w": "das",
+     "start": 1.521,
+     "end": 1.649
+    },
+    {
+     "w": "Netz",
+     "start": 1.707,
+     "end": 1.881
+    },
+    {
+     "w": "wie",
+     "start": 1.927,
+     "end": 2.02
+    },
+    {
+     "w": "eine",
+     "start": 2.055,
+     "end": 2.206
+    },
+    {
+     "w": "Zwiebel.",
+     "start": 2.276,
+     "end": 2.856
+    },
+    {
+     "w": "Alle",
+     "start": 3.007,
+     "end": 3.239
+    },
+    {
+     "w": "Lampen",
+     "start": 3.286,
+     "end": 3.587
+    },
+    {
+     "w": "mit",
+     "start": 3.622,
+     "end": 3.738
+    },
+    {
+     "w": "weniger",
+     "start": 3.785,
+     "end": 4.122
+    },
+    {
+     "w": "als",
+     "start": 4.156,
+     "end": 4.319
+    },
+    {
+     "w": "vier",
+     "start": 4.389,
+     "end": 4.609
+    },
+    {
+     "w": "Drähten",
+     "start": 4.667,
+     "end": 5.039
+    },
+    {
+     "w": "fliegen",
+     "start": 5.097,
+     "end": 5.364
+    },
+    {
+     "w": "raus,",
+     "start": 5.422,
+     "end": 5.805
+    },
+    {
+     "w": "das",
+     "start": 5.979,
+     "end": 6.13
+    },
+    {
+     "w": "sind",
+     "start": 6.153,
+     "end": 6.316
+    },
+    {
+     "w": "sechzehn.",
+     "start": 6.374,
+     "end": 7.012
+    },
+    {
+     "w": "Dann",
+     "start": 7.129,
+     "end": 7.338
+    },
+    {
+     "w": "zähle",
+     "start": 7.384,
+     "end": 7.605
+    },
+    {
+     "w": "ich",
+     "start": 7.628,
+     "end": 7.709
+    },
+    {
+     "w": "neu,",
+     "start": 7.779,
+     "end": 8.104
+    },
+    {
+     "w": "denn",
+     "start": 8.22,
+     "end": 8.371
+    },
+    {
+     "w": "die",
+     "start": 8.406,
+     "end": 8.475
+    },
+    {
+     "w": "Nachbarn",
+     "start": 8.522,
+     "end": 8.916
+    },
+    {
+     "w": "haben",
+     "start": 9.033,
+     "end": 9.288
+    },
+    {
+     "w": "dabei",
+     "start": 9.311,
+     "end": 9.543
+    },
+    {
+     "w": "Drähte",
+     "start": 9.59,
+     "end": 9.915
+    },
+    {
+     "w": "verloren.",
+     "start": 9.961,
+     "end": 10.542
+    },
+    {
+     "w": "Jetzt",
+     "start": 10.716,
+     "end": 10.971
+    },
+    {
+     "w": "hat",
+     "start": 11.006,
+     "end": 11.134
+    },
+    {
+     "w": "der",
+     "start": 11.157,
+     "end": 11.238
+    },
+    {
+     "w": "nächste",
+     "start": 11.285,
+     "end": 11.564
+    },
+    {
+     "w": "Ring",
+     "start": 11.61,
+     "end": 11.761
+    },
+    {
+     "w": "nur",
+     "start": 11.831,
+     "end": 11.935
+    },
+    {
+     "w": "noch",
+     "start": 11.958,
+     "end": 12.097
+    },
+    {
+     "w": "zwei",
+     "start": 12.167,
+     "end": 12.469
+    },
+    {
+     "w": "oder",
+     "start": 12.562,
+     "end": 12.794
+    },
+    {
+     "w": "drei.",
+     "start": 12.829,
+     "end": 13.27
+    },
+    {
+     "w": "Wieder",
+     "start": 13.328,
+     "end": 13.583
+    },
+    {
+     "w": "raus,",
+     "start": 13.618,
+     "end": 14.013
+    },
+    {
+     "w": "diesmal",
+     "start": 14.129,
+     "end": 14.5
+    },
+    {
+     "w": "acht.",
+     "start": 14.593,
+     "end": 14.953
+    },
+    {
+     "w": "Übrig",
+     "start": 15.232,
+     "end": 15.545
+    },
+    {
+     "w": "bleibt",
+     "start": 15.58,
+     "end": 15.824
+    },
+    {
+     "w": "eine",
+     "start": 15.87,
+     "end": 16.045
+    },
+    {
+     "w": "einzige",
+     "start": 16.091,
+     "end": 16.567
+    },
+    {
+     "w": "Lampe:",
+     "start": 16.614,
+     "end": 17.078
+    },
+    {
+     "w": "die",
+     "start": 17.287,
+     "end": 17.426
+    },
+    {
+     "w": "Fünfzig.",
+     "start": 17.484,
+     "end": 18.088
+    },
+    {
+     "w": "Jede",
+     "start": 18.367,
+     "end": 18.645
+    },
+    {
+     "w": "Lampe",
+     "start": 18.692,
+     "end": 18.97
+    },
+    {
+     "w": "und",
+     "start": 19.028,
+     "end": 19.11
+    },
+    {
+     "w": "jeder",
+     "start": 19.168,
+     "end": 19.365
+    },
+    {
+     "w": "Draht",
+     "start": 19.4,
+     "end": 19.737
+    },
+    {
+     "w": "wird",
+     "start": 19.911,
+     "end": 20.096
+    },
+    {
+     "w": "dabei",
+     "start": 20.12,
+     "end": 20.34
+    },
+    {
+     "w": "nur",
+     "start": 20.387,
+     "end": 20.526
+    },
+    {
+     "w": "einmal",
+     "start": 20.607,
+     "end": 20.979
+    },
+    {
+     "w": "angefasst.",
+     "start": 21.049,
+     "end": 21.722
+    },
+    {
+     "w": "In",
+     "start": 21.931,
+     "end": 22.059
+    },
+    {
+     "w": "meinem",
+     "start": 22.105,
+     "end": 22.314
+    },
+    {
+     "w": "echten",
+     "start": 22.372,
+     "end": 22.697
+    },
+    {
+     "w": "Netz",
+     "start": 22.732,
+     "end": 22.953
+    },
+    {
+     "w": "mit",
+     "start": 23.022,
+     "end": 23.15
+    },
+    {
+     "w": "einundvierzig",
+     "start": 23.22,
+     "end": 23.939
+    },
+    {
+     "w": "mal",
+     "start": 23.986,
+     "end": 24.125
+    },
+    {
+     "w": "einundvierzig",
+     "start": 24.206,
+     "end": 24.845
+    },
+    {
+     "w": "Lampen",
+     "start": 24.88,
+     "end": 25.251
+    },
+    {
+     "w": "sind",
+     "start": 25.495,
+     "end": 25.716
+    },
+    {
+     "w": "es",
+     "start": 25.774,
+     "end": 25.89
+    },
+    {
+     "w": "zwanzig",
+     "start": 26.064,
+     "end": 26.552
+    },
+    {
+     "w": "Ringe.",
+     "start": 26.61,
+     "end": 27.167
+    }
+   ]
+  },
+  {
+   "id": "part2",
+   "file": "part2.mp3",
+   "hash": "08fd80a751d1e9e2",
+   "duration": 16.75,
+   "words": [
+    {
+     "w": "Teil",
+     "start": 0,
+     "end": 0.29
+    },
+    {
+     "w": "zwei:",
+     "start": 0.372,
+     "end": 0.848
+    },
+    {
+     "w": "Jetzt",
+     "start": 1.057,
+     "end": 1.324
+    },
+    {
+     "w": "soll",
+     "start": 1.416,
+     "end": 1.637
+    },
+    {
+     "w": "das",
+     "start": 1.672,
+     "end": 1.788
+    },
+    {
+     "w": "Netz",
+     "start": 1.834,
+     "end": 1.997
+    },
+    {
+     "w": "wirklich",
+     "start": 2.067,
+     "end": 2.357
+    },
+    {
+     "w": "ausgelegt",
+     "start": 2.415,
+     "end": 2.902
+    },
+    {
+     "w": "werden,",
+     "start": 2.949,
+     "end": 3.367
+    },
+    {
+     "w": "Lampe",
+     "start": 3.576,
+     "end": 3.924
+    },
+    {
+     "w": "neben",
+     "start": 4.04,
+     "end": 4.354
+    },
+    {
+     "w": "Lampe,",
+     "start": 4.4,
+     "end": 4.865
+    },
+    {
+     "w": "jeder",
+     "start": 5.108,
+     "end": 5.399
+    },
+    {
+     "w": "Schritt",
+     "start": 5.457,
+     "end": 5.735
+    },
+    {
+     "w": "eine",
+     "start": 5.863,
+     "end": 6.107
+    },
+    {
+     "w": "Einheit.",
+     "start": 6.165,
+     "end": 6.745
+    },
+    {
+     "w": "Doch",
+     "start": 6.861,
+     "end": 7.024
+    },
+    {
+     "w": "ein",
+     "start": 7.059,
+     "end": 7.129
+    },
+    {
+     "w": "Quadrat",
+     "start": 7.187,
+     "end": 7.697
+    },
+    {
+     "w": "kann",
+     "start": 7.906,
+     "end": 8.069
+    },
+    {
+     "w": "man",
+     "start": 8.092,
+     "end": 8.208
+    },
+    {
+     "w": "drehen",
+     "start": 8.255,
+     "end": 8.58
+    },
+    {
+     "w": "und",
+     "start": 8.824,
+     "end": 8.998
+    },
+    {
+     "w": "spiegeln.",
+     "start": 9.044,
+     "end": 9.601
+    },
+    {
+     "w": "Darum",
+     "start": 9.845,
+     "end": 10.194
+    },
+    {
+     "w": "bekommen",
+     "start": 10.403,
+     "end": 10.728
+    },
+    {
+     "w": "drei",
+     "start": 10.774,
+     "end": 10.995
+    },
+    {
+     "w": "Lampen",
+     "start": 11.064,
+     "end": 11.355
+    },
+    {
+     "w": "feste",
+     "start": 11.436,
+     "end": 11.749
+    },
+    {
+     "w": "Koordinaten.",
+     "start": 11.807,
+     "end": 12.597
+    },
+    {
+     "w": "Gesucht",
+     "start": 12.922,
+     "end": 13.375
+    },
+    {
+     "w": "ist",
+     "start": 13.618,
+     "end": 13.793
+    },
+    {
+     "w": "der",
+     "start": 13.816,
+     "end": 13.897
+    },
+    {
+     "w": "Platz",
+     "start": 13.944,
+     "end": 14.245
+    },
+    {
+     "w": "einer",
+     "start": 14.315,
+     "end": 14.489
+    },
+    {
+     "w": "bestimmten",
+     "start": 14.524,
+     "end": 15.058
+    },
+    {
+     "w": "anderen",
+     "start": 15.209,
+     "end": 15.592
+    },
+    {
+     "w": "Lampe.",
+     "start": 15.662,
+     "end": 16.3
+    }
+   ]
+  },
+  {
+   "id": "layout",
+   "file": "layout.mp3",
+   "hash": "4c201ac7414c7b62",
+   "duration": 31.333,
+   "words": [
+    {
+     "w": "Dritte",
+     "start": 0,
+     "end": 0.348
+    },
+    {
+     "w": "Lehre:",
+     "start": 0.406,
+     "end": 0.824
+    },
+    {
+     "w": "Zwei",
+     "start": 0.975,
+     "end": 1.289
+    },
+    {
+     "w": "Breitensuchen",
+     "start": 1.358,
+     "end": 2.043
+    },
+    {
+     "w": "genügen.",
+     "start": 2.101,
+     "end": 2.635
+    },
+    {
+     "w": "Ich",
+     "start": 2.961,
+     "end": 3.1
+    },
+    {
+     "w": "lege",
+     "start": 3.158,
+     "end": 3.332
+    },
+    {
+     "w": "die",
+     "start": 3.367,
+     "end": 3.448
+    },
+    {
+     "w": "Ecke",
+     "start": 3.483,
+     "end": 3.646
+    },
+    {
+     "w": "zwölf",
+     "start": 3.715,
+     "end": 4.029
+    },
+    {
+     "w": "auf",
+     "start": 4.145,
+     "end": 4.284
+    },
+    {
+     "w": "null,",
+     "start": 4.4,
+     "end": 4.737
+    },
+    {
+     "w": "null.",
+     "start": 4.888,
+     "end": 5.317
+    },
+    {
+     "w": "Die",
+     "start": 5.492,
+     "end": 5.619
+    },
+    {
+     "w": "erste",
+     "start": 5.666,
+     "end": 5.909
+    },
+    {
+     "w": "Suche",
+     "start": 5.956,
+     "end": 6.211
+    },
+    {
+     "w": "zählt",
+     "start": 6.293,
+     "end": 6.536
+    },
+    {
+     "w": "für",
+     "start": 6.571,
+     "end": 6.676
+    },
+    {
+     "w": "jede",
+     "start": 6.769,
+     "end": 7.059
+    },
+    {
+     "w": "Lampe",
+     "start": 7.117,
+     "end": 7.372
+    },
+    {
+     "w": "die",
+     "start": 7.407,
+     "end": 7.488
+    },
+    {
+     "w": "Schritte",
+     "start": 7.535,
+     "end": 7.918
+    },
+    {
+     "w": "bis",
+     "start": 8.034,
+     "end": 8.266
+    },
+    {
+     "w": "zur",
+     "start": 8.382,
+     "end": 8.51
+    },
+    {
+     "w": "Zwölf.",
+     "start": 8.568,
+     "end": 9.125
+    },
+    {
+     "w": "Die",
+     "start": 9.276,
+     "end": 9.404
+    },
+    {
+     "w": "zweite",
+     "start": 9.451,
+     "end": 9.892
+    },
+    {
+     "w": "zählt",
+     "start": 10.101,
+     "end": 10.356
+    },
+    {
+     "w": "die",
+     "start": 10.379,
+     "end": 10.461
+    },
+    {
+     "w": "Schritte",
+     "start": 10.507,
+     "end": 10.902
+    },
+    {
+     "w": "bis",
+     "start": 11.111,
+     "end": 11.331
+    },
+    {
+     "w": "zur",
+     "start": 11.389,
+     "end": 11.505
+    },
+    {
+     "w": "benachbarten",
+     "start": 11.54,
+     "end": 12.156
+    },
+    {
+     "w": "Ecke",
+     "start": 12.237,
+     "end": 12.492
+    },
+    {
+     "w": "einundzwanzig.",
+     "start": 12.701,
+     "end": 13.7
+    },
+    {
+     "w": "Im",
+     "start": 13.909,
+     "end": 14.06
+    },
+    {
+     "w": "Gitter",
+     "start": 14.118,
+     "end": 14.35
+    },
+    {
+     "w": "ist",
+     "start": 14.408,
+     "end": 14.513
+    },
+    {
+     "w": "der",
+     "start": 14.536,
+     "end": 14.617
+    },
+    {
+     "w": "Weg",
+     "start": 14.675,
+     "end": 14.849
+    },
+    {
+     "w": "genau",
+     "start": 14.872,
+     "end": 15.186
+    },
+    {
+     "w": "x",
+     "start": 15.36,
+     "end": 15.441
+    },
+    {
+     "w": "plus",
+     "start": 15.511,
+     "end": 15.708
+    },
+    {
+     "w": "y",
+     "start": 15.859,
+     "end": 16.033
+    },
+    {
+     "w": "lang,",
+     "start": 16.242,
+     "end": 16.568
+    },
+    {
+     "w": "zur",
+     "start": 16.776,
+     "end": 16.916
+    },
+    {
+     "w": "anderen",
+     "start": 16.939,
+     "end": 17.206
+    },
+    {
+     "w": "Ecke",
+     "start": 17.276,
+     "end": 17.589
+    },
+    {
+     "w": "vier",
+     "start": 17.717,
+     "end": 18.088
+    },
+    {
+     "w": "minus",
+     "start": 18.181,
+     "end": 18.541
+    },
+    {
+     "w": "x",
+     "start": 18.75,
+     "end": 18.831
+    },
+    {
+     "w": "plus",
+     "start": 18.866,
+     "end": 19.052
+    },
+    {
+     "w": "y.",
+     "start": 19.296,
+     "end": 19.586
+    },
+    {
+     "w": "Daraus",
+     "start": 19.83,
+     "end": 20.19
+    },
+    {
+     "w": "folgen",
+     "start": 20.248,
+     "end": 20.561
+    },
+    {
+     "w": "x",
+     "start": 20.805,
+     "end": 20.921
+    },
+    {
+     "w": "und",
+     "start": 21.072,
+     "end": 21.351
+    },
+    {
+     "w": "y.",
+     "start": 21.792,
+     "end": 22.268
+    },
+    {
+     "w": "Lampe",
+     "start": 22.593,
+     "end": 22.872
+    },
+    {
+     "w": "neunzehn",
+     "start": 22.918,
+     "end": 23.301
+    },
+    {
+     "w": "ist",
+     "start": 23.371,
+     "end": 23.557
+    },
+    {
+     "w": "sieben",
+     "start": 23.626,
+     "end": 23.882
+    },
+    {
+     "w": "Schritte",
+     "start": 23.905,
+     "end": 24.184
+    },
+    {
+     "w": "von",
+     "start": 24.218,
+     "end": 24.335
+    },
+    {
+     "w": "der",
+     "start": 24.369,
+     "end": 24.451
+    },
+    {
+     "w": "Zwölf",
+     "start": 24.52,
+     "end": 24.811
+    },
+    {
+     "w": "entfernt",
+     "start": 24.88,
+     "end": 25.333
+    },
+    {
+     "w": "und",
+     "start": 25.577,
+     "end": 25.774
+    },
+    {
+     "w": "drei",
+     "start": 25.89,
+     "end": 26.227
+    },
+    {
+     "w": "von",
+     "start": 26.297,
+     "end": 26.471
+    },
+    {
+     "w": "der",
+     "start": 26.506,
+     "end": 26.587
+    },
+    {
+     "w": "Einundzwanzig.",
+     "start": 26.668,
+     "end": 27.527
+    },
+    {
+     "w": "Also",
+     "start": 27.852,
+     "end": 28.073
+    },
+    {
+     "w": "x",
+     "start": 28.247,
+     "end": 28.328
+    },
+    {
+     "w": "gleich",
+     "start": 28.537,
+     "end": 28.793
+    },
+    {
+     "w": "vier",
+     "start": 28.839,
+     "end": 29.095
+    },
+    {
+     "w": "und",
+     "start": 29.304,
+     "end": 29.513
+    },
+    {
+     "w": "y",
+     "start": 29.64,
+     "end": 29.849
+    },
+    {
+     "w": "gleich",
+     "start": 30.023,
+     "end": 30.302
+    },
+    {
+     "w": "drei.",
+     "start": 30.349,
+     "end": 30.883
+    }
+   ]
+  },
+  {
+   "id": "orient",
+   "file": "orient.mp3",
+   "hash": "9362b1335446aeda",
+   "duration": 23.159,
+   "words": [
+    {
+     "w": "Mein",
+     "start": 0,
+     "end": 0.232
+    },
+    {
+     "w": "ausgelegtes",
+     "start": 0.325,
+     "end": 0.848
+    },
+    {
+     "w": "Netz",
+     "start": 0.906,
+     "end": 1.149
+    },
+    {
+     "w": "stimmt",
+     "start": 1.3,
+     "end": 1.591
+    },
+    {
+     "w": "bis",
+     "start": 1.614,
+     "end": 1.73
+    },
+    {
+     "w": "auf",
+     "start": 1.788,
+     "end": 1.904
+    },
+    {
+     "w": "Drehen",
+     "start": 1.985,
+     "end": 2.287
+    },
+    {
+     "w": "und",
+     "start": 2.357,
+     "end": 2.438
+    },
+    {
+     "w": "Spiegeln.",
+     "start": 2.496,
+     "end": 3.111
+    },
+    {
+     "w": "Ein",
+     "start": 3.286,
+     "end": 3.39
+    },
+    {
+     "w": "Quadrat",
+     "start": 3.448,
+     "end": 3.959
+    },
+    {
+     "w": "hat",
+     "start": 4.133,
+     "end": 4.296
+    },
+    {
+     "w": "genau",
+     "start": 4.354,
+     "end": 4.609
+    },
+    {
+     "w": "acht",
+     "start": 4.76,
+     "end": 5.05
+    },
+    {
+     "w": "solche",
+     "start": 5.143,
+     "end": 5.503
+    },
+    {
+     "w": "Lagen:",
+     "start": 5.561,
+     "end": 6.072
+    },
+    {
+     "w": "vier",
+     "start": 6.2,
+     "end": 6.467
+    },
+    {
+     "w": "Drehungen,",
+     "start": 6.502,
+     "end": 7.14
+    },
+    {
+     "w": "jede",
+     "start": 7.349,
+     "end": 7.628
+    },
+    {
+     "w": "auch",
+     "start": 7.697,
+     "end": 7.86
+    },
+    {
+     "w": "gespiegelt.",
+     "start": 7.906,
+     "end": 8.568
+    },
+    {
+     "w": "Ich",
+     "start": 8.742,
+     "end": 8.893
+    },
+    {
+     "w": "probiere",
+     "start": 8.94,
+     "end": 9.3
+    },
+    {
+     "w": "alle",
+     "start": 9.358,
+     "end": 9.567
+    },
+    {
+     "w": "acht.",
+     "start": 9.636,
+     "end": 10.043
+    },
+    {
+     "w": "Die",
+     "start": 10.194,
+     "end": 10.321
+    },
+    {
+     "w": "Zwölf",
+     "start": 10.368,
+     "end": 10.67
+    },
+    {
+     "w": "schiebe",
+     "start": 10.844,
+     "end": 11.111
+    },
+    {
+     "w": "ich",
+     "start": 11.134,
+     "end": 11.204
+    },
+    {
+     "w": "jedes",
+     "start": 11.273,
+     "end": 11.494
+    },
+    {
+     "w": "Mal",
+     "start": 11.54,
+     "end": 11.668
+    },
+    {
+     "w": "auf",
+     "start": 11.714,
+     "end": 11.796
+    },
+    {
+     "w": "zwanzig,",
+     "start": 11.877,
+     "end": 12.434
+    },
+    {
+     "w": "zwanzig",
+     "start": 12.55,
+     "end": 13.154
+    },
+    {
+     "w": "und",
+     "start": 13.328,
+     "end": 13.468
+    },
+    {
+     "w": "prüfe,",
+     "start": 13.502,
+     "end": 13.944
+    },
+    {
+     "w": "ob",
+     "start": 14.095,
+     "end": 14.222
+    },
+    {
+     "w": "die",
+     "start": 14.28,
+     "end": 14.361
+    },
+    {
+     "w": "Vierzig",
+     "start": 14.419,
+     "end": 14.837
+    },
+    {
+     "w": "und",
+     "start": 14.988,
+     "end": 15.139
+    },
+    {
+     "w": "die",
+     "start": 15.162,
+     "end": 15.244
+    },
+    {
+     "w": "Fünf",
+     "start": 15.302,
+     "end": 15.58
+    },
+    {
+     "w": "dann",
+     "start": 15.731,
+     "end": 15.917
+    },
+    {
+     "w": "auf",
+     "start": 15.963,
+     "end": 16.045
+    },
+    {
+     "w": "ihren",
+     "start": 16.091,
+     "end": 16.265
+    },
+    {
+     "w": "Plätzen",
+     "start": 16.312,
+     "end": 16.683
+    },
+    {
+     "w": "landen.",
+     "start": 16.753,
+     "end": 17.159
+    },
+    {
+     "w": "Genau",
+     "start": 17.252,
+     "end": 17.554
+    },
+    {
+     "w": "eine",
+     "start": 17.635,
+     "end": 17.937
+    },
+    {
+     "w": "Lage",
+     "start": 17.983,
+     "end": 18.25
+    },
+    {
+     "w": "passt.",
+     "start": 18.297,
+     "end": 18.727
+    },
+    {
+     "w": "In",
+     "start": 19.052,
+     "end": 19.191
+    },
+    {
+     "w": "ihr",
+     "start": 19.249,
+     "end": 19.377
+    },
+    {
+     "w": "liegt",
+     "start": 19.423,
+     "end": 19.667
+    },
+    {
+     "w": "Lampe",
+     "start": 19.841,
+     "end": 20.294
+    },
+    {
+     "w": "neunzehn",
+     "start": 20.468,
+     "end": 20.909
+    },
+    {
+     "w": "bei",
+     "start": 20.956,
+     "end": 21.072
+    },
+    {
+     "w": "siebzehn,",
+     "start": 21.118,
+     "end": 21.699
+    },
+    {
+     "w": "sechzehn.",
+     "start": 21.908,
+     "end": 22.709
+    }
+   ]
+  },
+  {
+   "id": "traps",
+   "file": "traps.mp3",
+   "hash": "8aa2999cc43c49dc",
+   "duration": 30.961,
+   "words": [
+    {
+     "w": "Vierte",
+     "start": 0,
+     "end": 0.348
+    },
+    {
+     "w": "Lehre,",
+     "start": 0.395,
+     "end": 0.859
+    },
+    {
+     "w": "die",
+     "start": 0.929,
+     "end": 1.126
+    },
+    {
+     "w": "Fallen.",
+     "start": 1.207,
+     "end": 1.718
+    },
+    {
+     "w": "Liegen",
+     "start": 1.962,
+     "end": 2.229
+    },
+    {
+     "w": "alle",
+     "start": 2.299,
+     "end": 2.45
+    },
+    {
+     "w": "drei",
+     "start": 2.485,
+     "end": 2.659
+    },
+    {
+     "w": "Anker",
+     "start": 2.728,
+     "end": 3.019
+    },
+    {
+     "w": "in",
+     "start": 3.065,
+     "end": 3.135
+    },
+    {
+     "w": "einer",
+     "start": 3.193,
+     "end": 3.379
+    },
+    {
+     "w": "Reihe,",
+     "start": 3.413,
+     "end": 3.843
+    },
+    {
+     "w": "passen",
+     "start": 3.971,
+     "end": 4.272
+    },
+    {
+     "w": "zwei",
+     "start": 4.319,
+     "end": 4.551
+    },
+    {
+     "w": "Lagen,",
+     "start": 4.621,
+     "end": 5.097
+    },
+    {
+     "w": "das",
+     "start": 5.213,
+     "end": 5.399
+    },
+    {
+     "w": "Netz",
+     "start": 5.468,
+     "end": 5.735
+    },
+    {
+     "w": "und",
+     "start": 5.979,
+     "end": 6.153
+    },
+    {
+     "w": "sein",
+     "start": 6.2,
+     "end": 6.339
+    },
+    {
+     "w": "Spiegelbild.",
+     "start": 6.385,
+     "end": 7.117
+    },
+    {
+     "w": "Mein",
+     "start": 7.442,
+     "end": 7.605
+    },
+    {
+     "w": "Code",
+     "start": 7.663,
+     "end": 7.883
+    },
+    {
+     "w": "prüft",
+     "start": 7.906,
+     "end": 8.22
+    },
+    {
+     "w": "das",
+     "start": 8.243,
+     "end": 8.417
+    },
+    {
+     "w": "und",
+     "start": 8.487,
+     "end": 8.591
+    },
+    {
+     "w": "meldet",
+     "start": 8.661,
+     "end": 8.951
+    },
+    {
+     "w": "es,",
+     "start": 8.986,
+     "end": 9.218
+    },
+    {
+     "w": "statt",
+     "start": 9.288,
+     "end": 9.532
+    },
+    {
+     "w": "zu",
+     "start": 9.567,
+     "end": 9.671
+    },
+    {
+     "w": "raten.",
+     "start": 9.752,
+     "end": 10.228
+    },
+    {
+     "w": "Bei",
+     "start": 10.379,
+     "end": 10.519
+    },
+    {
+     "w": "gerader",
+     "start": 10.553,
+     "end": 10.937
+    },
+    {
+     "w": "Seitenlänge",
+     "start": 10.983,
+     "end": 11.598
+    },
+    {
+     "w": "gibt",
+     "start": 11.773,
+     "end": 11.993
+    },
+    {
+     "w": "es",
+     "start": 12.028,
+     "end": 12.098
+    },
+    {
+     "w": "keine",
+     "start": 12.167,
+     "end": 12.388
+    },
+    {
+     "w": "einzelne",
+     "start": 12.457,
+     "end": 12.887
+    },
+    {
+     "w": "Mitte.",
+     "start": 12.934,
+     "end": 13.386
+    },
+    {
+     "w": "Und",
+     "start": 13.444,
+     "end": 13.595
+    },
+    {
+     "w": "meine",
+     "start": 13.92,
+     "end": 14.14
+    },
+    {
+     "w": "erste",
+     "start": 14.21,
+     "end": 14.431
+    },
+    {
+     "w": "Idee",
+     "start": 14.477,
+     "end": 14.895
+    },
+    {
+     "w": "war",
+     "start": 15.046,
+     "end": 15.209
+    },
+    {
+     "w": "eine",
+     "start": 15.243,
+     "end": 15.383
+    },
+    {
+     "w": "falsche",
+     "start": 15.452,
+     "end": 15.812
+    },
+    {
+     "w": "Fährte:",
+     "start": 15.87,
+     "end": 16.381
+    },
+    {
+     "w": "von",
+     "start": 16.532,
+     "end": 16.706
+    },
+    {
+     "w": "jeder",
+     "start": 16.776,
+     "end": 16.973
+    },
+    {
+     "w": "Lampe",
+     "start": 17.02,
+     "end": 17.298
+    },
+    {
+     "w": "aus",
+     "start": 17.333,
+     "end": 17.507
+    },
+    {
+     "w": "suchen",
+     "start": 17.531,
+     "end": 17.937
+    },
+    {
+     "w": "und",
+     "start": 18.146,
+     "end": 18.378
+    },
+    {
+     "w": "die",
+     "start": 18.471,
+     "end": 18.61
+    },
+    {
+     "w": "nehmen,",
+     "start": 18.668,
+     "end": 19.017
+    },
+    {
+     "w": "deren",
+     "start": 19.04,
+     "end": 19.272
+    },
+    {
+     "w": "weiteste",
+     "start": 19.33,
+     "end": 19.737
+    },
+    {
+     "w": "Lampe",
+     "start": 19.795,
+     "end": 20.038
+    },
+    {
+     "w": "am",
+     "start": 20.085,
+     "end": 20.189
+    },
+    {
+     "w": "nächsten",
+     "start": 20.247,
+     "end": 20.549
+    },
+    {
+     "w": "liegt.",
+     "start": 20.596,
+     "end": 20.99
+    },
+    {
+     "w": "Das",
+     "start": 21.106,
+     "end": 21.315
+    },
+    {
+     "w": "stimmt,",
+     "start": 21.339,
+     "end": 21.791
+    },
+    {
+     "w": "kostet",
+     "start": 21.966,
+     "end": 22.326
+    },
+    {
+     "w": "aber",
+     "start": 22.372,
+     "end": 22.511
+    },
+    {
+     "w": "quadratisch",
+     "start": 22.546,
+     "end": 23.08
+    },
+    {
+     "w": "viel",
+     "start": 23.161,
+     "end": 23.394
+    },
+    {
+     "w": "Zeit.",
+     "start": 23.475,
+     "end": 23.904
+    },
+    {
+     "w": "Ich",
+     "start": 24.183,
+     "end": 24.311
+    },
+    {
+     "w": "nutze",
+     "start": 24.369,
+     "end": 24.601
+    },
+    {
+     "w": "es",
+     "start": 24.636,
+     "end": 24.717
+    },
+    {
+     "w": "nur",
+     "start": 24.775,
+     "end": 24.868
+    },
+    {
+     "w": "noch",
+     "start": 24.891,
+     "end": 25.031
+    },
+    {
+     "w": "als",
+     "start": 25.065,
+     "end": 25.193
+    },
+    {
+     "w": "Gegenprobe:",
+     "start": 25.274,
+     "end": 26.11
+    },
+    {
+     "w": "Von",
+     "start": 26.319,
+     "end": 26.47
+    },
+    {
+     "w": "meiner",
+     "start": 26.505,
+     "end": 26.691
+    },
+    {
+     "w": "Mitte",
+     "start": 26.737,
+     "end": 26.946
+    },
+    {
+     "w": "aus",
+     "start": 27.016,
+     "end": 27.283
+    },
+    {
+     "w": "ist",
+     "start": 27.492,
+     "end": 27.666
+    },
+    {
+     "w": "die",
+     "start": 27.689,
+     "end": 27.771
+    },
+    {
+     "w": "weiteste",
+     "start": 27.829,
+     "end": 28.258
+    },
+    {
+     "w": "Lampe",
+     "start": 28.316,
+     "end": 28.583
+    },
+    {
+     "w": "genau",
+     "start": 28.63,
+     "end": 28.908
+    },
+    {
+     "w": "vierzig",
+     "start": 28.99,
+     "end": 29.373
+    },
+    {
+     "w": "Schritte",
+     "start": 29.408,
+     "end": 29.709
+    },
+    {
+     "w": "entfernt.",
+     "start": 29.768,
+     "end": 30.511
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "file": "outro.mp3",
+   "hash": "9d8a12e1cc335d99",
+   "duration": 10.481,
+   "words": [
+    {
+     "w": "Zwei",
+     "start": 0,
+     "end": 0.383
+    },
+    {
+     "w": "Sterne",
+     "start": 0.441,
+     "end": 0.778
+    },
+    {
+     "w": "für",
+     "start": 0.824,
+     "end": 0.94
+    },
+    {
+     "w": "Tag",
+     "start": 0.987,
+     "end": 1.231
+    },
+    {
+     "w": "sechs.",
+     "start": 1.289,
+     "end": 1.753
+    },
+    {
+     "w": "Die",
+     "start": 2.357,
+     "end": 2.496
+    },
+    {
+     "w": "Lehre",
+     "start": 2.554,
+     "end": 2.821
+    },
+    {
+     "w": "des",
+     "start": 2.868,
+     "end": 2.972
+    },
+    {
+     "w": "Tages:",
+     "start": 3.03,
+     "end": 3.576
+    },
+    {
+     "w": "Oft",
+     "start": 3.82,
+     "end": 4.075
+    },
+    {
+     "w": "muss",
+     "start": 4.122,
+     "end": 4.261
+    },
+    {
+     "w": "man",
+     "start": 4.307,
+     "end": 4.412
+    },
+    {
+     "w": "ein",
+     "start": 4.458,
+     "end": 4.54
+    },
+    {
+     "w": "Knäuel",
+     "start": 4.609,
+     "end": 4.957
+    },
+    {
+     "w": "gar",
+     "start": 5.016,
+     "end": 5.155
+    },
+    {
+     "w": "nicht",
+     "start": 5.19,
+     "end": 5.329
+    },
+    {
+     "w": "entwirren.",
+     "start": 5.387,
+     "end": 5.944
+    },
+    {
+     "w": "Zählen",
+     "start": 6.223,
+     "end": 6.583
+    },
+    {
+     "w": "und",
+     "start": 6.664,
+     "end": 6.745
+    },
+    {
+     "w": "Abstände",
+     "start": 6.827,
+     "end": 7.384
+    },
+    {
+     "w": "messen",
+     "start": 7.558,
+     "end": 7.895
+    },
+    {
+     "w": "verraten",
+     "start": 7.953,
+     "end": 8.382
+    },
+    {
+     "w": "genug.",
+     "start": 8.429,
+     "end": 8.905
+    },
+    {
+     "w": "Bis",
+     "start": 9.079,
+     "end": 9.311
+    },
+    {
+     "w": "morgen!",
+     "start": 9.404,
+     "end": 10.031
+    }
+   ]
+  }
+ ]
+}
