@@ -12,7 +12,7 @@ export const meta = {
  *   note:  KEY is wanted. MILL is known; OAK and WELL hang off MILL; HILL is never
  *          described, WELL twice, and STONE/FOG only describe each other.
  *          Propagation rounds: MILL → OAK, WELL → KEY, HILL.  KEY = 170,170, HILL = 300,120.
- *   ring:  CHEST is wanted. Every line has two unknowns, so propagation is stuck.
+ *   ring:  CHEST is wanted. No line has exactly one unknown, so propagation is stuck.
  *          Solved together: TOWER = 8,9 · GATE = 12,11 · CHEST = 4,11.
  *   thirds: M = (2P + R) / 3 = 1/3, 2/3.
  *   real:  numbers from my real note (no input in the repo, only counts).
@@ -79,8 +79,8 @@ export const segments = [
     },
     overlayAt: 0.08,
     text: {
-      de: 'Teil eins in meinen Worten: Ein Hinweis nennt entweder feste Koordinaten. Oder er sagt, wie weit ein Ort von einem anderen entfernt ist, etwa vierzig nach rechts und zwanzig nach oben. Oder er sagt, dass ein Ort genau in der Mitte zwischen zwei anderen liegt. Auf meinem Film-Zettel stehen sieben Zeilen. Gesucht ist der Ort KEY.',
-      en: 'Part one in my own words: a clue either gives fixed coordinates. Or it says how far one place is from another, say forty to the right and twenty up. Or it says that a place lies exactly halfway between two others. My film note has seven lines. The place I am looking for is KEY.',
+      de: 'Teil eins in meinen Worten: Ein Hinweis nennt entweder feste Koordinaten. Oder er sagt, wie weit ein Ort von einem anderen entfernt ist, etwa vierzig nach rechts und zwanzig nach unten. Oder er sagt, dass ein Ort genau in der Mitte zwischen zwei anderen liegt. Auf meinem Film-Zettel stehen sieben Zeilen. Gesucht ist der Ort KEY.',
+      en: 'Part one in my own words: a clue either gives fixed coordinates. Or it says how far one place is from another, say forty to the right and twenty down. Or it says that a place lies exactly halfway between two others. My film note has seven lines. The place I am looking for is KEY.',
     },
   },
   {
@@ -113,8 +113,8 @@ export const segments = [
     id: 'part2',
     scene: 'part2',
     overlay: {
-      de: '<div class="kicker">Teil 2</div><h2>Ein Ort, den keine Welle erreicht</h2><p>Jede Zeile hat zwei Unbekannte.</p>',
-      en: '<div class="kicker">Part 2</div><h2>A place no wave reaches</h2><p>Every line has two unknowns.</p>',
+      de: '<div class="kicker">Teil 2</div><h2>Ein Ort, den keine Welle erreicht</h2><p>Kein Hinweis hat nur eine Unbekannte.</p>',
+      en: '<div class="kicker">Part 2</div><h2>A place no wave reaches</h2><p>No clue has just one unknown.</p>',
     },
     overlayAt: 0.1,
     text: {

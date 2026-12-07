@@ -198,288 +198,288 @@
   {
    "id": "task",
    "file": "task.mp3",
-   "hash": "1d460c8af32a6c3c",
-   "duration": 20.884,
+   "hash": "6335d13652c4d676",
+   "duration": 21.487,
    "words": [
     {
      "w": "Teil",
      "start": 0,
-     "end": 0.279
+     "end": 0.302
     },
     {
      "w": "eins",
-     "start": 0.348,
-     "end": 0.592
+     "start": 0.383,
+     "end": 0.673
     },
     {
      "w": "in",
-     "start": 0.673,
-     "end": 0.72
+     "start": 0.731,
+     "end": 0.824
     },
     {
      "w": "meinen",
-     "start": 0.778,
-     "end": 1.01
+     "start": 0.882,
+     "end": 1.115
     },
     {
      "w": "Worten:",
-     "start": 1.068,
-     "end": 1.579
+     "start": 1.173,
+     "end": 1.672
     },
     {
      "w": "Ein",
-     "start": 1.823,
-     "end": 1.974
+     "start": 1.753,
+     "end": 1.892
     },
     {
      "w": "Hinweis",
-     "start": 2.032,
-     "end": 2.438
+     "start": 1.962,
+     "end": 2.38
     },
     {
      "w": "nennt",
-     "start": 2.647,
-     "end": 2.914
+     "start": 2.461,
+     "end": 2.647
     },
     {
      "w": "entweder",
-     "start": 2.984,
-     "end": 3.39
+     "start": 2.728,
+     "end": 3.111
     },
     {
      "w": "feste",
-     "start": 3.506,
-     "end": 3.866
+     "start": 3.193,
+     "end": 3.506
     },
     {
      "w": "Koordinaten.",
-     "start": 3.947,
-     "end": 4.748
+     "start": 3.564,
+     "end": 4.365
     },
     {
      "w": "Oder",
-     "start": 4.923,
-     "end": 5.236
+     "start": 4.609,
+     "end": 4.911
     },
     {
      "w": "er",
-     "start": 5.515,
-     "end": 5.654
+     "start": 5.19,
+     "end": 5.329
     },
     {
      "w": "sagt,",
-     "start": 5.7,
-     "end": 6.084
+     "start": 5.375,
+     "end": 5.735
     },
     {
      "w": "wie",
-     "start": 6.235,
-     "end": 6.385
+     "start": 5.782,
+     "end": 5.944
     },
     {
      "w": "weit",
-     "start": 6.444,
-     "end": 6.676
+     "start": 6.014,
+     "end": 6.235
     },
     {
      "w": "ein",
-     "start": 6.745,
-     "end": 6.861
+     "start": 6.304,
+     "end": 6.409
     },
     {
      "w": "Ort",
-     "start": 6.943,
-     "end": 7.163
+     "start": 6.525,
+     "end": 6.734
     },
     {
      "w": "von",
-     "start": 7.245,
-     "end": 7.407
+     "start": 6.908,
+     "end": 7.094
     },
     {
      "w": "einem",
-     "start": 7.454,
-     "end": 7.616
+     "start": 7.14,
+     "end": 7.314
     },
     {
      "w": "anderen",
-     "start": 7.686,
-     "end": 8.011
+     "start": 7.396,
+     "end": 7.732
     },
     {
      "w": "entfernt",
-     "start": 8.069,
-     "end": 8.475
+     "start": 7.79,
+     "end": 8.22
     },
     {
      "w": "ist,",
-     "start": 8.533,
-     "end": 8.742
+     "start": 8.278,
+     "end": 8.557
     },
     {
      "w": "etwa",
-     "start": 8.777,
+     "start": 8.638,
      "end": 9.056
     },
     {
      "w": "vierzig",
-     "start": 9.137,
-     "end": 9.543
+     "start": 9.125,
+     "end": 9.532
     },
     {
      "w": "nach",
-     "start": 9.59,
-     "end": 9.741
+     "start": 9.567,
+     "end": 9.706
     },
     {
      "w": "rechts",
-     "start": 9.81,
-     "end": 10.136
+     "start": 9.741,
+     "end": 10.112
     },
     {
      "w": "und",
-     "start": 10.31,
-     "end": 10.461
+     "start": 10.321,
+     "end": 10.472
     },
     {
      "w": "zwanzig",
-     "start": 10.495,
-     "end": 10.937
+     "start": 10.507,
+     "end": 10.948
     },
     {
      "w": "nach",
-     "start": 10.971,
-     "end": 11.099
+     "start": 10.983,
+     "end": 11.111
     },
     {
-     "w": "oben.",
-     "start": 11.169,
-     "end": 11.552
+     "w": "unten.",
+     "start": 11.18,
+     "end": 11.622
     },
     {
      "w": "Oder",
-     "start": 11.726,
-     "end": 11.97
+     "start": 11.831,
+     "end": 12.121
     },
     {
      "w": "er",
-     "start": 11.993,
-     "end": 12.063
+     "start": 12.399,
+     "end": 12.539
     },
     {
      "w": "sagt,",
-     "start": 12.098,
-     "end": 12.458
+     "start": 12.597,
+     "end": 12.98
     },
     {
      "w": "dass",
-     "start": 12.585,
-     "end": 12.759
+     "start": 13.131,
+     "end": 13.293
     },
     {
      "w": "ein",
-     "start": 12.806,
-     "end": 12.887
+     "start": 13.328,
+     "end": 13.41
     },
     {
      "w": "Ort",
-     "start": 12.98,
-     "end": 13.201
+     "start": 13.502,
+     "end": 13.735
     },
     {
      "w": "genau",
-     "start": 13.259,
-     "end": 13.618
+     "start": 13.886,
+     "end": 14.199
     },
     {
      "w": "in",
-     "start": 13.7,
-     "end": 13.781
+     "start": 14.269,
+     "end": 14.327
     },
     {
      "w": "der",
-     "start": 13.816,
-     "end": 13.909
+     "start": 14.362,
+     "end": 14.443
     },
     {
      "w": "Mitte",
-     "start": 13.956,
-     "end": 14.211
+     "start": 14.489,
+     "end": 14.768
     },
     {
      "w": "zwischen",
-     "start": 14.281,
-     "end": 14.594
+     "start": 14.838,
+     "end": 15.163
     },
     {
      "w": "zwei",
-     "start": 14.629,
-     "end": 14.861
+     "start": 15.198,
+     "end": 15.372
     },
     {
      "w": "anderen",
-     "start": 14.931,
-     "end": 15.279
+     "start": 15.43,
+     "end": 15.767
     },
     {
      "w": "liegt.",
-     "start": 15.337,
-     "end": 15.732
+     "start": 15.813,
+     "end": 16.173
     },
     {
      "w": "Auf",
-     "start": 15.883,
-     "end": 16.011
+     "start": 16.417,
+     "end": 16.556
     },
     {
      "w": "meinem",
-     "start": 16.08,
-     "end": 16.278
+     "start": 16.614,
+     "end": 16.8
     },
     {
      "w": "Film-Zettel",
-     "start": 16.347,
-     "end": 16.905
+     "start": 16.858,
+     "end": 17.45
     },
     {
      "w": "stehen",
-     "start": 16.963,
-     "end": 17.218
+     "start": 17.508,
+     "end": 17.787
     },
     {
      "w": "sieben",
-     "start": 17.288,
-     "end": 17.59
+     "start": 17.845,
+     "end": 18.135
     },
     {
      "w": "Zeilen.",
-     "start": 17.648,
-     "end": 18.17
+     "start": 18.205,
+     "end": 18.681
     },
     {
      "w": "Gesucht",
-     "start": 18.344,
-     "end": 18.774
+     "start": 18.855,
+     "end": 19.296
     },
     {
      "w": "ist",
-     "start": 18.867,
-     "end": 19.052
+     "start": 19.424,
+     "end": 19.609
     },
     {
      "w": "der",
-     "start": 19.076,
-     "end": 19.157
+     "start": 19.633,
+     "end": 19.749
     },
     {
      "w": "Ort",
-     "start": 19.227,
-     "end": 19.505
+     "start": 19.83,
+     "end": 20.097
     },
     {
      "w": "KEY.",
-     "start": 19.679,
-     "end": 20.434
+     "start": 20.376,
+     "end": 21.037
     }
    ]
   },

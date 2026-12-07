@@ -426,7 +426,7 @@ export function createWorld({ THREE, scene, camera, renderer, script }) {
       tag(tower, name('TOWER', solving), solving >= 1 ? '#7cf29a' : '#8c96aa');
       tag(chestPos, name('CHEST', chest), chest >= 1 ? '#f2b544' : '#8c96aa');
       if (sceneKey === 'part2') {
-        if (p > 0.45) caption(L(lang, '2 Unbekannte je Zeile', '2 unknowns per line'), '#ff8a7a');
+        if (p > 0.45) caption(L(lang, 'nie nur 1 Unbekannte', 'never just 1 unknown'), '#ff8a7a');
       } else if (p < 0.45) {
         caption('G + T = 20,20', '#c59bff', 1, 1, 0);
         caption('G − T = 4,2', '#6fb6ff', 1, 1, 1);
@@ -448,7 +448,8 @@ export function createWorld({ THREE, scene, camera, renderer, script }) {
         b.position.set((i - 1) * 2.6, 0, 0);
         b.scale.set(1, h, 1);
         if (g > 0) {
-          label(String(Math.round(val * g)), v((i - 1) * 2.6, h + 1.1, 0), colors[i], 0.8, g);
+          label(String(g >= 1 ? val : Math.round((val * g) / 25) * 25), // steps of 25: few textures
+             v((i - 1) * 2.6, h + 1.1, 0), colors[i], 0.8, g);
           label(names[i], v((i - 1) * 2.6, h + 0.45, 0), colors[i], 0.5, g);
         }
       });
