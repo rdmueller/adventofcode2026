@@ -63,18 +63,35 @@ const add = (p, q, f = 1n) => {
 };
 const offset = (c) => point(c.dx, c.dy);
 const half = (p) => point(p.x, p.y, p.k + 1);
-const twice = (p) => (p.k > 0 ? point(p.x, p.y, p.k - 1) : point(p.x * 2n, p.y * 2n));
 const same = (p, q) => p.x === q.x && p.y === q.y && p.k === q.k;
 
-/** Value a constraint forces on `unknown`, given every other place of it in `pos`. */
+/** A constraint as a linear equation: sum(coef * place) = rhs (coefs are small BigInts). */
+const terms = (c) =>
+  c.kind === 'at' ? { terms: [[c.p, 1n]], rhs: point(c.x, c.y) }
+  : c.kind === 'offset' ? { terms: [[c.p, 1n], [c.from, -1n]], rhs: offset(c) }
+  : { terms: [[c.p, 2n], [c.a, -1n], [c.b, -1n]], rhs: point(0n, 0n) };
+
+const times = (p, n) => point(p.x * n, p.y * n, p.k);
+
+/**
+ * Solves a constraint for `unknown`, given every other place of it in `pos`. A name may occur
+ * more than once ("M is between M and A"), so its coefficients add up: k·u = rhs − Σ others.
+ * Returns undefined when the coefficients cancel (k = 0): the line says nothing about `unknown`.
+ * With `unknown` = null it returns the residual Σ − rhs (for the consistency check).
+ */
 const solveFor = (c, unknown, pos) => {
-  if (c.kind === 'at') return point(c.x, c.y);
-  if (c.kind === 'offset')
-    return unknown === c.p ? add(pos.get(c.from), offset(c)) : add(pos.get(c.p), offset(c), -1n);
-  if (unknown === c.p) return half(add(pos.get(c.a), pos.get(c.b)));
-  if (c.a === c.b) return pos.get(c.p); // M is between A and A  ->  A = M
-  const other = unknown === c.a ? c.b : c.a;
-  return add(twice(pos.get(c.p)), pos.get(other), -1n);
+  const { terms: ts, rhs } = terms(c);
+  let k = 0n;
+  let rest = times(rhs, -1n);
+  for (const [name, coef] of ts) {
+    if (name === unknown) k += coef;
+    else rest = add(rest, times(pos.get(name), coef));
+  }
+  if (unknown === null) return rest;
+  if (k === 0n) return undefined;
+  // k·u + rest = 0  ->  u = −rest / k, with k in {±1, ±2}
+  const u = times(rest, k < 0n ? 1n : -1n);
+  return k === 2n || k === -2n ? half(u) : u;
 };
 
 /** Propagates every constraint; returns Map(name -> exact point) of all places that are determined. */
@@ -97,8 +114,13 @@ export const resolve = (constraints) => {
   };
   const tryConstraint = (c) => {
     const unknown = [...new Set(places(c))].filter((p) => !pos.has(p));
-    if (unknown.length === 1) learn(unknown[0], solveFor(c, unknown[0], pos), c.kind);
-    else if (unknown.length === 0) learn(c.p, solveFor(c, c.p, pos), c.kind); // consistency check
+    if (unknown.length === 1) {
+      const value = solveFor(c, unknown[0], pos);
+      if (value) learn(unknown[0], value, c.kind);
+    } else if (unknown.length === 0) {
+      const r = solveFor(c, null, pos);
+      if (r.x !== 0n || r.y !== 0n) throw new Error(`contradiction at "${c.p}" (${c.kind})`);
+    }
   };
   for (const c of constraints) if (c.kind === 'at') tryConstraint(c);
   for (let i = 0; i < queue.length; i++) for (const c of touching.get(queue[i])) tryConstraint(c);

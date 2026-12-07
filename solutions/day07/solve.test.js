@@ -164,3 +164,14 @@ test('UC-2 a contradiction in y alone is reported', () => {
 test('UC-1 numbers beyond 2^53 stay exact', () => {
   assert.equal(part1('A is at 1,1\nSHOVEL is +9007199254740993,+0 from A'), '9007199254740994,1');
 });
+
+test('UC-1 a place on both sides of a midpoint: M between M and A means M = A', () => {
+  assert.equal(part1('A is at 5,-2\nSHOVEL is between SHOVEL and A'), '5,-2');
+  assert.equal(part2('A is at 5,-2\nX is between X and A'), '5,-2');
+});
+
+test('UC-1 a place offset from itself says nothing new (or contradicts)', () => {
+  assert.equal(part1('SHOVEL is +0,+0 from SHOVEL\nSHOVEL is at 1,1'), '1,1');
+  assert.throws(() => part1('SHOVEL is at 1,1\nSHOVEL is +1,+0 from SHOVEL'), /contradiction/);
+  assert.throws(() => part1('SHOVEL is +0,+0 from SHOVEL'), /cannot determine/);
+});
