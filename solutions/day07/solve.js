@@ -32,8 +32,8 @@ const BETWEEN = /^(\w+) is between (\w+) and (\w+)$/;
 
 /** Text -> list of constraints. */
 export const parse = (input) => {
-  // Number('-0') is -0; `+ 0` turns it into a plain 0.
-  const n = (s) => Number(s) + 0;
+  // BigInt: exact at any size, and '-0' simply becomes 0n.
+  const n = (s) => BigInt(s);
   const out = [];
   for (const raw of input.split('\n')) {
     const line = raw.trim();
@@ -61,17 +61,18 @@ const add = (p, q, f = 1n) => {
   const [qx, qy] = lift(q, k);
   return point(px + f * qx, py + f * qy, k);
 };
-const offset = (c) => point(BigInt(c.dx), BigInt(c.dy));
+const offset = (c) => point(c.dx, c.dy);
 const half = (p) => point(p.x, p.y, p.k + 1);
 const twice = (p) => (p.k > 0 ? point(p.x, p.y, p.k - 1) : point(p.x * 2n, p.y * 2n));
 const same = (p, q) => p.x === q.x && p.y === q.y && p.k === q.k;
 
 /** Value a constraint forces on `unknown`, given every other place of it in `pos`. */
 const solveFor = (c, unknown, pos) => {
-  if (c.kind === 'at') return point(BigInt(c.x), BigInt(c.y));
+  if (c.kind === 'at') return point(c.x, c.y);
   if (c.kind === 'offset')
     return unknown === c.p ? add(pos.get(c.from), offset(c)) : add(pos.get(c.p), offset(c), -1n);
   if (unknown === c.p) return half(add(pos.get(c.a), pos.get(c.b)));
+  if (c.a === c.b) return pos.get(c.p); // M is between A and A  ->  A = M
   const other = unknown === c.a ? c.b : c.a;
   return add(twice(pos.get(c.p)), pos.get(other), -1n);
 };
@@ -140,12 +141,12 @@ const equation = (c) => {
   };
   if (c.kind === 'at') {
     put(c.p, 1n);
-    return { coef, x: frac(BigInt(c.x)), y: frac(BigInt(c.y)) };
+    return { coef, x: frac(c.x), y: frac(c.y) };
   }
   if (c.kind === 'offset') {
     put(c.p, 1n); // P - Q = d
     put(c.from, -1n);
-    return { coef, x: frac(BigInt(c.dx)), y: frac(BigInt(c.dy)) };
+    return { coef, x: frac(c.dx), y: frac(c.dy) };
   }
   put(c.p, 2n); // 2M - A - B = 0
   put(c.a, -1n);

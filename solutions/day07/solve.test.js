@@ -23,12 +23,12 @@ test('UC-1 parse reads all three kinds of description, duplicates included (BR-1
   const c = parse(NOTE);
   assert.equal(c.length, 7);
   assert.deepEqual(c[0], { kind: 'between', p: 'KEY', a: 'OAK', b: 'WELL' });
-  assert.deepEqual(c[1], { kind: 'offset', p: 'OAK', dx: 40, dy: -20, from: 'MILL' });
-  assert.deepEqual(c[6], { kind: 'at', p: 'MILL', x: 100, y: 200 });
+  assert.deepEqual(c[1], { kind: 'offset', p: 'OAK', dx: 40n, dy: -20n, from: 'MILL' });
+  assert.deepEqual(c[6], { kind: 'at', p: 'MILL', x: 100n, y: 200n });
 });
 
 test('UC-1 parse accepts signed zero offsets like -0,+0', () => {
-  assert.deepEqual(parse('B is -0,+0 from A')[0], { kind: 'offset', p: 'B', dx: 0, dy: 0, from: 'A' });
+  assert.deepEqual(parse('B is -0,+0 from A')[0], { kind: 'offset', p: 'B', dx: 0n, dy: 0n, from: 'A' });
 });
 
 test('UC-1 parse rejects unreadable lines', () => {
@@ -146,4 +146,21 @@ test('UC-2 film ring and thirds as narrated', async () => {
   for (const [name, at] of Object.entries(data.ringPlaces)) assert.deepEqual(pos.get(name), at.map(String), name);
   assert.equal(part2(data.ring.join('\n').replaceAll('CHEST', 'X')), data.ringPlaces.CHEST.join(','));
   assert.deepEqual(solveSystem(parse(data.thirds.join('\n'))).get('M'), data.thirdsAnswer);
+});
+
+// --- edge cases from the review ---
+test('UC-1 a midpoint of a place with itself pins it: A = M', () => {
+  assert.equal(part1('M is at 3,4\nM is between SHOVEL and SHOVEL'), '3,4');
+});
+
+test('UC-2 a midpoint of a place with itself works in the system too', () => {
+  assert.equal(part2('M is at 3,4\nM is between X and X'), '3,4');
+});
+
+test('UC-2 a contradiction in y alone is reported', () => {
+  assert.throws(() => solveSystem(parse('A is at 0,0\nB is +1,+1 from A\nB is at 1,2')), /contradiction/);
+});
+
+test('UC-1 numbers beyond 2^53 stay exact', () => {
+  assert.equal(part1('A is at 1,1\nSHOVEL is +9007199254740993,+0 from A'), '9007199254740994,1');
 });
