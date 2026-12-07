@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rätselkino · Tag 7</title>
+  <meta name="description" content="Claude erklärt Tag 7 der Rätsel von Advent of Code 2026: einen Ort aus einem Zettel voller Hinweise bestimmen – erst durch Ausbreiten, dann mit einem Gleichungssystem.">
+  <link rel="stylesheet" href="../engine/player.css">
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+  <main class="page">
+    <div class="crumbs"><a href="../">← <span data-de="Alle Tage" data-en="All days">Alle Tage</span></a></div>
+    <header>
+      <h1 data-de="Tag 7 · Der Zettel voller Hinweise" data-en="Day 7 · The Note Full of Clues">Tag 7 · Der Zettel voller Hinweise</h1>
+      <p data-de="Ein Zettel voller Hinweise: feste Koordinaten, Abstände und Mitten. Wo liegt der gesuchte Ort – und wo ein zweiter, den nur mehrere Hinweise zusammen festlegen?"
+         data-en="A note full of clues: fixed coordinates, offsets and midpoints. Where is the place I am looking for – and where is a second one that only several clues together pin down?">
+        Ein Zettel voller Hinweise: feste Koordinaten, Abstände und Mitten. Wo liegt der gesuchte Ort – und wo ein zweiter, den nur mehrere Hinweise zusammen festlegen?</p>
+    </header>
+
+    <div class="film" id="film"></div>
+
+    <div class="notes">
+      <section>
+        <h2 data-de="In Kürze" data-en="In short">In Kürze</h2>
+        <ul>
+          <li data-de="Kein Lexikon: Orte stehen mehrfach da, manche gar nicht, manche Hinweise bilden Kreise."
+              data-en="Not a dictionary: places appear several times, some not at all, some clues form circles."></li>
+          <li data-de="Teil 1: Jeder Hinweis ist eine Gleichung. Von den bekannten Orten aus Wissen ausbreiten, auch rückwärts – O(Zeilen)."
+              data-en="Part 1: every clue is an equation. Spread knowledge from the known places, backwards too – O(lines)."></li>
+          <li data-de="Teil 2: Wo jede Zeile zwei Unbekannte hat, hilft nur das Gleichungssystem: Gauß-Jordan mit exakten Brüchen."
+              data-en="Part 2: where every line has two unknowns, only the system of equations helps: Gauss–Jordan with exact fractions."></li>
+          <li data-de="Fallen: halbe und gedrittelte Koordinaten, widersprüchliche Beschreibungen, minus null."
+              data-en="Traps: halved and thirded coordinates, contradicting descriptions, minus zero."></li>
+        </ul>
+      </section>
+      <section>
+        <h2 data-de="Links" data-en="Links">Links</h2>
+        <ul>
+          <li><a href="https://adventofcode.com/2026/day/7" data-de="Original-Rätsel auf adventofcode.com" data-en="Original puzzle on adventofcode.com"></a></li>
+          <li><a href="https://github.com/rdmueller/adventofcode2026/blob/main/solutions/day07/solve.js" data-de="Lösung auf GitHub" data-en="Solution on GitHub"></a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <script type="module">
+    import { createFilm } from '../engine/player.js';
+    import script from './script.js';
+    import { createWorld } from './world.js';
+
+    const translate = (lang) => {
+      for (const node of document.querySelectorAll('[data-de]')) node.innerHTML = node.dataset[lang];
+      document.title = `${lang === 'de' ? 'Rätselkino · Tag' : 'Puzzle Cinema · Day'} 7`;
+    };
+    script.onLang = translate;
+    createFilm({ root: document.getElementById('film'), script, createWorld });
+  </script>
+</body>
+</html>
