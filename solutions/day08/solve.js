@@ -13,11 +13,12 @@ export const parse = (input) => {
     if (!m) throw new Error(`missing "${key}"`);
     return m[1];
   };
-  return {
-    seed: get('Seed'),
-    start: Number(get('Password start')),
-    length: Number(get('Password length')),
+  const int = (key) => {
+    const n = Number(get(key));
+    if (!Number.isSafeInteger(n) || n < 1) throw new Error(`"${key}" must be a positive integer`);
+    return n;
   };
+  return { seed: get('Seed'), start: int('Password start'), length: int('Password length') };
 };
 
 /** Grow the seed step by step until it has at least minLength letters. */

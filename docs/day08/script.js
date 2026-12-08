@@ -94,7 +94,7 @@ export const segments = [
     overlayAt: 0.1,
     text: {
       de: 'Teil zwei: Das Wort beginnt hundert Billionen Stellen weiter hinten. Dafür bräuchte ich über vierzehn Millionen Schritte und eine Kette von hundert Terabyte. Simulieren geht nicht mehr.',
-      en: 'Part two: the word starts a hundred trillion positions further back. That would take over fourteen million steps and a chain of a hundred terabytes. Simulation is out.',
+      en: 'Part two: the word starts a hundred trillion positions further on. That would take over fourteen million steps and a chain of a hundred terabytes. Simulation is out.',
     },
   },
   {

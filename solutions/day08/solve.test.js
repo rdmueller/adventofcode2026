@@ -16,6 +16,11 @@ test('UC-1 parse reads seed, start and length', () => {
   assert.deepEqual(parse(NOTE), { seed: 'xyz', start: 6, length: 5 });
 });
 
+test('UC-1 parse rejects a start or length that is not a positive integer', () => {
+  assert.throws(() => parse('Seed: xyz\nPassword start: six\nPassword length: 5'), /positive integer/);
+  assert.throws(() => parse('Seed: xyz\nPassword start: 6\nPassword length: 0'), /positive integer/);
+});
+
 test('UC-1 BR-1 the first four steps by hand', () => {
   // xyz -> +x -> +zy -> +zxz -> +zyzx
   assert.equal(extend('xyz', 4), 'xyzx');
@@ -44,6 +49,11 @@ test('UC-1 BR-2 a one-letter seed cannot feed step 2', () => {
 test('UC-2 BR-4 letterAt agrees with the built string on every position', () => {
   const s = extend('xyz', 20000);
   for (let p = 1; p <= s.length; p++) assert.equal(letterAt('xyz', p), s[p - 1], `position ${p}`);
+});
+
+test('UC-2 BR-4 letterAt agrees with the built string for the smallest seed (two letters)', () => {
+  const s = extend('ab', 20000);
+  for (let p = 1; p <= s.length; p++) assert.equal(letterAt('ab', p), s[p - 1], `position ${p}`);
 });
 
 test('UC-2 BR-4 by hand: letter 13 -> letter 4 -> letter 1', () => {

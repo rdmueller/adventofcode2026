@@ -347,7 +347,8 @@ export function createWorld({ THREE, scene, camera, renderer, script }) {
         column((n - N / 2) * 0.2 - 0.1, 0, 0.16, n * 0.07, 0.6, n % 2 ? BLUE : PURPLE, fade);
       }
       if (sceneKey === 'growth') {
-        if (p > 0.15) caption(L(lang, `${shown} Schritte`, `${shown} steps`), '#6fb6ff', 1, 1, 0);
+        const shownStep = shown >= N ? N : Math.floor(shown / 10) * 10; // few caption textures
+        if (p > 0.15) caption(L(lang, `${shownStep} Schritte`, `${shownStep} steps`), '#6fb6ff', 1, 1, 0);
         if (p > 0.72) caption(L(lang, `${group(data.real.letters1, lang)} Buchstaben`, `${group(data.real.letters1, lang)} letters`), '#7cf29a', 1, 1, 1);
         label('N', v((shown - N / 2) * 0.2 - 0.1, shown * 0.07 + 0.5, 0), '#c59bff', 0.45, seg(p, 0.12, 0.2));
       } else {
