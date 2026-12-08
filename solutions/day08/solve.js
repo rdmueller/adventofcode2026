@@ -48,22 +48,28 @@ export const OFFSET = 100_000_000_000_000;
 /** Letters after n steps. */
 const lengthAfter = (seedLength, n) => seedLength + (n * (n + 1)) / 2;
 
-/** The letter at 1-based position p of the endlessly grown string. */
-export const letterAt = (seed, p) => {
+/** Positions a letter is copied from, from p back to its seed letter (p first). */
+export const trail = (seed, p) => {
   if (!Number.isSafeInteger(p)) throw new Error(`position ${p} is not a safe integer`);
   if (p < 1) throw new Error(`position ${p} must be at least 1`);
   // Step n reads letters n..2n-1. Two seed letters suffice for every step.
   if (seed.length < 2 && p > seed.length + 1) throw new Error('seed too short for step 2');
+  const hops = [p];
   while (p > seed.length) {
-    // Smallest n with lengthAfter(n) >= p: estimate with sqrt, then correct.
+    // Smallest n with lengthAfter(n) >= p: estimate with sqrt, then correct
+    // (the float sqrt may be off by one either way).
     let n = Math.max(1, Math.floor(Math.sqrt(2 * (p - seed.length))));
     while (lengthAfter(seed.length, n) < p) n++;
     while (n > 1 && lengthAfter(seed.length, n - 1) >= p) n--;
     const k = p - lengthAfter(seed.length, n - 1);
     p = 2 * n - k;
+    hops.push(p);
   }
-  return seed[p - 1];
+  return hops;
 };
+
+/** The letter at 1-based position p of the endlessly grown string. */
+export const letterAt = (seed, p) => seed[trail(seed, p).at(-1) - 1];
 
 export const part2 = (input) => {
   const { seed, start, length } = parse(input);

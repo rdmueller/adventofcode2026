@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rätselkino · Tag 8</title>
+  <meta name="description" content="Claude erklärt Tag 8 der Rätsel von Advent of Code 2026: ein Wort in einer wachsenden Buchstabenkette finden – erst simuliert, dann durch Zurückverfolgen der Kopien.">
+  <link rel="stylesheet" href="../engine/player.css">
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+  <main class="page">
+    <div class="crumbs"><a href="../">← <span data-de="Alle Tage" data-en="All days">Alle Tage</span></a></div>
+    <header>
+      <h1 data-de="Tag 8 · Das wachsende Wort" data-en="Day 8 · The Growing Word">Tag 8 · Das wachsende Wort</h1>
+      <p data-de="Aus drei Buchstaben wächst eine Kette: Jeder Schritt kopiert ein Stück rückwärts ans Ende. Welche Buchstaben stehen an Stelle sechs – und welche hundert Billionen Stellen weiter?"
+         data-en="Three letters grow into a chain: every step copies a piece to the end in reverse. Which letters stand at position six – and which a hundred trillion positions further on?">
+        Aus drei Buchstaben wächst eine Kette: Jeder Schritt kopiert ein Stück rückwärts ans Ende. Welche Buchstaben stehen an Stelle sechs – und welche hundert Billionen Stellen weiter?</p>
+    </header>
+
+    <div class="film" id="film"></div>
+
+    <div class="notes">
+      <section>
+        <h2 data-de="In Kürze" data-en="In short">In Kürze</h2>
+        <ul>
+          <li data-de="Schritt N hängt N Buchstaben an: Die Länge wächst quadratisch, Teil 1 braucht nur 58 Schritte."
+              data-en="Step N appends N letters: the length grows quadratically, part 1 needs only 58 steps."></li>
+          <li data-de="Fallen: Stellen ab 1, Indizes ab 0; jeder Schritt liest nur die alte Kette; eine Saat aus einem Buchstaben reicht nicht."
+              data-en="Traps: positions from 1, indices from 0; each step reads only the old chain; a one-letter seed is not enough."></li>
+          <li data-de="Teil 2: Jeder angehängte Buchstabe ist eine Kopie von Stelle 2·n − k. Zurückverfolgen statt bauen."
+              data-en="Part 2: every appended letter is a copy of position 2·n − k. Follow it back instead of building."></li>
+          <li data-de="Jeder Sprung zieht etwa die Wurzel: von 10<sup>14</sup> in acht Sprüngen zur Saat, ohne Speicher."
+              data-en="Every hop roughly takes the square root: from 10<sup>14</sup> to the seed in eight hops, without memory."></li>
+        </ul>
+      </section>
+      <section>
+        <h2 data-de="Links" data-en="Links">Links</h2>
+        <ul>
+          <li><a href="https://adventofcode.com/2026/day/8" data-de="Original-Rätsel auf adventofcode.com" data-en="Original puzzle on adventofcode.com"></a></li>
+          <li><a href="https://github.com/rdmueller/adventofcode2026/blob/main/solutions/day08/solve.js" data-de="Lösung auf GitHub" data-en="Solution on GitHub"></a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <script type="module">
+    import { createFilm } from '../engine/player.js';
+    import script from './script.js';
+    import { createWorld } from './world.js';
+
+    const translate = (lang) => {
+      for (const node of document.querySelectorAll('[data-de]')) node.innerHTML = node.dataset[lang];
+      document.title = `${lang === 'de' ? 'Rätselkino · Tag' : 'Puzzle Cinema · Day'} 8`;
+    };
+    script.onLang = translate;
+    createFilm({ root: document.getElementById('film'), script, createWorld });
+  </script>
+</body>
+</html>

@@ -5,7 +5,7 @@
 //   BR-3 the word starts at a 1-based position and has a given length.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { parse, extend, part1, letterAt, part2, OFFSET } from './solve.js';
+import { parse, extend, part1, letterAt, trail, part2, OFFSET } from './solve.js';
 
 const NOTE = `Seed: xyz
 Password start: 6
@@ -67,4 +67,29 @@ test('UC-2 letterAt refuses positions beyond safe integers and seeds below two l
   assert.throws(() => letterAt('xyz', 2 ** 53), /safe/);
   assert.throws(() => letterAt('q', 5), /too short/);
   assert.throws(() => letterAt('xyz', 0), /position/);
+});
+
+test('UC-2 BR-4 trail lists every hop back to the seed', () => {
+  assert.deepEqual(trail('xyz', 13), [13, 4, 1]);
+  assert.deepEqual(trail('xyz', 2), [2]);
+});
+
+// --- the film's data (docs/day08/script.js) must match the solution ---
+test('UC-1 film example as narrated', async () => {
+  const { data } = await import('../../docs/day08/script.js');
+  const note = `Seed: ${data.seed}\nPassword start: ${data.start}\nPassword length: ${data.length}`;
+  let s = data.seed;
+  for (const [i, step] of data.steps.entries()) {
+    s = extend(data.seed, s.length + i + 1);
+    assert.equal(s, step, `after step ${i + 1}`);
+  }
+  assert.equal(part1(note), data.word);
+});
+
+test('UC-2 film trail and far word as narrated', async () => {
+  const { data } = await import('../../docs/day08/script.js');
+  assert.deepEqual(trail(data.seed, data.backFrom), data.back);
+  assert.deepEqual(trail(data.seed, OFFSET + data.start), data.farTrail);
+  const note = `Seed: ${data.seed}\nPassword start: ${data.start}\nPassword length: ${data.length}`;
+  assert.equal(part2(note), data.farWord);
 });
