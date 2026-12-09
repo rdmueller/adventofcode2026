@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rätselkino · Tag 9</title>
+  <meta name="description" content="Claude erklärt Tag 9 der Rätsel von Advent of Code 2026: kaputte Drahtstücke auf einem Brett erschließen – erst durch Schlussfolgern, dann durch eine Suche nach der einen geschlossenen Schleife.">
+  <link rel="stylesheet" href="../engine/player.css">
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+  <main class="page">
+    <div class="crumbs"><a href="../">← <span data-de="Alle Tage" data-en="All days">Alle Tage</span></a></div>
+    <header>
+      <h1 data-de="Tag 9 · Die geflickte Schleife" data-en="Day 9 · The Mended Loop">Tag 9 · Die geflickte Schleife</h1>
+      <p data-de="Ein Brett voller Drahtstücke, viele davon kaputt. Welche Stücke lassen sich sicher erschließen – und welche Schleife läuft am Ende durch alle Felder?"
+         data-en="A board full of wire pieces, many of them broken. Which pieces can be deduced for sure – and which single loop finally runs through every tile?">
+        Ein Brett voller Drahtstücke, viele davon kaputt. Welche Stücke lassen sich sicher erschließen – und welche Schleife läuft am Ende durch alle Felder?</p>
+    </header>
+
+    <div class="film" id="film"></div>
+
+    <div class="notes">
+      <section>
+        <h2 data-de="In Kürze" data-en="In short">In Kürze</h2>
+        <ul>
+          <li data-de="Jedes Feld führt eine Liste passender Stücke; was ein Nachbar nicht beantworten kann, fliegt raus. Wellen bis nichts mehr schrumpft – linear in der Brettgröße."
+              data-en="Every tile keeps a list of fitting pieces; whatever a neighbour cannot answer drops out. Waves until nothing shrinks – linear in the board size."></li>
+          <li data-de="Fallen: Lagefaktor 1 + Zeile + 1000 · Spalte nicht vertauschen; ein unmögliches Brett leert sich komplett, weil Widersprüche sich ausbreiten."
+              data-en="Traps: don't swap row and column in the factor 1 + row + 1000 · column; an impossible board empties completely, because contradictions spread."></li>
+          <li data-de="Teil 2: eine einzige geschlossene Schleife. Suche auf den Verbindungen (offen/an/aus) mit drei Regeln, eine davon verbietet zu frühe Schleifen."
+              data-en="Part 2: one single closed loop. Search on the links (open/on/off) with three rules, one of them forbids loops that close too early."></li>
+          <li data-de="Echtes Brett 140 × 140: 11.497 Stücke erschlossen, 1.739 offen, 24 Mal geraten, jedes falsche Raten scheitert sofort, keine zweite Lösung."
+              data-en="Real board 140 × 140: 11,497 pieces deduced, 1,739 open, 24 guesses, every wrong guess fails at once, no second solution."></li>
+        </ul>
+      </section>
+      <section>
+        <h2 data-de="Links" data-en="Links">Links</h2>
+        <ul>
+          <li><a href="https://adventofcode.com/2026/day/9" data-de="Original-Rätsel auf adventofcode.com" data-en="Original puzzle on adventofcode.com"></a></li>
+          <li><a href="https://github.com/rdmueller/adventofcode2026/blob/main/solutions/day09/solve.js" data-de="Lösung auf GitHub" data-en="Solution on GitHub"></a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <script type="module">
+    import { createFilm } from '../engine/player.js';
+    import script from './script.js';
+    import { createWorld } from './world.js';
+
+    const translate = (lang) => {
+      for (const node of document.querySelectorAll('[data-de]')) node.innerHTML = node.dataset[lang];
+      document.title = `${lang === 'de' ? 'Rätselkino · Tag' : 'Puzzle Cinema · Day'} 9`;
+    };
+    script.onLang = translate;
+    createFilm({ root: document.getElementById('film'), script, createWorld });
+  </script>
+</body>
+</html>
