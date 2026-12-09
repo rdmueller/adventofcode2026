@@ -427,7 +427,7 @@ export function createWorld({ THREE, scene, camera, renderer, script }) {
       ];
       bars.forEach(([n, color, name, css], i) => {
         const x = (i - 1) * 2.2;
-        const h = 0.9 * Math.log10(n) * g;
+        const h = (narrow() ? 0.65 : 0.9) * Math.log10(n) * g;
         box(x, 0, 0, 1.5, h, 1.5, color, { glow: 0.25 });
         if (g > 0) {
           label(group(n, lang), v(x, h + 0.7, 0), css, 0.6, g);

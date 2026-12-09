@@ -88,8 +88,8 @@ export const segments = [
     id: 'cost',
     scene: 'cost',
     overlay: {
-      de: `<div class="kicker">${learned.de} · 2</div><h2>Die Lage bestimmt den Preis</h2><div class="eq">Faktor = 1 + Zeile + 1000 · Spalte</div>`,
-      en: `<div class="kicker">${learned.en} · 2</div><h2>Position sets the price</h2><div class="eq">factor = 1 + row + 1000 · column</div>`,
+      de: `<div class="kicker">${learned.de} · 2</div><h2>Die Lage bestimmt den Preis</h2><code>Faktor = 1 + Zeile<br>+ 1000 · Spalte</code>`,
+      en: `<div class="kicker">${learned.en} · 2</div><h2>Position sets the price</h2><code>factor = 1 + row<br>+ 1000 · column</code>`,
     },
     overlayAt: 0.1,
     text: {
