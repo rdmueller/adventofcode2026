@@ -97,3 +97,28 @@ test('UC-2 BR-4 cost of the whole loop', () => {
 test('UC-2 a given piece that points into a wall fits no loop', () => {
   assert.deepEqual(loops(parse('-.\n..')), []);
 });
+
+// --- the film's data (docs/day09/script.js) must match the solution ---
+test('film data: board, part 1 result, costs and the nine loops', async () => {
+  const { data } = await import('../../docs/day09/script.js');
+  const board = data.board.join('\n');
+  assert.equal(board, BOARD.trim());
+  assert.equal(render(deduce(parse(board))), data.known.join('\n'));
+  assert.equal(part1(board), data.cost1);
+  assert.equal(part2(board), data.cost2);
+  const nine = loops(parse(board.replace('L', '.')), 20).map((g) => g.map((r) => r.join('')));
+  assert.deepEqual(nine.sort(), [...data.loops].sort());
+  assert.deepEqual(loops(parse(board))[0].map((r) => r.join('')), data.loops[0]);
+  assert.equal(render(deduce(parse(data.deadend.join('\n')))), data.deadend.join('\n'));
+});
+
+test('film data: the loop order walks the loop, the early pair are neighbours', async () => {
+  const { data } = await import('../../docs/day09/script.js');
+  const w = data.board[0].length;
+  const open = data.board.join('').split('').filter((ch) => ch !== '#').length;
+  assert.equal(new Set(data.order).size, open);
+  const adj = (a, b) => Math.abs(Math.floor(a / w) - Math.floor(b / w)) + Math.abs((a % w) - (b % w)) === 1;
+  data.order.forEach((x, i) => assert.ok(adj(x, data.order[(i + 1) % data.order.length])));
+  const [i, j] = data.early;
+  assert.ok(adj(data.order[i], data.order[j]) && j - i > 1);
+});
