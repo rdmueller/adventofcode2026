@@ -26,7 +26,7 @@ const ALL = Object.keys(PIECES);
 
 /** Text -> grid of characters (rows of equal length). */
 export const parse = (input) => {
-  const rows = input.split('\n').filter((line) => line.length).map((line) => [...line.trimEnd()]);
+  const rows = input.split('\n').map((line) => line.trimEnd()).filter((line) => line.length).map((line) => [...line]);
   if (rows.some((r) => r.length !== rows[0].length)) throw new Error('rows differ in length');
   for (const ch of rows.flat()) {
     if (ch !== '.' && ch !== '#' && !(ch in PIECES)) throw new Error(`unknown tile "${ch}"`);

@@ -106,8 +106,8 @@ export const segments = [
     },
     overlayAt: 0.1,
     text: {
-      de: 'Dritte Lehre, meine falsche Fährte: Für einen Test baute ich ein winziges Brett mit einer Wand oben in der Mitte und erwartete ein paar feste Ecken. Doch oben rechts passt gar kein Stück: Rand oben, Rand rechts, Wand links. Diese Liste wird leer, und die Leere steckt die Nachbarn an, bis kein Feld mehr etwas weiß. Ein Widerspruch breitet sich genauso aus wie Wissen. In Teil zwei wird genau das nützlich.',
-      en: 'Third lesson, my false trail: for a test I built a tiny board with a wall at the top in the middle and expected a few fixed corners. But at the top right no piece fits at all: border above, border right, wall left. That list goes empty, and the emptiness infects the neighbours until no tile knows anything. A contradiction spreads just like knowledge. In part two, exactly that becomes useful.',
+      de: 'Dritte Lehre, meine falsche Fährte: Für einen Test baute ich ein winziges Brett mit einer Wand oben in der Mitte und erwartete ein paar feste Ecken. Doch in beiden oberen Ecken passt gar kein Stück: Rand oben, Rand außen, Wand innen. Diese Listen werden leer, und die Leere steckt die Felder darunter an, bis keines mehr etwas weiß. Ein Widerspruch breitet sich genauso aus wie Wissen. In Teil zwei wird genau das nützlich.',
+      en: 'Third lesson, my false trail: for a test I built a tiny board with a wall at the top in the middle and expected a few fixed corners. But in both top corners no piece fits at all: border above, border outside, wall inside. Those lists go empty, and the emptiness infects the tiles below until none of them knows anything. A contradiction spreads just like knowledge. In part two, exactly that becomes useful.',
     },
   },
   {

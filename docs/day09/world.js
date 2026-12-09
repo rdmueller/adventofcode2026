@@ -355,14 +355,14 @@ export function createWorld({ THREE, scene, camera, renderer, script }) {
     }
 
     if (sceneKey === 'deadend') {
-      // The top right corner has no piece; the emptiness spreads to every tile.
+      // Both top corners have no piece from the start; the emptiness spreads to the row below.
       const D = data.deadend;
       const DR = rowsOf(D);
       const DC = colsOf(D);
-      // Order in which the lists go empty (top right first).
-      const spread = [[0, 2], [1, 2], [1, 1], [1, 0], [0, 0]];
-      const e = seg(p, 0.3, 0.8) * spread.length;
-      const dead = new Set(spread.slice(0, Math.floor(e + (p > 0.3 ? 1 : 0))).map(([r, c]) => r * DC + c));
+      // Rounds in which the lists go empty: both top corners, then the tiles below them, then the middle.
+      const rounds = [[[0, 0], [0, 2]], [[1, 0], [1, 2]], [[1, 1]]];
+      const done = p > 0.3 ? 1 + Math.floor(seg(p, 0.3, 0.75) * (rounds.length - 1) + 1e-9) : 0;
+      const dead = new Set(rounds.slice(0, done).flat().map(([r, c]) => r * DC + c));
       for (let r = 0; r < DR; r++) {
         for (let c = 0; c < DC; c++) {
           const at = cellPos(r, c, DR, DC).add(v(1.6, 0, 0.4)).setY(SLAB_H);
@@ -372,7 +372,7 @@ export function createWorld({ THREE, scene, camera, renderer, script }) {
           label(isDead ? '0' : '6', at.clone().add(v(0, 0.35, 0)), isDead ? '#ff8a7a' : '#8c96aa', 0.42);
         }
       }
-      if (p < 0.3) caption(L(lang, 'oben rechts: nur 1 Seite frei', 'top right: only 1 side free'), '#f2b544', 0.9);
+      if (p < 0.3) caption(L(lang, 'obere Ecken: nur 1 Seite frei', 'top corners: only 1 side free'), '#f2b544', 0.9);
       else caption(L(lang, 'leer steckt an', 'empty is contagious'), '#ff8a7a');
     }
 
