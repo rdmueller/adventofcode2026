@@ -119,3 +119,33 @@ function bfs({ grid, robots }) {
   }
   return null;
 }
+
+// --- the film's data (docs/day10/script.js) must match the solution ---
+test('film data: maps and numbers match the solution', async () => {
+  const { data } = await import('../../docs/day10/script.js');
+  const wall = (row) => `${'#'.repeat(row.length)}\n${row}\n${'#'.repeat(row.length)}`;
+  assert.equal(data.region.join('\n'), MAP.split('\n\n')[1]);
+  assert.equal(wall(data.corridor), CORRIDOR);
+  assert.equal(regionCost(parse(wall(data.queue))[0]), 4);
+  assert.equal(data.broadcast.join('\n'), FILM2);
+  assert.throws(() => broadcastCost(parse(wall(data.stuck))[0]), /never/);
+  // Walks are shortest and legal.
+  const region = parse(MAP)[1];
+  for (const w of data.walks) {
+    const d = distances(region.grid, w[0]);
+    const [r, c] = w.at(-1);
+    assert.equal(region.grid[r][c], 'S');
+    assert.equal(d.get(`${r},${c}`), w.length - 1);
+  }
+  // Replaying the instructions gives the listed states and ends with both robots in shelters.
+  const grid = data.broadcast.map((row) => [...row]);
+  const step = { U: [-1, 0], D: [1, 0], L: [0, -1], R: [0, 1] };
+  let pos = data.states[0];
+  [...data.moves].forEach((m, i) => {
+    pos = pos.map(([r, c]) => (grid[r + step[m][0]][c + step[m][1]] === '#' ? [r, c] : [r + step[m][0], c + step[m][1]]));
+    assert.deepEqual(pos, data.states[i + 1]);
+  });
+  assert.ok(pos.every(([r, c]) => grid[r][c] === 'S'));
+  assert.equal(data.moves.length, broadcastCost(parse(FILM2)[0]));
+  assert.equal(data.real.tiles ** 12 > 5.8e14, true);
+});

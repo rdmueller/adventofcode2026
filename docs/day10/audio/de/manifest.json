@@ -1,0 +1,3121 @@
+{
+ "voice": "Bln19NIJw0MUD9YPzbVE",
+ "model": "eleven_multilingual_v2",
+ "segments": [
+  {
+   "id": "intro",
+   "file": "intro.mp3",
+   "hash": "2879b0bb760e4b24",
+   "duration": 15.264,
+   "words": [
+    {
+     "w": "Tag",
+     "start": 0,
+     "end": 0.313
+    },
+    {
+     "w": "zehn.",
+     "start": 0.43,
+     "end": 0.859
+    },
+    {
+     "w": "Kleine",
+     "start": 1.033,
+     "end": 1.347
+    },
+    {
+     "w": "Roboter",
+     "start": 1.393,
+     "end": 1.741
+    },
+    {
+     "w": "in",
+     "start": 1.788,
+     "end": 1.846
+    },
+    {
+     "w": "verwinkelten",
+     "start": 1.892,
+     "end": 2.426
+    },
+    {
+     "w": "Kammern,",
+     "start": 2.485,
+     "end": 2.902
+    },
+    {
+     "w": "und",
+     "start": 2.949,
+     "end": 3.077
+    },
+    {
+     "w": "jeder",
+     "start": 3.158,
+     "end": 3.413
+    },
+    {
+     "w": "soll",
+     "start": 3.46,
+     "end": 3.622
+    },
+    {
+     "w": "in",
+     "start": 3.692,
+     "end": 3.75
+    },
+    {
+     "w": "einen",
+     "start": 3.808,
+     "end": 4.029
+    },
+    {
+     "w": "Unterstand.",
+     "start": 4.122,
+     "end": 4.795
+    },
+    {
+     "w": "Erst",
+     "start": 5.004,
+     "end": 5.271
+    },
+    {
+     "w": "darf",
+     "start": 5.294,
+     "end": 5.503
+    },
+    {
+     "w": "ich",
+     "start": 5.584,
+     "end": 5.712
+    },
+    {
+     "w": "jeden",
+     "start": 5.84,
+     "end": 6.153
+    },
+    {
+     "w": "einzeln",
+     "start": 6.223,
+     "end": 6.606
+    },
+    {
+     "w": "steuern.",
+     "start": 6.653,
+     "end": 7.14
+    },
+    {
+     "w": "Dann",
+     "start": 7.291,
+     "end": 7.465
+    },
+    {
+     "w": "bekommen",
+     "start": 7.512,
+     "end": 7.883
+    },
+    {
+     "w": "alle",
+     "start": 7.93,
+     "end": 8.092
+    },
+    {
+     "w": "denselben",
+     "start": 8.139,
+     "end": 8.58
+    },
+    {
+     "w": "Befehl,",
+     "start": 8.615,
+     "end": 9.079
+    },
+    {
+     "w": "gleichzeitig.",
+     "start": 9.195,
+     "end": 10.031
+    },
+    {
+     "w": "Das",
+     "start": 10.24,
+     "end": 10.437
+    },
+    {
+     "w": "klingt",
+     "start": 10.495,
+     "end": 10.728
+    },
+    {
+     "w": "nach",
+     "start": 10.762,
+     "end": 10.89
+    },
+    {
+     "w": "einer",
+     "start": 10.937,
+     "end": 11.099
+    },
+    {
+     "w": "kleinen",
+     "start": 11.146,
+     "end": 11.517
+    },
+    {
+     "w": "Änderung,",
+     "start": 11.587,
+     "end": 12.19
+    },
+    {
+     "w": "macht",
+     "start": 12.365,
+     "end": 12.643
+    },
+    {
+     "w": "aber",
+     "start": 12.69,
+     "end": 12.899
+    },
+    {
+     "w": "aus",
+     "start": 12.934,
+     "end": 13.05
+    },
+    {
+     "w": "einer",
+     "start": 13.119,
+     "end": 13.317
+    },
+    {
+     "w": "Rechnung",
+     "start": 13.386,
+     "end": 13.816
+    },
+    {
+     "w": "eine",
+     "start": 13.897,
+     "end": 14.095
+    },
+    {
+     "w": "Suche.",
+     "start": 14.141,
+     "end": 14.814
+    }
+   ]
+  },
+  {
+   "id": "task",
+   "file": "task.mp3",
+   "hash": "18bb446bbc7b5201",
+   "duration": 29.382,
+   "words": [
+    {
+     "w": "Die",
+     "start": 0,
+     "end": 0.163
+    },
+    {
+     "w": "Aufgabe",
+     "start": 0.209,
+     "end": 0.557
+    },
+    {
+     "w": "in",
+     "start": 0.592,
+     "end": 0.639
+    },
+    {
+     "w": "meinen",
+     "start": 0.685,
+     "end": 0.894
+    },
+    {
+     "w": "Worten:",
+     "start": 0.952,
+     "end": 1.463
+    },
+    {
+     "w": "Eine",
+     "start": 1.741,
+     "end": 1.939
+    },
+    {
+     "w": "Karte",
+     "start": 1.985,
+     "end": 2.287
+    },
+    {
+     "w": "zeigt",
+     "start": 2.368,
+     "end": 2.67
+    },
+    {
+     "w": "Wände,",
+     "start": 2.728,
+     "end": 3.239
+    },
+    {
+     "w": "Wege,",
+     "start": 3.413,
+     "end": 3.971
+    },
+    {
+     "w": "Roboter",
+     "start": 4.122,
+     "end": 4.644
+    },
+    {
+     "w": "und",
+     "start": 4.888,
+     "end": 5.074
+    },
+    {
+     "w": "Unterstände.",
+     "start": 5.166,
+     "end": 5.898
+    },
+    {
+     "w": "Ein",
+     "start": 6.223,
+     "end": 6.362
+    },
+    {
+     "w": "Befehl",
+     "start": 6.42,
+     "end": 6.711
+    },
+    {
+     "w": "schiebt",
+     "start": 6.885,
+     "end": 7.152
+    },
+    {
+     "w": "einen",
+     "start": 7.198,
+     "end": 7.361
+    },
+    {
+     "w": "Roboter",
+     "start": 7.43,
+     "end": 7.79
+    },
+    {
+     "w": "ein",
+     "start": 7.837,
+     "end": 7.93
+    },
+    {
+     "w": "Feld",
+     "start": 7.999,
+     "end": 8.255
+    },
+    {
+     "w": "weit",
+     "start": 8.336,
+     "end": 8.557
+    },
+    {
+     "w": "nach",
+     "start": 8.603,
+     "end": 8.731
+    },
+    {
+     "w": "oben,",
+     "start": 8.789,
+     "end": 9.207
+    },
+    {
+     "w": "unten,",
+     "start": 9.416,
+     "end": 9.903
+    },
+    {
+     "w": "links",
+     "start": 10.077,
+     "end": 10.379
+    },
+    {
+     "w": "oder",
+     "start": 10.461,
+     "end": 10.658
+    },
+    {
+     "w": "rechts,",
+     "start": 10.693,
+     "end": 11.146
+    },
+    {
+     "w": "nie",
+     "start": 11.32,
+     "end": 11.529
+    },
+    {
+     "w": "in",
+     "start": 11.587,
+     "end": 11.668
+    },
+    {
+     "w": "eine",
+     "start": 11.738,
+     "end": 11.877
+    },
+    {
+     "w": "Wand.",
+     "start": 11.923,
+     "end": 12.341
+    },
+    {
+     "w": "Gesucht",
+     "start": 12.516,
+     "end": 12.945
+    },
+    {
+     "w": "ist",
+     "start": 13.119,
+     "end": 13.305
+    },
+    {
+     "w": "die",
+     "start": 13.328,
+     "end": 13.398
+    },
+    {
+     "w": "kleinste",
+     "start": 13.433,
+     "end": 13.851
+    },
+    {
+     "w": "Zahl",
+     "start": 13.92,
+     "end": 14.129
+    },
+    {
+     "w": "von",
+     "start": 14.199,
+     "end": 14.338
+    },
+    {
+     "w": "Befehlen,",
+     "start": 14.384,
+     "end": 14.942
+    },
+    {
+     "w": "bis",
+     "start": 14.976,
+     "end": 15.116
+    },
+    {
+     "w": "jeder",
+     "start": 15.197,
+     "end": 15.441
+    },
+    {
+     "w": "Roboter",
+     "start": 15.499,
+     "end": 15.905
+    },
+    {
+     "w": "in",
+     "start": 16.114,
+     "end": 16.253
+    },
+    {
+     "w": "einem",
+     "start": 16.3,
+     "end": 16.486
+    },
+    {
+     "w": "eigenen",
+     "start": 16.579,
+     "end": 17.008
+    },
+    {
+     "w": "Unterstand",
+     "start": 17.101,
+     "end": 17.6
+    },
+    {
+     "w": "steht.",
+     "start": 17.635,
+     "end": 18.065
+    },
+    {
+     "w": "Hier",
+     "start": 18.274,
+     "end": 18.483
+    },
+    {
+     "w": "braucht",
+     "start": 18.541,
+     "end": 18.796
+    },
+    {
+     "w": "der",
+     "start": 18.819,
+     "end": 18.901
+    },
+    {
+     "w": "linke",
+     "start": 18.993,
+     "end": 19.284
+    },
+    {
+     "w": "Roboter",
+     "start": 19.342,
+     "end": 19.713
+    },
+    {
+     "w": "vier",
+     "start": 19.783,
+     "end": 20.038
+    },
+    {
+     "w": "Schritte,",
+     "start": 20.096,
+     "end": 20.584
+    },
+    {
+     "w": "der",
+     "start": 20.758,
+     "end": 20.944
+    },
+    {
+     "w": "rechte",
+     "start": 21.014,
+     "end": 21.281
+    },
+    {
+     "w": "zwei,",
+     "start": 21.35,
+     "end": 21.768
+    },
+    {
+     "w": "zusammen",
+     "start": 21.942,
+     "end": 22.337
+    },
+    {
+     "w": "sechs.",
+     "start": 22.418,
+     "end": 22.883
+    },
+    {
+     "w": "Eine",
+     "start": 23.127,
+     "end": 23.394
+    },
+    {
+     "w": "Datei",
+     "start": 23.44,
+     "end": 23.846
+    },
+    {
+     "w": "enthält",
+     "start": 24.021,
+     "end": 24.404
+    },
+    {
+     "w": "mehrere",
+     "start": 24.52,
+     "end": 24.973
+    },
+    {
+     "w": "solche",
+     "start": 25.019,
+     "end": 25.309
+    },
+    {
+     "w": "Karten,",
+     "start": 25.367,
+     "end": 25.878
+    },
+    {
+     "w": "und",
+     "start": 26.052,
+     "end": 26.215
+    },
+    {
+     "w": "ihre",
+     "start": 26.331,
+     "end": 26.552
+    },
+    {
+     "w": "Ergebnisse",
+     "start": 26.586,
+     "end": 27.248
+    },
+    {
+     "w": "werden",
+     "start": 27.457,
+     "end": 27.759
+    },
+    {
+     "w": "multipliziert.",
+     "start": 27.805,
+     "end": 28.932
+    }
+   ]
+  },
+  {
+   "id": "bfs",
+   "file": "bfs.mp3",
+   "hash": "4b136f997bee8c3a",
+   "duration": 21.348,
+   "words": [
+    {
+     "w": "Erste",
+     "start": 0,
+     "end": 0.372
+    },
+    {
+     "w": "Lehre:",
+     "start": 0.43,
+     "end": 0.894
+    },
+    {
+     "w": "Solange",
+     "start": 1.045,
+     "end": 1.416
+    },
+    {
+     "w": "ich",
+     "start": 1.451,
+     "end": 1.544
+    },
+    {
+     "w": "jeden",
+     "start": 1.625,
+     "end": 1.846
+    },
+    {
+     "w": "Roboter",
+     "start": 1.916,
+     "end": 2.345
+    },
+    {
+     "w": "einzeln",
+     "start": 2.461,
+     "end": 2.902
+    },
+    {
+     "w": "steuere,",
+     "start": 2.937,
+     "end": 3.529
+    },
+    {
+     "w": "ist",
+     "start": 3.773,
+     "end": 3.924
+    },
+    {
+     "w": "die",
+     "start": 3.947,
+     "end": 4.017
+    },
+    {
+     "w": "Summe",
+     "start": 4.063,
+     "end": 4.331
+    },
+    {
+     "w": "einfach",
+     "start": 4.4,
+     "end": 4.783
+    },
+    {
+     "w": "die",
+     "start": 4.83,
+     "end": 4.981
+    },
+    {
+     "w": "Summe",
+     "start": 5.05,
+     "end": 5.329
+    },
+    {
+     "w": "der",
+     "start": 5.399,
+     "end": 5.526
+    },
+    {
+     "w": "einzelnen",
+     "start": 5.584,
+     "end": 6.037
+    },
+    {
+     "w": "Wege.",
+     "start": 6.095,
+     "end": 6.583
+    },
+    {
+     "w": "Den",
+     "start": 6.734,
+     "end": 6.885
+    },
+    {
+     "w": "kürzesten",
+     "start": 6.978,
+     "end": 7.419
+    },
+    {
+     "w": "Weg",
+     "start": 7.477,
+     "end": 7.663
+    },
+    {
+     "w": "liefert",
+     "start": 7.872,
+     "end": 8.173
+    },
+    {
+     "w": "eine",
+     "start": 8.208,
+     "end": 8.336
+    },
+    {
+     "w": "Breitensuche.",
+     "start": 8.394,
+     "end": 9.276
+    },
+    {
+     "w": "Sie",
+     "start": 9.485,
+     "end": 9.613
+    },
+    {
+     "w": "breitet",
+     "start": 9.648,
+     "end": 9.985
+    },
+    {
+     "w": "sich",
+     "start": 10.019,
+     "end": 10.147
+    },
+    {
+     "w": "vom",
+     "start": 10.182,
+     "end": 10.31
+    },
+    {
+     "w": "Roboter",
+     "start": 10.379,
+     "end": 10.751
+    },
+    {
+     "w": "aus",
+     "start": 10.797,
+     "end": 11.088
+    },
+    {
+     "w": "wie",
+     "start": 11.296,
+     "end": 11.505
+    },
+    {
+     "w": "eine",
+     "start": 11.552,
+     "end": 11.738
+    },
+    {
+     "w": "Welle,",
+     "start": 11.807,
+     "end": 12.272
+    },
+    {
+     "w": "jedes",
+     "start": 12.388,
+     "end": 12.678
+    },
+    {
+     "w": "Feld",
+     "start": 12.748,
+     "end": 13.003
+    },
+    {
+     "w": "bekommt",
+     "start": 13.212,
+     "end": 13.56
+    },
+    {
+     "w": "seine",
+     "start": 13.584,
+     "end": 13.793
+    },
+    {
+     "w": "Entfernung.",
+     "start": 13.828,
+     "end": 14.536
+    },
+    {
+     "w": "So",
+     "start": 14.745,
+     "end": 14.884
+    },
+    {
+     "w": "kenne",
+     "start": 14.931,
+     "end": 15.117
+    },
+    {
+     "w": "ich",
+     "start": 15.163,
+     "end": 15.256
+    },
+    {
+     "w": "für",
+     "start": 15.302,
+     "end": 15.418
+    },
+    {
+     "w": "jeden",
+     "start": 15.476,
+     "end": 15.732
+    },
+    {
+     "w": "Roboter",
+     "start": 15.778,
+     "end": 16.173
+    },
+    {
+     "w": "den",
+     "start": 16.347,
+     "end": 16.545
+    },
+    {
+     "w": "Abstand",
+     "start": 16.614,
+     "end": 16.974
+    },
+    {
+     "w": "zu",
+     "start": 17.009,
+     "end": 17.113
+    },
+    {
+     "w": "jedem",
+     "start": 17.195,
+     "end": 17.439
+    },
+    {
+     "w": "Unterstand,",
+     "start": 17.531,
+     "end": 18.135
+    },
+    {
+     "w": "in",
+     "start": 18.286,
+     "end": 18.414
+    },
+    {
+     "w": "linearer",
+     "start": 18.483,
+     "end": 19.017
+    },
+    {
+     "w": "Zeit",
+     "start": 19.087,
+     "end": 19.459
+    },
+    {
+     "w": "pro",
+     "start": 19.702,
+     "end": 19.981
+    },
+    {
+     "w": "Roboter.",
+     "start": 20.097,
+     "end": 20.898
+    }
+   ]
+  },
+  {
+   "id": "greedy",
+   "file": "greedy.mp3",
+   "hash": "653a8ac2dc116c72",
+   "duration": 26.874,
+   "words": [
+    {
+     "w": "Zweite",
+     "start": 0,
+     "end": 0.372
+    },
+    {
+     "w": "Lehre,",
+     "start": 0.43,
+     "end": 0.952
+    },
+    {
+     "w": "die",
+     "start": 0.998,
+     "end": 1.126
+    },
+    {
+     "w": "erste",
+     "start": 1.184,
+     "end": 1.474
+    },
+    {
+     "w": "Falle:",
+     "start": 1.533,
+     "end": 1.927
+    },
+    {
+     "w": "Jeder",
+     "start": 2.136,
+     "end": 2.392
+    },
+    {
+     "w": "Roboter",
+     "start": 2.426,
+     "end": 2.775
+    },
+    {
+     "w": "nimmt",
+     "start": 2.821,
+     "end": 3.019
+    },
+    {
+     "w": "einfach",
+     "start": 3.088,
+     "end": 3.367
+    },
+    {
+     "w": "den",
+     "start": 3.413,
+     "end": 3.518
+    },
+    {
+     "w": "nächsten",
+     "start": 3.564,
+     "end": 3.971
+    },
+    {
+     "w": "freien",
+     "start": 4.04,
+     "end": 4.272
+    },
+    {
+     "w": "Unterstand?",
+     "start": 4.342,
+     "end": 4.969
+    },
+    {
+     "w": "In",
+     "start": 5.294,
+     "end": 5.41
+    },
+    {
+     "w": "diesem",
+     "start": 5.433,
+     "end": 5.631
+    },
+    {
+     "w": "Gang",
+     "start": 5.677,
+     "end": 5.886
+    },
+    {
+     "w": "schnappt",
+     "start": 5.944,
+     "end": 6.235
+    },
+    {
+     "w": "sich",
+     "start": 6.258,
+     "end": 6.374
+    },
+    {
+     "w": "der",
+     "start": 6.42,
+     "end": 6.49
+    },
+    {
+     "w": "linke",
+     "start": 6.536,
+     "end": 6.803
+    },
+    {
+     "w": "Roboter",
+     "start": 6.85,
+     "end": 7.187
+    },
+    {
+     "w": "den",
+     "start": 7.361,
+     "end": 7.512
+    },
+    {
+     "w": "Unterstand",
+     "start": 7.581,
+     "end": 7.988
+    },
+    {
+     "w": "rechts",
+     "start": 8.104,
+     "end": 8.429
+    },
+    {
+     "w": "von",
+     "start": 8.452,
+     "end": 8.58
+    },
+    {
+     "w": "ihm,",
+     "start": 8.626,
+     "end": 8.905
+    },
+    {
+     "w": "zwei",
+     "start": 9.079,
+     "end": 9.346
+    },
+    {
+     "w": "Schritte.",
+     "start": 9.416,
+     "end": 9.927
+    },
+    {
+     "w": "Dem",
+     "start": 10.101,
+     "end": 10.263
+    },
+    {
+     "w": "rechten",
+     "start": 10.333,
+     "end": 10.623
+    },
+    {
+     "w": "bleibt",
+     "start": 10.797,
+     "end": 11.029
+    },
+    {
+     "w": "nur",
+     "start": 11.076,
+     "end": 11.192
+    },
+    {
+     "w": "der",
+     "start": 11.215,
+     "end": 11.297
+    },
+    {
+     "w": "weite",
+     "start": 11.331,
+     "end": 11.587
+    },
+    {
+     "w": "Weg,",
+     "start": 11.633,
+     "end": 11.993
+    },
+    {
+     "w": "sieben",
+     "start": 12.144,
+     "end": 12.422
+    },
+    {
+     "w": "Schritte,",
+     "start": 12.457,
+     "end": 12.921
+    },
+    {
+     "w": "macht",
+     "start": 13.13,
+     "end": 13.397
+    },
+    {
+     "w": "neun.",
+     "start": 13.606,
+     "end": 14.059
+    },
+    {
+     "w": "Schickt",
+     "start": 14.384,
+     "end": 14.605
+    },
+    {
+     "w": "man",
+     "start": 14.64,
+     "end": 14.733
+    },
+    {
+     "w": "den",
+     "start": 14.779,
+     "end": 14.884
+    },
+    {
+     "w": "linken",
+     "start": 14.942,
+     "end": 15.232
+    },
+    {
+     "w": "nach",
+     "start": 15.255,
+     "end": 15.441
+    },
+    {
+     "w": "links,",
+     "start": 15.499,
+     "end": 15.94
+    },
+    {
+     "w": "kostet",
+     "start": 16.021,
+     "end": 16.393
+    },
+    {
+     "w": "das",
+     "start": 16.416,
+     "end": 16.544
+    },
+    {
+     "w": "drei",
+     "start": 16.579,
+     "end": 16.927
+    },
+    {
+     "w": "und",
+     "start": 17.136,
+     "end": 17.31
+    },
+    {
+     "w": "zwei,",
+     "start": 17.356,
+     "end": 17.925
+    },
+    {
+     "w": "also",
+     "start": 18.134,
+     "end": 18.355
+    },
+    {
+     "w": "fünf.",
+     "start": 18.413,
+     "end": 18.935
+    },
+    {
+     "w": "Wer",
+     "start": 19.319,
+     "end": 19.469
+    },
+    {
+     "w": "welchen",
+     "start": 19.504,
+     "end": 19.725
+    },
+    {
+     "w": "Unterstand",
+     "start": 19.795,
+     "end": 20.189
+    },
+    {
+     "w": "bekommt,",
+     "start": 20.236,
+     "end": 20.781
+    },
+    {
+     "w": "ist",
+     "start": 20.898,
+     "end": 21.083
+    },
+    {
+     "w": "ein",
+     "start": 21.165,
+     "end": 21.257
+    },
+    {
+     "w": "Zuordnungsproblem.",
+     "start": 21.315,
+     "end": 22.476
+    },
+    {
+     "w": "Die",
+     "start": 22.755,
+     "end": 22.883
+    },
+    {
+     "w": "Ungarische",
+     "start": 22.964,
+     "end": 23.382
+    },
+    {
+     "w": "Methode",
+     "start": 23.428,
+     "end": 23.8
+    },
+    {
+     "w": "löst",
+     "start": 23.846,
+     "end": 24.102
+    },
+    {
+     "w": "es",
+     "start": 24.16,
+     "end": 24.23
+    },
+    {
+     "w": "exakt,",
+     "start": 24.288,
+     "end": 24.868
+    },
+    {
+     "w": "in",
+     "start": 25.077,
+     "end": 25.205
+    },
+    {
+     "w": "kubischer",
+     "start": 25.274,
+     "end": 25.716
+    },
+    {
+     "w": "Zeit.",
+     "start": 25.785,
+     "end": 26.424
+    }
+   ]
+  },
+  {
+   "id": "queue",
+   "file": "queue.mp3",
+   "hash": "4368f71d433bc6a7",
+   "duration": 23.716,
+   "words": [
+    {
+     "w": "Dritte",
+     "start": 0,
+     "end": 0.348
+    },
+    {
+     "w": "Lehre:",
+     "start": 0.406,
+     "end": 0.882
+    },
+    {
+     "w": "Zwei",
+     "start": 0.998,
+     "end": 1.3
+    },
+    {
+     "w": "Roboter",
+     "start": 1.358,
+     "end": 1.73
+    },
+    {
+     "w": "dürfen",
+     "start": 1.788,
+     "end": 2.136
+    },
+    {
+     "w": "nie",
+     "start": 2.218,
+     "end": 2.392
+    },
+    {
+     "w": "auf",
+     "start": 2.45,
+     "end": 2.566
+    },
+    {
+     "w": "demselben",
+     "start": 2.612,
+     "end": 3.088
+    },
+    {
+     "w": "Feld",
+     "start": 3.135,
+     "end": 3.379
+    },
+    {
+     "w": "stehen.",
+     "start": 3.402,
+     "end": 3.785
+    },
+    {
+     "w": "Muss",
+     "start": 3.959,
+     "end": 4.156
+    },
+    {
+     "w": "ich",
+     "start": 4.203,
+     "end": 4.284
+    },
+    {
+     "w": "das",
+     "start": 4.319,
+     "end": 4.423
+    },
+    {
+     "w": "in",
+     "start": 4.493,
+     "end": 4.539
+    },
+    {
+     "w": "die",
+     "start": 4.574,
+     "end": 4.644
+    },
+    {
+     "w": "Rechnung",
+     "start": 4.69,
+     "end": 5.016
+    },
+    {
+     "w": "einbauen?",
+     "start": 5.097,
+     "end": 5.689
+    },
+    {
+     "w": "Nein.",
+     "start": 5.863,
+     "end": 6.269
+    },
+    {
+     "w": "Stehen",
+     "start": 6.478,
+     "end": 6.757
+    },
+    {
+     "w": "zwei",
+     "start": 6.803,
+     "end": 7.001
+    },
+    {
+     "w": "hintereinander",
+     "start": 7.047,
+     "end": 7.639
+    },
+    {
+     "w": "im",
+     "start": 7.686,
+     "end": 7.767
+    },
+    {
+     "w": "Gang,",
+     "start": 7.837,
+     "end": 8.185
+    },
+    {
+     "w": "geht",
+     "start": 8.359,
+     "end": 8.545
+    },
+    {
+     "w": "einfach",
+     "start": 8.615,
+     "end": 8.928
+    },
+    {
+     "w": "der",
+     "start": 8.963,
+     "end": 9.056
+    },
+    {
+     "w": "vordere",
+     "start": 9.114,
+     "end": 9.543
+    },
+    {
+     "w": "zum",
+     "start": 9.613,
+     "end": 9.764
+    },
+    {
+     "w": "fernen",
+     "start": 9.845,
+     "end": 10.205
+    },
+    {
+     "w": "Unterstand",
+     "start": 10.275,
+     "end": 10.82
+    },
+    {
+     "w": "und",
+     "start": 11.029,
+     "end": 11.192
+    },
+    {
+     "w": "der",
+     "start": 11.238,
+     "end": 11.413
+    },
+    {
+     "w": "hintere",
+     "start": 11.471,
+     "end": 11.784
+    },
+    {
+     "w": "zum",
+     "start": 11.854,
+     "end": 12.016
+    },
+    {
+     "w": "nahen.",
+     "start": 12.074,
+     "end": 12.539
+    },
+    {
+     "w": "Die",
+     "start": 12.713,
+     "end": 12.84
+    },
+    {
+     "w": "Roboter",
+     "start": 12.887,
+     "end": 13.212
+    },
+    {
+     "w": "sind",
+     "start": 13.247,
+     "end": 13.386
+    },
+    {
+     "w": "austauschbar.",
+     "start": 13.467,
+     "end": 14.268
+    },
+    {
+     "w": "Wann",
+     "start": 14.303,
+     "end": 14.5
+    },
+    {
+     "w": "immer",
+     "start": 14.558,
+     "end": 14.814
+    },
+    {
+     "w": "einer",
+     "start": 14.895,
+     "end": 15.139
+    },
+    {
+     "w": "gegen",
+     "start": 15.185,
+     "end": 15.36
+    },
+    {
+     "w": "einen",
+     "start": 15.406,
+     "end": 15.615
+    },
+    {
+     "w": "anderen",
+     "start": 15.673,
+     "end": 15.998
+    },
+    {
+     "w": "laufen",
+     "start": 16.056,
+     "end": 16.358
+    },
+    {
+     "w": "würde,",
+     "start": 16.393,
+     "end": 16.811
+    },
+    {
+     "w": "tauschen",
+     "start": 16.962,
+     "end": 17.298
+    },
+    {
+     "w": "die",
+     "start": 17.333,
+     "end": 17.415
+    },
+    {
+     "w": "beiden",
+     "start": 17.449,
+     "end": 17.728
+    },
+    {
+     "w": "ihre",
+     "start": 17.786,
+     "end": 17.96
+    },
+    {
+     "w": "restlichen",
+     "start": 18.018,
+     "end": 18.506
+    },
+    {
+     "w": "Wege,",
+     "start": 18.552,
+     "end": 18.912
+    },
+    {
+     "w": "und",
+     "start": 19.121,
+     "end": 19.249
+    },
+    {
+     "w": "die",
+     "start": 19.272,
+     "end": 19.353
+    },
+    {
+     "w": "Summe",
+     "start": 19.4,
+     "end": 19.69
+    },
+    {
+     "w": "bleibt",
+     "start": 19.806,
+     "end": 20.108
+    },
+    {
+     "w": "gleich.",
+     "start": 20.143,
+     "end": 20.584
+    },
+    {
+     "w": "Zwei",
+     "start": 20.793,
+     "end": 21.107
+    },
+    {
+     "w": "plus",
+     "start": 21.234,
+     "end": 21.466
+    },
+    {
+     "w": "zwei,",
+     "start": 21.536,
+     "end": 22.012
+    },
+    {
+     "w": "niemand",
+     "start": 22.163,
+     "end": 22.511
+    },
+    {
+     "w": "wartet.",
+     "start": 22.569,
+     "end": 23.266
+    }
+   ]
+  },
+  {
+   "id": "part2",
+   "file": "part2.mp3",
+   "hash": "31650146dab01719",
+   "duration": 23.159,
+   "words": [
+    {
+     "w": "Teil",
+     "start": 0,
+     "end": 0.244
+    },
+    {
+     "w": "zwei:",
+     "start": 0.325,
+     "end": 0.731
+    },
+    {
+     "w": "Jetzt",
+     "start": 0.882,
+     "end": 1.126
+    },
+    {
+     "w": "geht",
+     "start": 1.173,
+     "end": 1.324
+    },
+    {
+     "w": "jeder",
+     "start": 1.416,
+     "end": 1.614
+    },
+    {
+     "w": "Befehl",
+     "start": 1.66,
+     "end": 1.939
+    },
+    {
+     "w": "an",
+     "start": 1.997,
+     "end": 2.078
+    },
+    {
+     "w": "alle",
+     "start": 2.159,
+     "end": 2.334
+    },
+    {
+     "w": "Roboter",
+     "start": 2.392,
+     "end": 2.752
+    },
+    {
+     "w": "einer",
+     "start": 2.786,
+     "end": 2.949
+    },
+    {
+     "w": "Karte.",
+     "start": 2.995,
+     "end": 3.46
+    },
+    {
+     "w": "Wer",
+     "start": 3.518,
+     "end": 3.646
+    },
+    {
+     "w": "gegen",
+     "start": 3.692,
+     "end": 3.889
+    },
+    {
+     "w": "eine",
+     "start": 3.924,
+     "end": 4.052
+    },
+    {
+     "w": "Wand",
+     "start": 4.098,
+     "end": 4.272
+    },
+    {
+     "w": "liefe,",
+     "start": 4.342,
+     "end": 4.609
+    },
+    {
+     "w": "bleibt",
+     "start": 4.632,
+     "end": 4.865
+    },
+    {
+     "w": "einfach",
+     "start": 4.923,
+     "end": 5.248
+    },
+    {
+     "w": "stehen.",
+     "start": 5.283,
+     "end": 5.724
+    },
+    {
+     "w": "Allein",
+     "start": 5.759,
+     "end": 6.037
+    },
+    {
+     "w": "bräuchte",
+     "start": 6.095,
+     "end": 6.362
+    },
+    {
+     "w": "der",
+     "start": 6.409,
+     "end": 6.49
+    },
+    {
+     "w": "linke",
+     "start": 6.525,
+     "end": 6.757
+    },
+    {
+     "w": "Roboter",
+     "start": 6.792,
+     "end": 7.117
+    },
+    {
+     "w": "hier",
+     "start": 7.152,
+     "end": 7.338
+    },
+    {
+     "w": "drei",
+     "start": 7.384,
+     "end": 7.628
+    },
+    {
+     "w": "Schritte,",
+     "start": 7.686,
+     "end": 8.173
+    },
+    {
+     "w": "der",
+     "start": 8.324,
+     "end": 8.464
+    },
+    {
+     "w": "rechte",
+     "start": 8.51,
+     "end": 8.882
+    },
+    {
+     "w": "sechs.",
+     "start": 9.033,
+     "end": 9.567
+    },
+    {
+     "w": "Im",
+     "start": 9.776,
+     "end": 9.903
+    },
+    {
+     "w": "Gleichschritt",
+     "start": 9.95,
+     "end": 10.472
+    },
+    {
+     "w": "sind",
+     "start": 10.588,
+     "end": 10.774
+    },
+    {
+     "w": "es",
+     "start": 10.82,
+     "end": 10.89
+    },
+    {
+     "w": "dreizehn.",
+     "start": 10.925,
+     "end": 11.587
+    },
+    {
+     "w": "Die",
+     "start": 11.622,
+     "end": 11.714
+    },
+    {
+     "w": "Wände",
+     "start": 11.749,
+     "end": 11.958
+    },
+    {
+     "w": "werden",
+     "start": 11.993,
+     "end": 12.202
+    },
+    {
+     "w": "zum",
+     "start": 12.248,
+     "end": 12.353
+    },
+    {
+     "w": "Werkzeug:",
+     "start": 12.399,
+     "end": 12.945
+    },
+    {
+     "w": "Der",
+     "start": 13.189,
+     "end": 13.305
+    },
+    {
+     "w": "eine",
+     "start": 13.34,
+     "end": 13.491
+    },
+    {
+     "w": "Roboter",
+     "start": 13.537,
+     "end": 13.885
+    },
+    {
+     "w": "lehnt",
+     "start": 13.932,
+     "end": 14.199
+    },
+    {
+     "w": "an",
+     "start": 14.245,
+     "end": 14.326
+    },
+    {
+     "w": "einer",
+     "start": 14.385,
+     "end": 14.547
+    },
+    {
+     "w": "Wand",
+     "start": 14.582,
+     "end": 14.802
+    },
+    {
+     "w": "und",
+     "start": 14.884,
+     "end": 14.988
+    },
+    {
+     "w": "wartet,",
+     "start": 15.046,
+     "end": 15.534
+    },
+    {
+     "w": "während",
+     "start": 15.615,
+     "end": 15.871
+    },
+    {
+     "w": "der",
+     "start": 15.905,
+     "end": 15.987
+    },
+    {
+     "w": "andere",
+     "start": 16.045,
+     "end": 16.347
+    },
+    {
+     "w": "läuft.",
+     "start": 16.405,
+     "end": 16.904
+    },
+    {
+     "w": "Und",
+     "start": 17.113,
+     "end": 17.229
+    },
+    {
+     "w": "ein",
+     "start": 17.264,
+     "end": 17.345
+    },
+    {
+     "w": "Unterstand",
+     "start": 17.438,
+     "end": 17.972
+    },
+    {
+     "w": "ist",
+     "start": 18.123,
+     "end": 18.309
+    },
+    {
+     "w": "kein",
+     "start": 18.355,
+     "end": 18.541
+    },
+    {
+     "w": "Parkplatz.",
+     "start": 18.611,
+     "end": 19.296
+    },
+    {
+     "w": "Wer",
+     "start": 19.621,
+     "end": 19.76
+    },
+    {
+     "w": "drinsteht",
+     "start": 19.795,
+     "end": 20.329
+    },
+    {
+     "w": "und",
+     "start": 20.503,
+     "end": 20.642
+    },
+    {
+     "w": "sich",
+     "start": 20.666,
+     "end": 20.793
+    },
+    {
+     "w": "bewegen",
+     "start": 20.816,
+     "end": 21.165
+    },
+    {
+     "w": "kann,",
+     "start": 21.211,
+     "end": 21.559
+    },
+    {
+     "w": "geht",
+     "start": 21.629,
+     "end": 21.803
+    },
+    {
+     "w": "wieder",
+     "start": 21.838,
+     "end": 22.024
+    },
+    {
+     "w": "hinaus.",
+     "start": 22.059,
+     "end": 22.709
+    }
+   ]
+  },
+  {
+   "id": "stuck",
+   "file": "stuck.mp3",
+   "hash": "9efe68d1e1d0550d",
+   "duration": 25.388,
+   "words": [
+    {
+     "w": "Vierte",
+     "start": 0,
+     "end": 0.348
+    },
+    {
+     "w": "Lehre,",
+     "start": 0.406,
+     "end": 0.894
+    },
+    {
+     "w": "meine",
+     "start": 1.068,
+     "end": 1.289
+    },
+    {
+     "w": "falsche",
+     "start": 1.358,
+     "end": 1.707
+    },
+    {
+     "w": "Fährte:",
+     "start": 1.776,
+     "end": 2.322
+    },
+    {
+     "w": "Mein",
+     "start": 2.438,
+     "end": 2.589
+    },
+    {
+     "w": "erstes",
+     "start": 2.67,
+     "end": 2.961
+    },
+    {
+     "w": "Beispiel",
+     "start": 3.019,
+     "end": 3.367
+    },
+    {
+     "w": "für",
+     "start": 3.413,
+     "end": 3.506
+    },
+    {
+     "w": "den",
+     "start": 3.529,
+     "end": 3.646
+    },
+    {
+     "w": "Film",
+     "start": 3.704,
+     "end": 3.936
+    },
+    {
+     "w": "war",
+     "start": 4.18,
+     "end": 4.342
+    },
+    {
+     "w": "ein",
+     "start": 4.4,
+     "end": 4.493
+    },
+    {
+     "w": "einziger",
+     "start": 4.609,
+     "end": 5.039
+    },
+    {
+     "w": "Gang",
+     "start": 5.108,
+     "end": 5.375
+    },
+    {
+     "w": "mit",
+     "start": 5.526,
+     "end": 5.712
+    },
+    {
+     "w": "zwei",
+     "start": 5.77,
+     "end": 6.037
+    },
+    {
+     "w": "Kammern.",
+     "start": 6.13,
+     "end": 6.687
+    },
+    {
+     "w": "Links",
+     "start": 6.803,
+     "end": 7.105
+    },
+    {
+     "w": "muss",
+     "start": 7.256,
+     "end": 7.454
+    },
+    {
+     "w": "ein",
+     "start": 7.5,
+     "end": 7.57
+    },
+    {
+     "w": "Roboter",
+     "start": 7.639,
+     "end": 7.976
+    },
+    {
+     "w": "nach",
+     "start": 8.011,
+     "end": 8.15
+    },
+    {
+     "w": "rechts,",
+     "start": 8.185,
+     "end": 8.673
+    },
+    {
+     "w": "rechts",
+     "start": 8.789,
+     "end": 9.195
+    },
+    {
+     "w": "einer",
+     "start": 9.52,
+     "end": 9.799
+    },
+    {
+     "w": "nach",
+     "start": 9.834,
+     "end": 9.996
+    },
+    {
+     "w": "links.",
+     "start": 10.054,
+     "end": 10.519
+    },
+    {
+     "w": "Mein",
+     "start": 10.797,
+     "end": 10.971
+    },
+    {
+     "w": "Code",
+     "start": 11.029,
+     "end": 11.262
+    },
+    {
+     "w": "fand",
+     "start": 11.285,
+     "end": 11.447
+    },
+    {
+     "w": "keine",
+     "start": 11.517,
+     "end": 11.807
+    },
+    {
+     "w": "Lösung,",
+     "start": 11.865,
+     "end": 12.295
+    },
+    {
+     "w": "und",
+     "start": 12.504,
+     "end": 12.632
+    },
+    {
+     "w": "ich",
+     "start": 12.678,
+     "end": 12.748
+    },
+    {
+     "w": "hielt",
+     "start": 12.794,
+     "end": 12.945
+    },
+    {
+     "w": "das",
+     "start": 12.968,
+     "end": 13.084
+    },
+    {
+     "w": "zuerst",
+     "start": 13.142,
+     "end": 13.502
+    },
+    {
+     "w": "für",
+     "start": 13.549,
+     "end": 13.676
+    },
+    {
+     "w": "einen",
+     "start": 13.723,
+     "end": 13.885
+    },
+    {
+     "w": "Fehler.",
+     "start": 13.943,
+     "end": 14.408
+    },
+    {
+     "w": "Doch",
+     "start": 14.582,
+     "end": 14.779
+    },
+    {
+     "w": "es",
+     "start": 14.814,
+     "end": 14.861
+    },
+    {
+     "w": "stimmt:",
+     "start": 14.884,
+     "end": 15.383
+    },
+    {
+     "w": "Der",
+     "start": 15.557,
+     "end": 15.697
+    },
+    {
+     "w": "Befehl,",
+     "start": 15.731,
+     "end": 16.126
+    },
+    {
+     "w": "der",
+     "start": 16.277,
+     "end": 16.405
+    },
+    {
+     "w": "den",
+     "start": 16.428,
+     "end": 16.532
+    },
+    {
+     "w": "einen",
+     "start": 16.614,
+     "end": 16.869
+    },
+    {
+     "w": "heimbringt,",
+     "start": 16.927,
+     "end": 17.519
+    },
+    {
+     "w": "schiebt",
+     "start": 17.693,
+     "end": 17.961
+    },
+    {
+     "w": "den",
+     "start": 17.984,
+     "end": 18.1
+    },
+    {
+     "w": "anderen",
+     "start": 18.17,
+     "end": 18.495
+    },
+    {
+     "w": "hinaus,",
+     "start": 18.541,
+     "end": 19.098
+    },
+    {
+     "w": "denn",
+     "start": 19.226,
+     "end": 19.389
+    },
+    {
+     "w": "hinter",
+     "start": 19.435,
+     "end": 19.632
+    },
+    {
+     "w": "seinem",
+     "start": 19.667,
+     "end": 19.865
+    },
+    {
+     "w": "Unterstand",
+     "start": 19.946,
+     "end": 20.457
+    },
+    {
+     "w": "ist",
+     "start": 20.631,
+     "end": 20.863
+    },
+    {
+     "w": "keine",
+     "start": 20.979,
+     "end": 21.223
+    },
+    {
+     "w": "Wand.",
+     "start": 21.269,
+     "end": 21.687
+    },
+    {
+     "w": "Seitdem",
+     "start": 21.931,
+     "end": 22.396
+    },
+    {
+     "w": "prüft",
+     "start": 22.605,
+     "end": 22.906
+    },
+    {
+     "w": "ein",
+     "start": 22.953,
+     "end": 23.034
+    },
+    {
+     "w": "Test",
+     "start": 23.092,
+     "end": 23.359
+    },
+    {
+     "w": "genau",
+     "start": 23.568,
+     "end": 23.94
+    },
+    {
+     "w": "diesen",
+     "start": 24.056,
+     "end": 24.346
+    },
+    {
+     "w": "Fall.",
+     "start": 24.416,
+     "end": 24.938
+    }
+   ]
+  },
+  {
+   "id": "astar",
+   "file": "astar.mp3",
+   "hash": "9b0dbe15c9dfc8fc",
+   "duration": 36.951,
+   "words": [
+    {
+     "w": "Fünfte",
+     "start": 0,
+     "end": 0.372
+    },
+    {
+     "w": "Lehre:",
+     "start": 0.43,
+     "end": 0.871
+    },
+    {
+     "w": "Jetzt",
+     "start": 0.987,
+     "end": 1.254
+    },
+    {
+     "w": "ist",
+     "start": 1.289,
+     "end": 1.428
+    },
+    {
+     "w": "ein",
+     "start": 1.474,
+     "end": 1.567
+    },
+    {
+     "w": "Zustand",
+     "start": 1.625,
+     "end": 2.055
+    },
+    {
+     "w": "die",
+     "start": 2.09,
+     "end": 2.194
+    },
+    {
+     "w": "Lage",
+     "start": 2.241,
+     "end": 2.554
+    },
+    {
+     "w": "aller",
+     "start": 2.635,
+     "end": 2.914
+    },
+    {
+     "w": "Roboter",
+     "start": 2.972,
+     "end": 3.379
+    },
+    {
+     "w": "zugleich.",
+     "start": 3.448,
+     "end": 4.168
+    },
+    {
+     "w": "Auf",
+     "start": 4.447,
+     "end": 4.574
+    },
+    {
+     "w": "meiner",
+     "start": 4.632,
+     "end": 4.818
+    },
+    {
+     "w": "echten",
+     "start": 4.876,
+     "end": 5.178
+    },
+    {
+     "w": "Karte",
+     "start": 5.224,
+     "end": 5.503
+    },
+    {
+     "w": "stehen",
+     "start": 5.654,
+     "end": 5.979
+    },
+    {
+     "w": "zwölf",
+     "start": 6.06,
+     "end": 6.444
+    },
+    {
+     "w": "Roboter",
+     "start": 6.525,
+     "end": 6.92
+    },
+    {
+     "w": "in",
+     "start": 6.978,
+     "end": 7.047
+    },
+    {
+     "w": "Kammern",
+     "start": 7.129,
+     "end": 7.512
+    },
+    {
+     "w": "mit",
+     "start": 7.686,
+     "end": 7.86
+    },
+    {
+     "w": "je",
+     "start": 7.941,
+     "end": 8.139
+    },
+    {
+     "w": "siebzehn",
+     "start": 8.22,
+     "end": 8.707
+    },
+    {
+     "w": "Feldern.",
+     "start": 8.789,
+     "end": 9.3
+    },
+    {
+     "w": "Siebzehn",
+     "start": 9.509,
+     "end": 9.985
+    },
+    {
+     "w": "hoch",
+     "start": 10.101,
+     "end": 10.403
+    },
+    {
+     "w": "zwölf,",
+     "start": 10.472,
+     "end": 10.937
+    },
+    {
+     "w": "das",
+     "start": 11.111,
+     "end": 11.32
+    },
+    {
+     "w": "sind",
+     "start": 11.494,
+     "end": 11.68
+    },
+    {
+     "w": "fast",
+     "start": 11.738,
+     "end": 12.016
+    },
+    {
+     "w": "sechshundert",
+     "start": 12.132,
+     "end": 12.725
+    },
+    {
+     "w": "Billionen",
+     "start": 12.771,
+     "end": 13.259
+    },
+    {
+     "w": "Zustände.",
+     "start": 13.305,
+     "end": 14.025
+    },
+    {
+     "w": "Meine",
+     "start": 14.199,
+     "end": 14.431
+    },
+    {
+     "w": "erste,",
+     "start": 14.477,
+     "end": 14.988
+    },
+    {
+     "w": "blinde",
+     "start": 15.162,
+     "end": 15.511
+    },
+    {
+     "w": "Breitensuche",
+     "start": 15.569,
+     "end": 16.3
+    },
+    {
+     "w": "hatte",
+     "start": 16.509,
+     "end": 16.718
+    },
+    {
+     "w": "über",
+     "start": 16.799,
+     "end": 16.974
+    },
+    {
+     "w": "siebeneinhalb",
+     "start": 17.043,
+     "end": 17.635
+    },
+    {
+     "w": "Millionen",
+     "start": 17.67,
+     "end": 18.065
+    },
+    {
+     "w": "gesammelt",
+     "start": 18.1,
+     "end": 18.576
+    },
+    {
+     "w": "und",
+     "start": 18.669,
+     "end": 18.878
+    },
+    {
+     "w": "war",
+     "start": 19.052,
+     "end": 19.203
+    },
+    {
+     "w": "noch",
+     "start": 19.238,
+     "end": 19.389
+    },
+    {
+     "w": "lange",
+     "start": 19.458,
+     "end": 19.69
+    },
+    {
+     "w": "nicht",
+     "start": 19.737,
+     "end": 19.923
+    },
+    {
+     "w": "am",
+     "start": 19.957,
+     "end": 20.027
+    },
+    {
+     "w": "Ziel.",
+     "start": 20.108,
+     "end": 20.48
+    },
+    {
+     "w": "Die",
+     "start": 20.689,
+     "end": 20.84
+    },
+    {
+     "w": "Rettung",
+     "start": 20.898,
+     "end": 21.188
+    },
+    {
+     "w": "ist",
+     "start": 21.269,
+     "end": 21.443
+    },
+    {
+     "w": "A",
+     "start": 21.56,
+     "end": 21.676
+    },
+    {
+     "w": "stern.",
+     "start": 21.792,
+     "end": 22.326
+    },
+    {
+     "w": "Ein",
+     "start": 22.651,
+     "end": 22.79
+    },
+    {
+     "w": "Befehl",
+     "start": 22.837,
+     "end": 23.104
+    },
+    {
+     "w": "bewegt",
+     "start": 23.162,
+     "end": 23.464
+    },
+    {
+     "w": "jeden",
+     "start": 23.51,
+     "end": 23.684
+    },
+    {
+     "w": "Roboter",
+     "start": 23.742,
+     "end": 24.079
+    },
+    {
+     "w": "höchstens",
+     "start": 24.125,
+     "end": 24.52
+    },
+    {
+     "w": "ein",
+     "start": 24.59,
+     "end": 24.787
+    },
+    {
+     "w": "Feld,",
+     "start": 24.845,
+     "end": 25.228
+    },
+    {
+     "w": "also",
+     "start": 25.379,
+     "end": 25.623
+    },
+    {
+     "w": "braucht",
+     "start": 25.67,
+     "end": 25.89
+    },
+    {
+     "w": "es",
+     "start": 25.948,
+     "end": 26.029
+    },
+    {
+     "w": "mindestens",
+     "start": 26.122,
+     "end": 26.517
+    },
+    {
+     "w": "so",
+     "start": 26.54,
+     "end": 26.68
+    },
+    {
+     "w": "viele",
+     "start": 26.749,
+     "end": 26.947
+    },
+    {
+     "w": "Befehle,",
+     "start": 26.993,
+     "end": 27.527
+    },
+    {
+     "w": "wie",
+     "start": 27.678,
+     "end": 27.794
+    },
+    {
+     "w": "der",
+     "start": 27.829,
+     "end": 27.91
+    },
+    {
+     "w": "fernste",
+     "start": 27.98,
+     "end": 28.34
+    },
+    {
+     "w": "Roboter",
+     "start": 28.398,
+     "end": 28.723
+    },
+    {
+     "w": "noch",
+     "start": 28.769,
+     "end": 28.908
+    },
+    {
+     "w": "Schritte",
+     "start": 28.943,
+     "end": 29.234
+    },
+    {
+     "w": "hat.",
+     "start": 29.28,
+     "end": 29.57
+    },
+    {
+     "w": "Diese",
+     "start": 29.744,
+     "end": 29.988
+    },
+    {
+     "w": "Schätzung",
+     "start": 30.046,
+     "end": 30.371
+    },
+    {
+     "w": "ist",
+     "start": 30.429,
+     "end": 30.522
+    },
+    {
+     "w": "nie",
+     "start": 30.58,
+     "end": 30.708
+    },
+    {
+     "w": "zu",
+     "start": 30.778,
+     "end": 30.882
+    },
+    {
+     "w": "hoch,",
+     "start": 30.94,
+     "end": 31.277
+    },
+    {
+     "w": "und",
+     "start": 31.486,
+     "end": 31.695
+    },
+    {
+     "w": "sie",
+     "start": 31.811,
+     "end": 31.985
+    },
+    {
+     "w": "lenkt",
+     "start": 32.055,
+     "end": 32.322
+    },
+    {
+     "w": "die",
+     "start": 32.345,
+     "end": 32.438
+    },
+    {
+     "w": "Suche.",
+     "start": 32.484,
+     "end": 32.96
+    },
+    {
+     "w": "Statt",
+     "start": 33.134,
+     "end": 33.332
+    },
+    {
+     "w": "Millionen",
+     "start": 33.39,
+     "end": 33.924
+    },
+    {
+     "w": "genügen",
+     "start": 34.075,
+     "end": 34.481
+    },
+    {
+     "w": "gut",
+     "start": 34.516,
+     "end": 34.76
+    },
+    {
+     "w": "neunzigtausend",
+     "start": 34.911,
+     "end": 35.631
+    },
+    {
+     "w": "Zustände.",
+     "start": 35.677,
+     "end": 36.501
+    }
+   ]
+  },
+  {
+   "id": "real",
+   "file": "real.mp3",
+   "hash": "5f4e74d22694bc88",
+   "duration": 23.252,
+   "words": [
+    {
+     "w": "Die",
+     "start": 0,
+     "end": 0.174
+    },
+    {
+     "w": "echten",
+     "start": 0.209,
+     "end": 0.511
+    },
+    {
+     "w": "Zahlen:",
+     "start": 0.569,
+     "end": 1.057
+    },
+    {
+     "w": "fünf",
+     "start": 1.173,
+     "end": 1.428
+    },
+    {
+     "w": "Karten",
+     "start": 1.486,
+     "end": 1.846
+    },
+    {
+     "w": "mit",
+     "start": 1.997,
+     "end": 2.206
+    },
+    {
+     "w": "vier,",
+     "start": 2.287,
+     "end": 2.694
+    },
+    {
+     "w": "zwölf,",
+     "start": 2.786,
+     "end": 3.251
+    },
+    {
+     "w": "fünf,",
+     "start": 3.425,
+     "end": 3.889
+    },
+    {
+     "w": "drei",
+     "start": 4.04,
+     "end": 4.412
+    },
+    {
+     "w": "und",
+     "start": 4.656,
+     "end": 4.818
+    },
+    {
+     "w": "zwei",
+     "start": 4.865,
+     "end": 5.213
+    },
+    {
+     "w": "Robotern.",
+     "start": 5.422,
+     "end": 6.072
+    },
+    {
+     "w": "Im",
+     "start": 6.281,
+     "end": 6.42
+    },
+    {
+     "w": "Gleichschritt",
+     "start": 6.467,
+     "end": 7.012
+    },
+    {
+     "w": "brauchen",
+     "start": 7.187,
+     "end": 7.5
+    },
+    {
+     "w": "sie",
+     "start": 7.535,
+     "end": 7.663
+    },
+    {
+     "w": "siebenunddreißig,",
+     "start": 7.709,
+     "end": 8.777
+    },
+    {
+     "w": "siebenundzwanzig,",
+     "start": 8.951,
+     "end": 9.892
+    },
+    {
+     "w": "dreißig,",
+     "start": 9.973,
+     "end": 10.6
+    },
+    {
+     "w": "sechsundsiebzig",
+     "start": 10.809,
+     "end": 11.622
+    },
+    {
+     "w": "und",
+     "start": 11.831,
+     "end": 12.074
+    },
+    {
+     "w": "fünfhundertdreiunddreißig",
+     "start": 12.144,
+     "end": 13.34
+    },
+    {
+     "w": "Befehle.",
+     "start": 13.375,
+     "end": 13.909
+    },
+    {
+     "w": "Die",
+     "start": 14.083,
+     "end": 14.211
+    },
+    {
+     "w": "längste",
+     "start": 14.257,
+     "end": 14.524
+    },
+    {
+     "w": "Strecke",
+     "start": 14.559,
+     "end": 14.826
+    },
+    {
+     "w": "hat",
+     "start": 14.861,
+     "end": 14.977
+    },
+    {
+     "w": "ausgerechnet",
+     "start": 15.046,
+     "end": 15.639
+    },
+    {
+     "w": "die",
+     "start": 15.662,
+     "end": 15.743
+    },
+    {
+     "w": "Karte",
+     "start": 15.789,
+     "end": 16.184
+    },
+    {
+     "w": "mit",
+     "start": 16.335,
+     "end": 16.509
+    },
+    {
+     "w": "nur",
+     "start": 16.556,
+     "end": 16.683
+    },
+    {
+     "w": "zwei",
+     "start": 16.753,
+     "end": 17.125
+    },
+    {
+     "w": "Robotern,",
+     "start": 17.194,
+     "end": 17.844
+    },
+    {
+     "w": "denn",
+     "start": 17.961,
+     "end": 18.111
+    },
+    {
+     "w": "ihre",
+     "start": 18.146,
+     "end": 18.309
+    },
+    {
+     "w": "Labyrinthe",
+     "start": 18.355,
+     "end": 18.843
+    },
+    {
+     "w": "sind",
+     "start": 18.901,
+     "end": 19.087
+    },
+    {
+     "w": "riesig.",
+     "start": 19.18,
+     "end": 19.737
+    },
+    {
+     "w": "Alles",
+     "start": 20.015,
+     "end": 20.283
+    },
+    {
+     "w": "zusammen",
+     "start": 20.317,
+     "end": 20.7
+    },
+    {
+     "w": "dauert",
+     "start": 20.875,
+     "end": 21.188
+    },
+    {
+     "w": "gut",
+     "start": 21.235,
+     "end": 21.444
+    },
+    {
+     "w": "eine",
+     "start": 21.49,
+     "end": 21.629
+    },
+    {
+     "w": "halbe",
+     "start": 21.676,
+     "end": 21.978
+    },
+    {
+     "w": "Sekunde.",
+     "start": 22.012,
+     "end": 22.802
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "file": "outro.mp3",
+   "hash": "126b46f5e969fd57",
+   "duration": 16.843,
+   "words": [
+    {
+     "w": "Zwei",
+     "start": 0,
+     "end": 0.36
+    },
+    {
+     "w": "Sterne",
+     "start": 0.406,
+     "end": 0.917
+    },
+    {
+     "w": "für",
+     "start": 1.045,
+     "end": 1.3
+    },
+    {
+     "w": "Tag",
+     "start": 1.335,
+     "end": 1.637
+    },
+    {
+     "w": "zehn.",
+     "start": 1.788,
+     "end": 2.357
+    },
+    {
+     "w": "Die",
+     "start": 2.798,
+     "end": 2.949
+    },
+    {
+     "w": "Lehre",
+     "start": 2.995,
+     "end": 3.274
+    },
+    {
+     "w": "des",
+     "start": 3.309,
+     "end": 3.437
+    },
+    {
+     "w": "Tages:",
+     "start": 3.495,
+     "end": 4.18
+    },
+    {
+     "w": "Wenn",
+     "start": 4.423,
+     "end": 4.632
+    },
+    {
+     "w": "Dinge",
+     "start": 4.679,
+     "end": 4.934
+    },
+    {
+     "w": "unabhängig",
+     "start": 5.027,
+     "end": 5.538
+    },
+    {
+     "w": "sind,",
+     "start": 5.573,
+     "end": 5.968
+    },
+    {
+     "w": "darf",
+     "start": 6.084,
+     "end": 6.316
+    },
+    {
+     "w": "man",
+     "start": 6.385,
+     "end": 6.478
+    },
+    {
+     "w": "sie",
+     "start": 6.513,
+     "end": 6.618
+    },
+    {
+     "w": "einzeln",
+     "start": 6.676,
+     "end": 7.082
+    },
+    {
+     "w": "rechnen.",
+     "start": 7.163,
+     "end": 7.709
+    },
+    {
+     "w": "Sobald",
+     "start": 7.86,
+     "end": 8.185
+    },
+    {
+     "w": "sie",
+     "start": 8.208,
+     "end": 8.301
+    },
+    {
+     "w": "im",
+     "start": 8.348,
+     "end": 8.417
+    },
+    {
+     "w": "Gleichschritt",
+     "start": 8.452,
+     "end": 9.044
+    },
+    {
+     "w": "gehen,",
+     "start": 9.114,
+     "end": 9.451
+    },
+    {
+     "w": "muss",
+     "start": 9.567,
+     "end": 9.776
+    },
+    {
+     "w": "man",
+     "start": 9.822,
+     "end": 9.915
+    },
+    {
+     "w": "sie",
+     "start": 9.938,
+     "end": 10.019
+    },
+    {
+     "w": "gemeinsam",
+     "start": 10.066,
+     "end": 10.612
+    },
+    {
+     "w": "denken,",
+     "start": 10.681,
+     "end": 11.227
+    },
+    {
+     "w": "und",
+     "start": 11.378,
+     "end": 11.517
+    },
+    {
+     "w": "dann",
+     "start": 11.564,
+     "end": 11.842
+    },
+    {
+     "w": "hilft",
+     "start": 12.051,
+     "end": 12.341
+    },
+    {
+     "w": "eine",
+     "start": 12.411,
+     "end": 12.55
+    },
+    {
+     "w": "gute",
+     "start": 12.597,
+     "end": 12.864
+    },
+    {
+     "w": "Schätzung",
+     "start": 12.91,
+     "end": 13.386
+    },
+    {
+     "w": "mehr",
+     "start": 13.595,
+     "end": 13.967
+    },
+    {
+     "w": "als",
+     "start": 14.048,
+     "end": 14.257
+    },
+    {
+     "w": "rohe",
+     "start": 14.327,
+     "end": 14.594
+    },
+    {
+     "w": "Kraft.",
+     "start": 14.663,
+     "end": 15.232
+    },
+    {
+     "w": "Bis",
+     "start": 15.383,
+     "end": 15.604
+    },
+    {
+     "w": "morgen!",
+     "start": 15.72,
+     "end": 16.393
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rätselkino · Tag 10</title>
+  <meta name="description" content="Claude erklärt Tag 10 der Rätsel von Advent of Code 2026: Roboter in Unterstände bringen – erst einzeln per kürzesten Wegen und bester Zuordnung, dann alle im Gleichschritt per A*.">
+  <link rel="stylesheet" href="../engine/player.css">
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+  <main class="page">
+    <div class="crumbs"><a href="../">← <span data-de="Alle Tage" data-en="All days">Alle Tage</span></a></div>
+    <header>
+      <h1 data-de="Tag 10 · Ein Befehl für alle" data-en="Day 10 · One Command for All">Tag 10 · Ein Befehl für alle</h1>
+      <p data-de="Roboter in verwinkelten Kammern sollen in Unterstände. Erst einzeln gesteuert – dann bekommen alle denselben Befehl, gleichzeitig."
+         data-en="Robots in winding chambers must reach shelters. First steered one by one – then all of them get the same command, at the same time.">
+        Roboter in verwinkelten Kammern sollen in Unterstände. Erst einzeln gesteuert – dann bekommen alle denselben Befehl, gleichzeitig.</p>
+    </header>
+
+    <div class="film" id="film"></div>
+
+    <div class="notes">
+      <section>
+        <h2 data-de="In Kürze" data-en="In short">In Kürze</h2>
+        <ul>
+          <li data-de="Einzeln gesteuert ist die Summe die Summe der Wege: Breitensuche pro Roboter, dann die beste Zuordnung Roboter → Unterstand (Ungarische Methode)."
+              data-en="Steered one by one, the total is the sum of the walks: breadth-first search per robot, then the best pairing robot → shelter (Hungarian method)."></li>
+          <li data-de="Fallen: „nächster Unterstand zuerst“ ist zu teuer (9 statt 5). Stau kostet nichts, weil Roboter ihre Rollen tauschen können."
+              data-en="Traps: “nearest shelter first” costs too much (9 instead of 5). A jam costs nothing, because robots can swap roles."></li>
+          <li data-de="Teil 2: ein Befehl für alle, Wände halten Roboter fest. Zustand = Lage aller Roboter; A* mit der Schätzung „größter Einzelabstand“."
+              data-en="Part 2: one command for all, walls hold robots back. State = position of every robot; A* with the estimate “largest single distance”."></li>
+          <li data-de="Echte Karten: bis zu 17¹² Zustände, A* braucht gut 90.000; 37 · 27 · 30 · 76 · 533 Befehle, zusammen ≈ 0,6 s."
+              data-en="Real maps: up to 17¹² states, A* needs just over 90,000; 37 · 27 · 30 · 76 · 533 commands, about 0.6 s in total."></li>
+        </ul>
+      </section>
+      <section>
+        <h2 data-de="Links" data-en="Links">Links</h2>
+        <ul>
+          <li><a href="https://adventofcode.com/2026/day/10" data-de="Original-Rätsel auf adventofcode.com" data-en="Original puzzle on adventofcode.com"></a></li>
+          <li><a href="https://github.com/rdmueller/adventofcode2026/blob/main/solutions/day10/solve.js" data-de="Lösung auf GitHub" data-en="Solution on GitHub"></a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <script type="module">
+    import { createFilm } from '../engine/player.js';
+    import script from './script.js';
+    import { createWorld } from './world.js';
+
+    const translate = (lang) => {
+      for (const node of document.querySelectorAll('[data-de]')) node.innerHTML = node.dataset[lang];
+      document.title = `${lang === 'de' ? 'Rätselkino · Tag' : 'Puzzle Cinema · Day'} 10`;
+    };
+    script.onLang = translate;
+    createFilm({ root: document.getElementById('film'), script, createWorld });
+  </script>
+</body>
+</html>
