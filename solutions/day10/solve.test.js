@@ -10,7 +10,15 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { parse, distances, assign, regionCost, part1, chamber, broadcastCost, part2 } from './solve.js';
 
-// The film's corridor: greedy "nearest shelter first" pays 9, the best pairing pays 5.
+// The film's broadcast example: two chambers, one instruction stream.
+// Alone: 3 + 6 steps. In lockstep: 13, e.g. RRRLLDRRURDRD.
+const FILM2 = `###########
+#@..#@....#
+#.#S#.###.#
+#...#...#S#
+###########`;
+
+// The film's corridor: greedy "nearest shelter first" pays 9 when the left robot picks first, the best pairing pays 5.
 const CORRIDOR = `##########
 #S..@.S.@#
 ##########`;
@@ -47,13 +55,24 @@ test('UC-1 BR-2 the corridor costs 5, not the greedy 9', () => {
   assert.equal(regionCost(parse(CORRIDOR)[0]), 5);
 });
 
-test('UC-1 BR-3 robots in a row swap roles instead of waiting', () => {
+test('UC-1 BR-3 robots in a row: the pairing sum already counts no waiting (role-swap argument, not simulated)', () => {
   // #@@SS#: the front robot takes the far shelter, the back robot the near one: 2 + 2.
   assert.equal(regionCost(parse('######\n#@@SS#\n######')[0]), 4);
 });
 
 test('UC-1 BR-2 a robot with no reachable shelter is an error', () => {
   assert.throws(() => regionCost(parse('#####\n#@#S#\n#####')[0]), /no shelter/);
+});
+
+test('UC-1 a region without robots is an error', () => {
+  const empty = parse('#####\n#..S#\n#####')[0];
+  assert.throws(() => regionCost(empty), /no robots/);
+  assert.throws(() => broadcastCost(empty), /no robots/);
+});
+
+test('UC-1 assign handles fewer robots than shelters', () => {
+  assert.equal(assign([[5, 1, 9]]), 1);
+  assert.equal(assign([[4, 2, 8], [3, 7, 1]]), 3);
 });
 
 test('UC-1 BR-4 part 1 multiplies the regions', () => {
@@ -83,7 +102,7 @@ test('UC-1 BR-5 robots sharing a chamber are rejected in broadcast mode', () => 
 });
 
 test('UC-1 BR-5/BR-6 A* agrees with plain breadth-first search', () => {
-  for (const region of [parse(MAP)[1], ...parse(FILM2), ...parse(`${FILM2}\n\n#####\n#@.S#\n#####`)]) assert.equal(broadcastCost(region), bfs(region));
+  for (const region of [parse(MAP)[1], ...parse(`${FILM2}\n\n#####\n#@.S#\n#####`)]) assert.equal(broadcastCost(region), bfs(region));
 });
 
 test('UC-1 BR-4 part 2 multiplies the broadcast minimum of every region', () => {
@@ -91,13 +110,6 @@ test('UC-1 BR-4 part 2 multiplies the broadcast minimum of every region', () => 
   assert.equal(part2(`${FILM2}\n\n#####\n#@.S#\n#####`), 26);
 });
 
-// The film's broadcast example: two chambers, one instruction stream.
-// Alone: 3 + 6 steps. In lockstep: 13, e.g. RRRLLDRRURDRD.
-const FILM2 = `###########
-#@..#@....#
-#.#S#.###.#
-#...#...#S#
-###########`;
 
 // Reference: plain breadth-first search over all joint positions (only for tiny maps).
 function bfs({ grid, robots }) {

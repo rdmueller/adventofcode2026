@@ -114,6 +114,7 @@ export const assign = (cost) => {
 
 /** Minimum steps to park every robot of one region. */
 export const regionCost = ({ grid, robots, shelters }) => {
+  if (!robots.length) throw new Error('region has no robots');
   const cost = robots.map((robot) => {
     const dist = distances(grid, robot);
     return shelters.map(([r, c]) => dist.get(`${r},${c}`) ?? Infinity);
@@ -148,6 +149,7 @@ export const chamber = (grid, start) => {
 
 /** Fewest broadcast instructions until every robot of the region sits in a shelter. */
 export const broadcastCost = ({ grid, robots }) => {
+  if (!robots.length) throw new Error('region has no robots');
   const chambers = robots.map((robot) => chamber(grid, robot));
   for (const [i, ch] of chambers.entries()) {
     if (ch.toShelter[0] === Infinity) throw new Error(`robot ${i} can reach no shelter`);
