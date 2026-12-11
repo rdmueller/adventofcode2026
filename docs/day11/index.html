@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rätselkino · Tag 11</title>
+  <meta name="description" content="Claude erklärt Tag 11 der Rätsel von Advent of Code 2026: ein Programm mit einer Speicherzelle rückwärts zählen – stückweise konstante Zählung statt explodierender Stücke.">
+  <link rel="stylesheet" href="../engine/player.css">
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+  <main class="page">
+    <div class="crumbs"><a href="../">← <span data-de="Alle Tage" data-en="All days">Alle Tage</span></a></div>
+    <header>
+      <h1 data-de="Tag 11 · Der Spiegelzähler" data-en="Day 11 · The Mirror Counter">Tag 11 · Der Spiegelzähler</h1>
+      <p data-de="Ein Rechner mit einer einzigen Zahl und zwei Befehlen. Vorwärts ist er schnell durchgerechnet – rückwärts gefragt hat ein Ergebnis Billionen Herkünfte."
+         data-en="A computer with one single number and two commands. Forwards it is quickly computed – asked backwards, one result has trillions of origins.">
+        Ein Rechner mit einer einzigen Zahl und zwei Befehlen. Vorwärts ist er schnell durchgerechnet – rückwärts gefragt hat ein Ergebnis Billionen Herkünfte.</p>
+    </header>
+
+    <div class="film" id="film"></div>
+
+    <div class="notes">
+      <section>
+        <h2 data-de="In Kürze" data-en="In short">In Kürze</h2>
+        <ul>
+          <li data-de="„acc = X − acc“ ist ein Spiegel bei X/2. Verschieben und Spiegeln lassen sich umkehren; nur Bedingungen falten zwei Werte zusammen."
+              data-en="“acc = X − acc” is a mirror at X/2. Shifting and mirroring can be undone; only conditions fold two values together."></li>
+          <li data-de="Falsche Fährte: Stücke von Startwerten verfolgen. Jede Bedingung schneidet jedes Stück – nach 70 von 187 Zeilen schon 2.257.664 Stücke."
+              data-en="False trail: following pieces of start values. Every condition cuts every piece – after 70 of 187 lines already 2,257,664 pieces."></li>
+          <li data-de="Durchbruch: pro Akku-Wert nur zählen, wie viele Starts dort stehen. Die Zählung ist stückweise konstant; schneiden, verschieben/spiegeln, addieren, gleiche Nachbarn verschmelzen. Höchstens 122 Stufen, 0,1 s."
+              data-en="Breakthrough: per accumulator value, only count how many starts stand there. The count is piecewise constant; cut, shift/mirror, add, merge equal neighbours. At most 122 steps, 0.1 s."></li>
+          <li data-de="Fallen: strenge Grenzen („&lt; 10“ = „≤ 9“), Spiegeln kehrt die Reihenfolge um, unendlich als ±10⁶⁰, BigInt."
+              data-en="Traps: strict limits (“&lt; 10” = “≤ 9”), mirroring reverses the order, infinity as ±10⁶⁰, BigInt."></li>
+        </ul>
+      </section>
+      <section>
+        <h2 data-de="Links" data-en="Links">Links</h2>
+        <ul>
+          <li><a href="https://adventofcode.com/2026/day/11" data-de="Original-Rätsel auf adventofcode.com" data-en="Original puzzle on adventofcode.com"></a></li>
+          <li><a href="https://github.com/rdmueller/adventofcode2026/blob/main/solutions/day11/solve.js" data-de="Lösung auf GitHub" data-en="Solution on GitHub"></a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <script type="module">
+    import { createFilm } from '../engine/player.js';
+    import script from './script.js';
+    import { createWorld } from './world.js';
+
+    const translate = (lang) => {
+      for (const node of document.querySelectorAll('[data-de]')) node.innerHTML = node.dataset[lang];
+      document.title = `${lang === 'de' ? 'Rätselkino · Tag' : 'Puzzle Cinema · Day'} 11`;
+    };
+    script.onLang = translate;
+    createFilm({ root: document.getElementById('film'), script, createWorld });
+  </script>
+</body>
+</html>
