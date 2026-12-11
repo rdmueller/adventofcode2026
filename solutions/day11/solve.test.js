@@ -6,7 +6,7 @@
 //   BR-4 values can exceed 2^53, so arithmetic is exact (BigInt).
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { parse, run, part1 } from './solve.js';
+import { parse, run, part1, preimages, countAt, part2 } from './solve.js';
 
 const FILM = `acc = acc + 7
 acc = 50 - acc if acc > 20
@@ -54,7 +54,6 @@ test('UC-1: part1 starts at the given item number (default 2026)', () => {
 //   BR-5 start values are all integers, negative ones included.
 //   BR-6 the answer is finite: a line either keeps a value or moves it by a bijection, so each
 //        end value has at most 2^(guarded lines) start values.
-import { preimages, countAt, part2 } from './solve.js';
 
 // brute force over a window that is wide enough for small programs
 const brute = (prog, target, lo = -500n, hi = 500n) => {
@@ -63,7 +62,7 @@ const brute = (prog, target, lo = -500n, hi = 500n) => {
   return n;
 };
 
-test('UC-2 BR-5: no guard means exactly one start value', () => {
+test('UC-2 BR-6: no guard means exactly one start value', () => {
   assert.equal(part2('acc = acc + 1\nacc = 10 - acc', { target: 3 }), '1');
 });
 
@@ -111,4 +110,12 @@ test('UC-2: film program — counts per end value, as shown in the film', () => 
     .filter(([lo, hi]) => hi >= -50n && lo <= 150n)
     .map(([lo, hi, n]) => [lo < -50n ? -50n : lo, hi > 150n ? 150n : hi, n]);
   assert.deepEqual(window, [[71n, 79n, 1n], [80n, 90n, 2n], [95n, 150n, 2n]]);
+});
+
+test('UC-2 BR-4 BR-5: counting stays exact beyond 2^53, negative starts included', () => {
+  // values above 5 are mirrored around 5·10^16: 10^17 - 3 lands on 3, and 3 stays 3
+  assert.equal(part2('acc = 100000000000000000 - acc if acc > 5', { target: 3 }), '2');
+  assert.equal(part2('acc = 100000000000000000 - acc if acc > 5', { target: 99999999999999999 }), '0');
+  // -9007199254740995 + 10 = -9007199254740985; only start -9007199254740995 gets there
+  assert.equal(part2('acc = acc + 10', { target: -9007199254740985 }), '1');
 });

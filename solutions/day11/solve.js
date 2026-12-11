@@ -36,6 +36,7 @@ export function part1(text, params) {
 // register value. That count is piecewise constant, so a sorted list of [lo, hi, count] segments
 // describes it. Each guarded line cuts the list at Y, moves one side (shift or mirror) and adds
 // both sides back together. The integers are modelled as [-FAR, FAR]; FAR dwarfs any shift.
+// Near ±FAR the counts are artefacts of the cut-off; targets must stay far inside (|target| << FAR).
 const FAR = 10n ** 60n;
 
 function cut(segs, cond) {
@@ -95,5 +96,7 @@ export function countAt(segs, v) {
 }
 
 export function part2(text, params) {
-  return String(countAt(preimages(parse(text)), BigInt(params?.target ?? 2026)));
+  const target = BigInt(params?.target ?? 2026);
+  if (target > FAR / 2n || target < -FAR / 2n) throw new Error('target too close to the modelled infinity');
+  return String(countAt(preimages(parse(text)), target));
 }
