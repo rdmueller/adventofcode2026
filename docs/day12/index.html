@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rätselkino · Tag 12</title>
+  <meta name="description" content="Claude erklärt Tag 12 der Rätsel von Advent of Code 2026: kürzester Weg durch eine Halle aus verschachtelten Räumen – jeder Block wird nur durch seine Türen zusammengefasst.">
+  <link rel="stylesheet" href="../engine/player.css">
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+  </script>
+</head>
+<body>
+  <main class="page">
+    <div class="crumbs"><a href="../">← <span data-de="Alle Tage" data-en="All days">Alle Tage</span></a></div>
+    <header>
+      <h1 data-de="Tag 12 · Die Matroschka-Halle" data-en="Day 12 · The Nesting Hall">Tag 12 · Die Matroschka-Halle</h1>
+      <p data-de="Räume aus Räumen aus Räumen, zehn Ebenen tief. Die Halle ist sechs Billionen Felder breit – und doch reichen 325 kleine Zusammenfassungen."
+         data-en="Rooms made of rooms made of rooms, ten levels deep. The hall is six trillion cells wide – and yet 325 small summaries are enough.">
+        Räume aus Räumen aus Räumen, zehn Ebenen tief. Die Halle ist sechs Billionen Felder breit – und doch reichen 325 kleine Zusammenfassungen.</p>
+    </header>
+
+    <div class="film" id="film"></div>
+
+    <div class="notes">
+      <section>
+        <h2 data-de="In Kürze" data-en="In short">In Kürze</h2>
+        <ul>
+          <li data-de="Zeichnen geht nicht: 19¹⁰ ≈ 6 · 10¹² Felder breit. Ein Block zählt nur über seine Randtüren und die Abstände zwischen ihnen."
+              data-en="Drawing is out: 19¹⁰ ≈ 6 · 10¹² cells wide. A block only counts through its edge doors and the distances between them."></li>
+          <li data-de="Zusammenfassungen stapeln: Türen der n×n Kinder als Knoten, Schritt durch eine Tür kostet 1, Dijkstra zwischen den äußeren Türen. Jeder Typ und jede Ebene einmal (Memo)."
+              data-en="Stacking summaries: doors of the n×n children as nodes, a step through a door costs 1, Dijkstra between the outer doors. Every type and level once (memo)."></li>
+          <li data-de="Falsche Fährte: mein erstes eigenes Beispiel. Dort wuchsen die Durchgangstüren pro Ebene etwa ×5 (4 → 6.947), bis der Speicher voll war. Im Rätsel: höchstens 4, immer mitten in der Wand."
+              data-en="False trail: my first own example. There the transit doors grew about ×5 per level (4 → 6,947) until memory ran out. In the puzzle: at most 4, always in the middle of the wall."></li>
+          <li data-de="Echt: 36 Raumtypen, 325 Zusammenfassungen, 0,2 s. Weg ≈ 9,9 · 10¹⁴ Schritte, noch ×9 unter 2⁵³. Teil 2: der Stern für alle 23 vorigen."
+              data-en="Real: 36 room types, 325 summaries, 0.2 s. Path ≈ 9.9 · 10¹⁴ steps, still ×9 below 2⁵³. Part 2: the star for all 23 before it."></li>
+        </ul>
+      </section>
+      <section>
+        <h2 data-de="Links" data-en="Links">Links</h2>
+        <ul>
+          <li><a href="https://adventofcode.com/2026/day/12" data-de="Original-Rätsel auf adventofcode.com" data-en="Original puzzle on adventofcode.com"></a></li>
+          <li><a href="https://github.com/rdmueller/adventofcode2026/blob/main/solutions/day12/solve.js" data-de="Lösung auf GitHub" data-en="Solution on GitHub"></a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <script type="module">
+    import { createFilm } from '../engine/player.js';
+    import script from './script.js';
+    import { createWorld } from './world.js';
+
+    const translate = (lang) => {
+      for (const node of document.querySelectorAll('[data-de]')) node.innerHTML = node.dataset[lang];
+      document.title = `${lang === 'de' ? 'Rätselkino · Tag' : 'Puzzle Cinema · Day'} 12`;
+    };
+    script.onLang = translate;
+    createFilm({ root: document.getElementById('film'), script, createWorld });
+  </script>
+</body>
+</html>

@@ -170,3 +170,17 @@ test('UC-1: no path is reported as such', () => {
   assert.notEqual(blocked, FILM);
   assert.equal(part1(blocked, { expansions: 0 }), 'no path');
 });
+
+test('UC-1: the film script uses exactly these rooms and distances', async () => {
+  const { data } = await import('../../docs/day12/script.js');
+  const { rooms } = parse(FILM);
+  for (const [name, room] of Object.entries(data.rooms)) {
+    assert.deepEqual(room.template, rooms.get(name).template, name);
+    assert.deepEqual(room.layout, rooms.get(name).layout, name);
+  }
+  const memo = new Map();
+  data.dists.forEach((d, depth) => {
+    assert.equal(crossing(summarise(parse(FILM), 'T', depth, memo)), d, `depth ${depth}`);
+    if (depth) assert.equal(d, 5 * data.dists[depth - 1] + 6);
+  });
+});
