@@ -1,8 +1,8 @@
 // Own example data (same as in the film). The puzzle's example stays local: see solutions/examples.test.js.
-// UC-1: find the fewest steps across a nested workshop, from the left edge to the right edge.
+// UC-1: find the fewest steps across a nested hall, from the left edge to the right edge.
 //   BR-1 a room's layout has exactly one door in each outer wall.
 //   BR-2 nesting: depth 0 is the layout; depth d is the template grid of depth d-1 blocks.
-//        The workshop is the root at depth expansions + 1.
+//        The hall is the root at depth expansions + 1.
 //   BR-3 steps go up, down, left, right over floor cells; start on any floor cell of the leftmost
 //        column, end on any floor cell of the rightmost column.
 //   BR-4 a block is summarised by its transit doors and their distances; the result must match a
@@ -145,6 +145,73 @@ test('UC-1 BR-2 BR-4: summaries match a BFS over the drawn map for depths 1 to 3
   const sch = parse(FILM);
   for (const depth of [1, 2, 3]) {
     assert.equal(crossing(summarise(sch, 'T', depth)), bfsAcross(draw(sch, 'T', depth)), `depth ${depth}`);
+  }
+});
+
+// Asymmetric 4×4 rooms: doors off-centre, mixed templates (catches swapped rows/columns or offsets).
+const ODD = `Room "A":
+
+ABcA
+cAAB
+BcAc
+AABA
+
+#.##
+...#
+#...
+##.#
+
+
+Room "B":
+
+BAAc
+AcBA
+cABB
+BBAA
+
+##.#
+....
+#..#
+#.##
+
+
+Room "c":
+
+cBAA
+AAcB
+BcAA
+cAcB
+
+#.##
+#...
+...#
+#.##
+`;
+
+test('UC-1 BR-1 BR-2 BR-4: asymmetric rooms with off-centre doors match the BFS for depths 0 to 2', () => {
+  const sch = parse(ODD);
+  for (const root of ['A', 'B', 'c']) {
+    for (const depth of [0, 1, 2]) {
+      assert.equal(crossing(summarise(sch, root, depth)), bfsAcross(draw(sch, root, depth)), `${root} depth ${depth}`);
+    }
+  }
+});
+
+test('UC-1: input checks — CRLF, unknown root, floor in a corner', () => {
+  assert.equal(part1(FILM.replace(/\n/g, '\r\n'), { expansions: 1 }), '186');
+  assert.throws(() => part1(FILM, { root: 'Q' }), /unknown root/);
+  assert.throws(() => doorsOf(['.#.##', '#...#', '..#..', '#...#', '##.##']), /corners/);
+});
+
+// My first own example, without structure: transit doors grow about ×5 per level (film: "wild").
+const WILD = `Room "T":\n\nTabab\naTbba\nbbTab\nabaTb\nbabaT\n\n##.##\n#...#\n..#..\n#...#\n##.##\n\n\nRoom "a":\n\naaTaa\nabbba\nTbabb\nabbba\naaTaa\n\n##.##\n#####\n.....\n#####\n##.##\n\n\nRoom "b":\n\nbTbTb\nTaaaT\nbTbTb\nTaaaT\nbTbTb\n\n##.##\n#..##\n..#..\n##..#\n##.##\n`;
+
+test('UC-1 BR-4: the film\'s door counts of my first, unstructured example (depths 0 to 4)', async () => {
+  const { data } = await import('../../docs/day12/script.js');
+  const sch = parse(WILD);
+  const memo = new Map();
+  for (let depth = 0; depth <= 4; depth++) {
+    assert.equal(summarise(sch, 'T', depth, memo).doors.length, data.wild[depth], `depth ${depth}`);
   }
 });
 

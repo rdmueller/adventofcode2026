@@ -14,7 +14,8 @@ export const meta = {
  *   T: a ring of rooms around a blocked centre; h: corridor west–east; v: corridor north–south; x: dead.
  *   dists[d]: fewest steps across the root T at nesting depth d (d = 0 is the bare layout).
  *            Every value is 5 · previous + 6.
- *   wild: transit doors of the root per depth in my first, unstructured own example (memory ran out at depth 6).
+ *   wild: transit doors of the root per depth in my first, unstructured own example (memory ran out at depth 6);
+ *         depths 0–4 checked in solutions/day12/solve.test.js (WILD), depth 5 measured once.
  *   real: numbers from my real input (no input in the repo, only numbers).
  */
 export const data = {

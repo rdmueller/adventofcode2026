@@ -3,7 +3,7 @@
 // Every layout has exactly one door in each outer wall.
 //
 // Nesting depth d: a block of depth 0 is the room's layout; a block of depth d > 0 is the n×n grid of
-// blocks of depth d-1 named by its template. The workshop is the root's block of depth expansions + 1.
+// blocks of depth d-1 named by its template. The hall is the root's block of depth expansions + 1.
 //
 // Key idea: a block is summarised by its transit doors — the doors on its outer edge that lead,
 // through the inside of the block, to at least one other edge door — plus the shortest distances
@@ -15,6 +15,7 @@ const SIDES = ['N', 'E', 'S', 'W'];
 const OPPOSITE = { N: 'S', S: 'N', E: 'W', W: 'E' };
 
 export function parse(text) {
+  text = text.replace(/\r/g, '');
   const rooms = new Map();
   const re = /Room "(.)":\s*\n\s*\n((?:[^\n]+\n)+)\s*\n((?:[^\n]+(?:\n|$))+)/g;
   for (const m of text.matchAll(re)) {
@@ -42,6 +43,9 @@ export function doorsOf(layout) {
     W: (i) => [i, 0],
     E: (i) => [i, n - 1],
   };
+  for (const [r, c] of [[0, 0], [0, n - 1], [n - 1, 0], [n - 1, n - 1]]) {
+    if (layout[r][c] !== '#') throw new Error('corners must be walls');
+  }
   return SIDES.map((side) => {
     const offs = [];
     for (let i = 1; i < n - 1; i++) {
@@ -226,6 +230,7 @@ export function crossing(summary) {
 export function part1(text, params) {
   const schematic = parse(text);
   const root = params?.root ?? 'T';
+  if (!schematic.rooms.has(root)) throw new Error(`unknown root ${root}`);
   const expansions = params?.expansions ?? 8;
   const steps = crossing(summarise(schematic, root, expansions + 1));
   if (steps === Infinity) return 'no path';

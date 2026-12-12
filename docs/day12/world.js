@@ -514,7 +514,7 @@ export function createWorld({ THREE, scene, camera, renderer, script }) {
           }
         }));
         caption(L(lang, 'Türen = Knoten, Schritt = 1', 'doors = nodes, step = 1'), '#e8ecf4', 0.85, o);
-        if (p > 0.45) caption(L(lang, 'Ebene 2: 186 Schritte', 'level 2: 186 steps'), '#f2b544', 0.85, Math.min(seg(p, 0.45, 0.48), o), 1);
+        if (p > 0.45) caption(L(lang, 'Kinder = Ebene 1 → 186 Schritte', 'children = level 1 → 186 steps'), '#f2b544', 0.85, Math.min(seg(p, 0.45, 0.48), o), 1);
       } else {
         const g = ease(seg(p, 0.58, 0.85));
         const items = data.dists.map((d, i) => [d, i === 2 ? GOLD : BLUE, i === 2 ? '#f2b544' : '#6fb6ff', String(i)]);
